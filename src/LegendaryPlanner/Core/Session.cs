@@ -121,6 +121,14 @@ namespace LegendaryPlanner.Core {
 
         // ── Account progress ─────────────────────────────────────────────────
 
+        /// <summary>A version newer than this one, once GitHub has said there is one.</summary>
+        public string NewVersion { get; private set; }
+
+        public void SetNewVersion(string version) {
+            NewVersion = version;
+            StepsChanged?.Invoke();
+        }
+
         public void SetProgressMessage(string message) {
             ProgressMessage = message;
             StepsChanged?.Invoke();

@@ -22,6 +22,7 @@ namespace LegendaryPlanner {
         private static readonly TokenPermission[] Needed = { TokenPermission.Account, TokenPermission.Progression };
 
         private SettingEntry<bool> _useProgress;
+        private SettingEntry<bool> _checkForUpdates;
         private Session _session;
         private PlannerWindow _window;
         private CornerIcon _icon;
@@ -37,6 +38,9 @@ namespace LegendaryPlanner {
             _useProgress = settings.DefineSetting("useAccountProgress", true,
                 () => "Use my account progress",
                 () => "Drops the collection steps you have finished. Needs the account and progression permissions. Off: only the steps you tick by hand count, and the saved progress is deleted.");
+            _checkForUpdates = settings.DefineSetting("checkForUpdates", true,
+                () => "Tell me about new versions",
+                () => "Asks GitHub for the latest version each time the module starts. Off: look at the download page yourself.");
         }
 
         protected override async Task LoadAsync() {
@@ -75,6 +79,7 @@ namespace LegendaryPlanner {
             _useProgress.SettingChanged += OnUseProgressChanged;
             _session.Rebuild();
             ReadProgress(false);
+            CheckForUpdates();
             StartSmokeTest();
             base.OnModuleLoaded(e);
         }
@@ -121,6 +126,22 @@ namespace LegendaryPlanner {
                     _reading = false;
                     _session.SetProgressMessage("Couldn't read your progress from the Guild Wars 2 API. Try again in a moment.");
                 });
+            }
+        }
+
+        // ── New versions ─────────────────────────────────────────────────────
+
+        private async void CheckForUpdates() {
+            if (!_checkForUpdates.Value) return;
+            try {
+                string version = UpdateCheck.NewerThan(UpdateCheck.Current, await UpdateCheck.ReadAsync());
+                if (version == null) return;
+                OnUiThread(() => {
+                    _session.SetNewVersion(version);
+                    ScreenNotification.ShowNotification($"Legendary planner: version {version} is out", ScreenNotification.NotificationType.Info, null, 8);
+                });
+            } catch (Exception e) {
+                Logger.Info(e, "Couldn't check for a new version."); // no internet, or GitHub is down: it can wait
             }
         }
 

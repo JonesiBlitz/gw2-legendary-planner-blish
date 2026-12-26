@@ -64,6 +64,10 @@ namespace LegendaryPlanner.UI {
 
         public static FormattedLabel Title(Container parent, int width, string text) => Write(parent, width, new[] { Strong(text, Heading) }, ContentService.FontSize.Size18);
 
+        /// <summary>That there is a newer version, and where to get it.</summary>
+        public static void NewVersion(Container parent, int width, string version) =>
+            Write(parent, width, Strong($"Version {version} is out.   ", Heading), Web(UpdateCheck.DownloadPage, "Open the download page"), Fine(" (you have " + UpdateCheck.Current + ")"));
+
         // ── Layout ───────────────────────────────────────────────────────────
 
         /// <summary>A column whose children stack from the top; as tall as they are unless a height is given.</summary>

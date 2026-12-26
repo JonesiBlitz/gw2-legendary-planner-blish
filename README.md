@@ -95,7 +95,11 @@ The icons down the left side of the window are its tabs.
 
 ### Update
 
-Close Blish HUD, download the new `LegendaryPlanner.bhm` and replace the old one in the `modules`
+The planner tells you when a new version is out: a message when it starts, and a link in its
+**Weapons** tab. To do that it asks GitHub for the latest version each time it starts; you can turn
+that off with **Tell me about new versions** in the module's settings.
+
+To update, close Blish HUD, download the new `LegendaryPlanner.bhm` and replace the old one in the `modules`
 folder. If your browser named it `LegendaryPlanner (1).bhm`, delete the old file so only one is
 left. Your weapons and ticks are kept.
 
@@ -141,10 +145,11 @@ loaded modules locked. Picked weapons and ticks are kept in
 1. Raise the version in `manifest.json` and `LegendaryPlanner.csproj` (both in
    `src/LegendaryPlanner`), run the tests, build, then commit and push.
 2. Create a GitHub release with the built file attached. The install steps above link to the latest
-   release and expect this file name.
+   release and expect this file name. Tag it `v` and the version: that is what the planner compares
+   with its own version to tell players about it.
 
    ```powershell
-   gh release create v0.1.1 "src\LegendaryPlanner\bin\Release\net472\LegendaryPlanner.bhm" --title "0.1.1" --notes "What changed"
+   gh release create v0.1.2 "src\LegendaryPlanner\bin\Release\net472\LegendaryPlanner.bhm" --title "0.1.2" --notes "What changed"
    ```
 
 ## Tests

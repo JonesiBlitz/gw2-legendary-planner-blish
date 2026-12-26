@@ -72,6 +72,14 @@ namespace LegendaryPlanner {
                 await Open("About");
                 await Picture("9-about");
 
+                string release = await Core.UpdateCheck.ReadAsync();
+                Say($"this is {Core.UpdateCheck.Current}; newer on GitHub: {Core.UpdateCheck.NewerThan(Core.UpdateCheck.Current, release) ?? "none"}; seen from 0.0.1: {Core.UpdateCheck.NewerThan(new Version(0, 0, 1), release)}");
+                await Open("Weapons");
+                await OnMain(() => _session.SetNewVersion("9.9.9"));
+                await Picture("9b-new-version");
+                await Open("About");
+                await Picture("9c-new-version-about");
+
                 await Open("Weapons");
                 await OnMain(() => Click(Find<StandardButton>(b => b.Text == "Select all")));
                 var watch = System.Diagnostics.Stopwatch.StartNew();

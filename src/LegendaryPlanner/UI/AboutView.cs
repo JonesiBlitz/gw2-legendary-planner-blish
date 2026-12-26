@@ -15,6 +15,10 @@ namespace LegendaryPlanner.UI {
             Ui.Write(page, width, "Click a [&…] code to copy it, paste it in chat and click it there to open the map. Orange names open the wiki in your browser.");
             Ui.Write(page, width, "Boss timers and daily limits aren't considered, and a few ordering rules may be missing, so check a stop's wiki page if it looks out of order. You also need the Legendary Crafting mastery for each collection, unlocked from Grandmaster Craftsman Hobbs in Lion's Arch.");
 
+            Ui.Title(page, width, "Version");
+            if (Session.NewVersion != null) Ui.NewVersion(page, width, Session.NewVersion);
+            else Ui.Write(page, width, $"You have version {UpdateCheck.Current}. New ones are on the ", Ui.Web(UpdateCheck.DownloadPage, "download page"), ".");
+
             Ui.Title(page, width, "Credits");
             Ui.Write(page, width, "Steps, notes, tips and directions come from the ", Ui.Web("https://wiki.guildwars2.com/", "Guild Wars 2 Wiki"), ", written by its contributors and shortened here. That text is available under the ", Ui.Web("https://www.gnu.org/licenses/fdl-1.3.html", "GNU Free Documentation License 1.3"), " (", Ui.Wiki("Guild Wars 2 Wiki:Copyrights", "the wiki's terms"), "). Each step's name links to its page.");
             Ui.Write(page, width, Ui.Fine($"Collection data from {Session.Route.GeneratedAt:d MMMM yyyy}."));

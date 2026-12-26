@@ -21,6 +21,12 @@ namespace LegendaryPlanner.UI {
             var page = Ui.Column(panel, panel.ContentRegion.Width, 8, panel.ContentRegion.Height, true);
             int width = page.Width - Ui.ScrollBar;
 
+            var news = Ui.Column(page, width);
+            _refresh.Add(() => {
+                news.Visible = Session.NewVersion != null;
+                if (news.Visible && news.Children.Count == 0) Ui.NewVersion(news, width, Session.NewVersion);
+            });
+
             Ui.Title(page, width, "1. Pick your weapons");
             Group(page, width, "Generation 1", Session.Route.Weapons.Where(w => w.Gen == 1).Select(w => (w.Name, Left(w))));
             Group(page, width, "Generation 2", Session.Route.Weapons.Where(w => w.Gen == 2).Select(w => (w.Name, Left(w))));
