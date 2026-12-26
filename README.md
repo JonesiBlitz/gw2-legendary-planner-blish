@@ -50,7 +50,8 @@ Skip this if you already use it.
    <img src="docs/images/enable-module.jpg" width="720" alt="Blish HUD settings: Legendary Precursor Planner picked under Manage Modules, enabled, with Account and Progression ticked">
 
 6. This icon appears at the top left of the screen: <img src="docs/images/icon.png" height="32" alt="a gold star at the end of a path">
-   Click it to open the planner.
+   Click it to open the planner, and again to close it. Escape leaves it open, so you can close the
+   world map without losing it.
 
 ### 4. Add an API key (optional)
 
@@ -149,7 +150,7 @@ loaded modules locked. Picked weapons and ticks are kept in
    with its own version to tell players about it.
 
    ```powershell
-   gh release create v0.1.3 "src\LegendaryPlanner\bin\Release\net472\LegendaryPlanner.bhm" --title "0.1.3" --notes "What changed"
+   gh release create v0.1.4 "src\LegendaryPlanner\bin\Release\net472\LegendaryPlanner.bhm" --title "0.1.4" --notes "What changed"
    ```
 
 ## Tests

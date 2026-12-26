@@ -25,6 +25,8 @@ namespace LegendaryPlanner.UI {
             Title = "Legendary precursors";
             Id = "LegendaryPlannerWindow";
             SavesPosition = true;
+            // It stays open beside the game; Escape is usually meant for the world map.
+            CanCloseWithEscape = false;
             Location = new Point(200, 150);
 
             Tab Add(string icon, string name, Func<IView> view) {

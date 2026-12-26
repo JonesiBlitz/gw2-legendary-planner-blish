@@ -39,6 +39,18 @@ namespace LegendaryPlanner {
                 await Task.Delay(2500); // Blish HUD downloads its window art the first time
                 await Picture("1-weapons-empty");
 
+                bool kept = await PressEscape();
+                Say($"after Escape: window open {_window.Visible}, key kept from the game {kept}");
+                if (!_window.Visible || kept) throw new InvalidOperationException("Escape went to the window, not the game");
+                await OnMain(() => _window.CanCloseWithEscape = true);
+                kept = await PressEscape();
+                Say($"the same with Escape allowed to close it: window open {_window.Visible}, key kept from the game {kept}");
+                if (_window.Visible || !kept) throw new InvalidOperationException("The Escape check doesn't reach Blish HUD");
+                await OnMain(() => {
+                    _window.CanCloseWithEscape = false;
+                    _window.Show();
+                });
+
                 foreach (string name in new[] { "Frostfang", "Howler", "Bolt", "HOPE", "Eureka" }) await OnMain(() => Click(Find<Checkbox>(c => c.Text.StartsWith(name + " "))));
                 await Planned();
                 await Picture("2-weapons-picked");
@@ -125,6 +137,22 @@ namespace LegendaryPlanner {
         private static void Click(Control control) {
             foreach (var (name, type) in new[] { ("OnLeftMouseButtonPressed", MouseEventType.LeftMouseButtonPressed), ("OnLeftMouseButtonReleased", MouseEventType.LeftMouseButtonReleased) })
                 typeof(Control).GetMethod(name, BindingFlags.Instance | BindingFlags.NonPublic).Invoke(control, new object[] { new MouseEventArgs(type) });
+        }
+
+        /// <summary>
+        /// What Blish HUD does on an Escape press; no real keyboard involved. Returns whether it keeps the
+        /// key to itself instead of letting the game have it.
+        /// </summary>
+        private static async Task<bool> PressEscape() {
+            bool kept = false;
+            await OnMain(() => {
+                var process = typeof(KeyboardHandler).GetMethod("ProcessInput", BindingFlags.Instance | BindingFlags.NonPublic | BindingFlags.Public);
+                bool Send(KeyboardEventType type) => (bool)process.Invoke(GameService.Input.Keyboard, new object[] { type, Microsoft.Xna.Framework.Input.Keys.Escape });
+                kept = Send(KeyboardEventType.KeyDown);
+                Send(KeyboardEventType.KeyUp);
+            });
+            await Task.Delay(1000); // a closing window fades out first
+            return kept;
         }
 
         /// <summary>Follows the first link with this text. Blish HUD keeps a label's parts to itself.</summary>
