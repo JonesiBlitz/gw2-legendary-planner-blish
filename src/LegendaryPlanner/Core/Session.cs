@@ -1,0 +1,189 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading;
+using System.Threading.Tasks;
+
+namespace LegendaryPlanner.Core {
+
+    /// <summary>
+    /// Everything the window shows: picked weapons, ticks, account progress and the route.
+    /// Knows nothing of Blish HUD, so it can be tested without the game.
+    ///
+    /// Call it from the UI thread only. The planner runs on another thread and hands its
+    /// answer back through <c>onUiThread</c>; events are always raised on the UI thread.
+    /// </summary>
+    public sealed class Session : IDisposable {
+        private readonly Action<Action> _onUiThread;
+        private readonly Action<SavedState> _save;
+        private Progress _progress;
+        private HashSet<string> _left;
+        private CancellationTokenSource _planning;
+        private bool _disposed;
+
+        public RouteData Route { get; }
+        public CraftedData Crafted { get; }
+        public IReadOnlyDictionary<string, Note> Notes { get; }
+        public MapGuide Guide { get; }
+        public SavedState State { get; }
+
+        /// <summary>The current route; null while there is none.</summary>
+        public Plan Plan { get; private set; }
+        public bool IsPlanning => _planning != null;
+        /// <summary>Why there is no route, if the planner failed.</summary>
+        public string PlanError { get; private set; }
+        /// <summary>Steps were finished since the route was built.</summary>
+        public bool IsStale { get; private set; }
+        /// <summary>What the last attempt to read progress came to, if it isn't simply "loaded".</summary>
+        public string ProgressMessage { get; private set; }
+
+        /// <summary>The route, the picked weapons or whether it is up to date changed.</summary>
+        public event Action RouteChanged;
+        /// <summary>Steps were ticked, unticked or finished: the route itself is the same.</summary>
+        public event Action StepsChanged;
+
+        public Session(RouteData route, CraftedData crafted, IReadOnlyDictionary<string, Note> notes, SavedState state, Action<SavedState> save, Action<Action> onUiThread) {
+            Route = route;
+            Crafted = crafted;
+            Notes = notes;
+            State = state;
+            Guide = new MapGuide(route, crafted);
+            _save = save;
+            _onUiThread = onUiThread;
+            Recount();
+        }
+
+        // ── Weapons ──────────────────────────────────────────────────────────
+
+        public IEnumerable<string> AllWeapons => Route.Weapons.Select(w => w.Name).Concat(Crafted.Weapons.Select(w => w.Name));
+        public bool HasCollectionWeapon => Route.Weapons.Any(w => State.Weapons.Contains(w.Name));
+        public List<CraftedWeapon> ChosenCrafted => Crafted.Weapons.Where(w => State.Weapons.Contains(w.Name)).ToList();
+        public bool NeedsTributes => ChosenCrafted.Any(w => w.Left(State.Ticks).Count > 0);
+
+        public void Choose(IEnumerable<string> names) {
+            var chosen = new HashSet<string>(names);
+            if (chosen.SetEquals(State.Weapons)) return;
+            State.Weapons = chosen;
+            _save(State);
+            Rebuild();
+        }
+
+        public void Choose(string name, bool on) => Choose(on ? State.Weapons.Concat(new[] { name }) : State.Weapons.Where(w => w != name));
+
+        // ── Steps ────────────────────────────────────────────────────────────
+
+        private void Recount() {
+            _progress = new Progress(State.Progress, State.Ticks);
+            _left = _progress.KeysLeft(Route.Weapons);
+        }
+
+        public int CountLeft(Weapon w) => _progress.CountLeft(w);
+        public ISet<string> Left => _left;
+
+        public bool IsDone(IEnumerable<string> keys) => keys.All(k => !_left.Contains(k));
+
+        /// <summary>False when the account itself says it is done: a tick can't change that.</summary>
+        public bool CanTick(IReadOnlyCollection<string> keys) => !IsDone(keys) || keys.Any(State.Ticks.Contains);
+
+        /// <summary>Marks steps (or crafts) done by hand. The route is only rebuilt when asked.</summary>
+        public void Tick(IEnumerable<string> keys, bool done) {
+            bool route = false;
+            foreach (string key in keys) {
+                bool changed = done ? State.Ticks.Add(key) : State.Ticks.Remove(key);
+                // Crafts and unlocks don't change where the route goes.
+                route |= changed && !key.StartsWith("craft:", StringComparison.Ordinal) && !key.StartsWith("unlock:", StringComparison.Ordinal);
+            }
+            _save(State);
+            Recount();
+            StepsChanged?.Invoke();
+            if (route) MarkStale();
+        }
+
+        private IEnumerable<Collection> CollectionsOf(Stage stage) =>
+            Route.Weapons.Single(w => w.Name == stage.Weapon).Collections.Where(c => c.Part == stage.Part);
+
+        public List<string> UnlockKeys(Stage stage) => CollectionsOf(stage).Select(Core.Progress.UnlockKey).ToList();
+        public bool IsUnlocked(Stage stage) => CollectionsOf(stage).All(_progress.IsUnlocked);
+
+        public void ClearTicks() {
+            State.Ticks.Clear();
+            _save(State);
+            Recount();
+            StepsChanged?.Invoke();
+            Rebuild();
+        }
+
+        private void MarkStale() {
+            if (IsStale || (Plan == null && !IsPlanning)) return;
+            IsStale = true;
+            RouteChanged?.Invoke();
+        }
+
+        // ── Account progress ─────────────────────────────────────────────────
+
+        public void SetProgressMessage(string message) {
+            ProgressMessage = message;
+            StepsChanged?.Invoke();
+        }
+
+        /// <param name="entries">The whole of /v2/account/achievements, or null to forget it.</param>
+        /// <param name="rebuild">False to leave the route as it is and only mark it out of date.</param>
+        public void SetProgress(IEnumerable<AchievementProgress> entries, bool rebuild) {
+            var wanted = new HashSet<int>(Route.Weapons.SelectMany(w => w.Collections).Select(c => c.AchievementId));
+            State.Progress = entries?.Where(a => wanted.Contains(a.Id)).ToList() ?? new List<AchievementProgress>();
+            State.ProgressAt = entries == null ? null : DateTime.UtcNow;
+            ProgressMessage = null;
+            _save(State);
+            var before = _left;
+            Recount();
+            StepsChanged?.Invoke();
+            if (before.SetEquals(_left)) return;
+            if (rebuild) Rebuild();
+            else MarkStale();
+        }
+
+        // ── Route ────────────────────────────────────────────────────────────
+
+        /// <summary>Plans the route in the background, dropping any search still running.</summary>
+        public void Rebuild() {
+            _planning?.Cancel();
+            _planning = null;
+            Plan = null;
+            PlanError = null;
+            IsStale = false;
+
+            var input = _progress.Remaining(Route.Weapons, State.Weapons);
+            if (input.Weapons.Count > 0) {
+                var planning = _planning = new CancellationTokenSource();
+                Task.Run(() => {
+                    Plan plan = null;
+                    string error = null;
+                    try {
+                        plan = Planner.Run(input, Route, cancel: planning.Token);
+                    } catch (OperationCanceledException) {
+                        return;
+                    } catch (Exception e) {
+                        error = e.Message;
+                    }
+                    _onUiThread(() => {
+                        if (_disposed || _planning != planning) return; // another search has started since
+                        _planning = null;
+                        Plan = plan;
+                        PlanError = error;
+                        RouteChanged?.Invoke();
+                    });
+                });
+            }
+            RouteChanged?.Invoke();
+        }
+
+        /// <summary>The first trip with something left to do.</summary>
+        public int NextTrip() => Plan == null ? -1 : Plan.Trips.FindIndex(t => !IsDone(t.Keys));
+
+        public void Dispose() {
+            _disposed = true;
+            _planning?.Cancel();
+            _planning = null;
+        }
+    }
+}

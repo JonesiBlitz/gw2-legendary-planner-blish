@@ -1,0 +1,77 @@
+using System.Collections.Generic;
+using System.Linq;
+
+namespace LegendaryPlanner.Core {
+
+    // What the planner answers.
+
+    public readonly struct Stage {
+        private static readonly string[] Roman = { "", "I", "II", "III", "IV" };
+
+        public string Weapon { get; }
+        public int Part { get; }
+
+        public Stage(string weapon, int part) {
+            Weapon = weapon;
+            Part = part;
+        }
+
+        public override string ToString() => $"{Weapon} {Roman[Part]}";
+    }
+
+    /// <summary>Things to make or buy for one weapon stage.</summary>
+    public sealed class Preparation {
+        public Stage Stage { get; set; }
+        public List<Step> Steps { get; set; }
+
+        /// <summary>[("Craft", "A, B"), ("Buy", "C (Requires 100 Obsidian Shards)")]</summary>
+        public IEnumerable<(string Verb, string Names)> ByAction() =>
+            Steps.GroupBy(s => s.Verb).Select(g => (g.Key, string.Join(", ", g.Select(s => string.IsNullOrEmpty(s.Extra) ? s.Name : $"{s.Name} {s.Extra}"))));
+    }
+
+    /// <summary>A collection step a stop ticks off.</summary>
+    public sealed class CoveredStep {
+        public string Weapon { get; set; }
+        public Step Step { get; set; }
+        public string Key => Step.Key;
+    }
+
+    public sealed class Stop {
+        public string Target { get; set; }
+        /// <summary>The same place again, for something that only opens later.</summary>
+        public bool ReturnVisit { get; set; }
+        public string Waypoint { get; set; }
+        public string Code { get; set; }
+        public List<Need> Bring { get; set; }
+        public List<Stage> Serves { get; set; }
+        public List<CoveredStep> Steps { get; set; }
+    }
+
+    /// <summary>One visit to one map, with what to do before setting off.</summary>
+    public sealed class Trip {
+        public string Area { get; set; }
+        public List<Preparation> Finish { get; set; }
+        public List<Stage> Unlock { get; set; }
+        public List<Preparation> Make { get; set; }
+        public List<Stop> Stops { get; set; }
+
+        public IEnumerable<string> Keys => Finish.Concat(Make).SelectMany(p => p.Steps).Select(s => s.Key).Concat(Stops.SelectMany(s => s.Steps).Select(s => s.Key));
+    }
+
+    public sealed class PlanSummary {
+        public int Weapons { get; set; }
+        public int Stops { get; set; }
+        public int StopsSeparately { get; set; }
+        public int StopsMinimum { get; set; }
+        public int Trips { get; set; }
+        public int TripsSeparately { get; set; }
+    }
+
+    public sealed class Plan {
+        public PlanSummary Summary { get; set; }
+        public List<Trip> Trips { get; set; }
+        public List<Preparation> AtTheEnd { get; set; }
+        /// <summary>For each step, the steps of its stage it has to wait for.</summary>
+        public Dictionary<string, List<Step>> WaitsFor { get; set; }
+    }
+}

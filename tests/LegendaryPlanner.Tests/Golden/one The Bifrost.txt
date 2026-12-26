@@ -1,0 +1,55 @@
+{"weapons":["The Bifrost"],"progress":[],"ticks":[],"runs":60}
+summary weapons=1 stops=26/26 minimum=26 trips=17/17
+trip Timberline Falls
+  unlock The Bifrost/1
+  stop Thistlereed Grove | Thistlereed Waypoint [&BFECAAA=] | The Bifrost/1 | 2530:5 | 
+trip Wayfarer Foothills
+  stop Kresdor Kenning | Grawlenfjord Waypoint [&BMMDAAA=] | The Bifrost/1 | 2530:1 2530:11 | 
+  stop Haivoissen Kenning | Osenfold Waypoint [&BAEEAAA=] | The Bifrost/1 | 2530:0 2530:10 | Pile of Bloodstone Dust (craft)
+trip Lornar's Pass
+  stop Grogshadow Kenning | Vanjir's Stead Waypoint [&BOUAAAA=] | The Bifrost/1 | 2530:2 2530:12 | 
+trip Dredgehaunt Cliffs
+  stop Havfrue Basin | Havfrue Basin Waypoint [&BGMCAAA=] | The Bifrost/1 | 2530:8 | 
+  stop Hessdallen Kenning | Hessdallen Kenning Waypoint [&BF0CAAA=] | The Bifrost/1 | 2530:4 2530:13 | 
+  stop Theign Kenning | Kenning Testing Ground Waypoint [&BF4CAAA=] | The Bifrost/1 | 2530:3 2530:9 | 
+  stop Ghost Stones | Wyrmblood Waypoint [&BGUCAAA=] | The Bifrost/1 | 2530:7 | 
+  stop Leaning Grade | Toran Hollow Waypoint [&BFwCAAA=] | The Bifrost/1 | 2530:6 2530:14 | The Theign Star Fragment, The Haivoissen Star Fragment, The Kresdor Star Fragment, The Grogshadow Star Fragment, The Hessdallen Star Fragment
+  stop Heimdahl's Last Stand | Steelbrachen Waypoint [&BFsCAAA=] | The Bifrost/1 | 2530:15 | The Jotun Star
+trip Fractals of the Mists
+  finish The Bifrost/2 | 2500:0 2500:1 2500:2 2500:3 2500:4 2500:5 2500:6 2500:7 2500:8 2500:9 2500:10 2500:11 2500:12 2500:13 | Craft: Basic Elder Staff Requisition, The Art of Woodworking: Staff Head Edition, Weighted Staff Head, The Art of Woodworking: Staff Shaft Edition, Balanced Staff Shaft, Superior Staff Woodworking Tools · Get: Desert Magics: Staff Edition (Requires 1000 Bandit Crests), Jungle Magics: Staff Edition (Requires 400 Geodes), Old World Magics: Staff Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Staff Edition (Requires 100 Karka Shells), Herbal Magics: Staff Edition (Requires 25 Passion Flowers), Stabilizing Magics: Staff Edition (Requires 25 Stabilizing Matrices) · Buy: The Bifrost Vol. 2 · Craft, then salvage: The Legend Experiment
+  unlock The Bifrost/3
+  stop Solid Ocean Fractal | - - | The Bifrost/3 | 2187:12 | 
+trip Queensdale
+  stop Tirzie the Painter | Godslost Waypoint [&BPwAAAA=] | The Bifrost/3 | 2187:jar-of-paint-base | 
+trip Dry Top
+  make The Bifrost/3 | 2187:3 | Craft: Jar of Green Paint
+  stop Cavern of the Shining Lights | Repair Station Waypoint [&BJcHAAA=] | The Bifrost/3 | 2187:19 | Jade Maw's Eye Lens, Quartz Crystal
+  stop Uplands Oasis | Vine Bridge Waypoint [&BIYHAAA=] | The Bifrost/3 | 2187:9 | Canvas (craft), Jar of Green Paint
+  stop Defeat the light-infused Inquest golem blocking passage to the ley line hub | Vine Bridge Waypoint [&BIYHAAA=] | The Bifrost/3 | 2187:16 | Jade Maw's Eye Lens, Quartz Crystal
+trip Instances and other places
+  stop Basilisk | - - | The Bifrost/3 | 2187:13 | Jade Maw's Eye Lens, Quartz Crystal
+trip The Silverwastes
+  stop Mordrem Vinewrath | Drydock Grotto Waypoint [&BLoHAAA=] | The Bifrost/3 | 2187:15 | Jade Maw's Eye Lens, Quartz Crystal
+trip Fields of Ruin
+  stop Branded Human | Rosko's Campsite Waypoint [&BNgAAAA=] | The Bifrost/3 | 2187:18 | Jade Maw's Eye Lens, Quartz Crystal
+trip Tangled Depths
+  stop Chak Zapper | - - | The Bifrost/3 | 2187:17 | Jade Maw's Eye Lens, Quartz Crystal
+trip Blazeridge Steppes
+  make The Bifrost/3 | 2187:5 | Craft: Jar of Purple Paint
+  stop Kinar Fort | Kinar Fort Waypoint [&BFADAAA=] | The Bifrost/3 | 2187:11 | Canvas (craft), Jar of Purple Paint
+  stop The Shatterer | Lowland Burns Waypoint [&BE4DAAA=] | The Bifrost/3 | 2187:20 | 
+trip Metrica Province
+  stop Jeztar Falls | Jeztar Falls Waypoint [&BEEAAAA=] | The Bifrost/3 | 2187:glob-of-red-ooze 2187:glob-of-yellow-ooze | 
+trip Malchor's Leap
+  make The Bifrost/3 | 2187:2 | Craft: Jar of Yellow Paint
+  stop Pyrite Peninsula | Waste Hollows Waypoint [&BKgCAAA=] | The Bifrost/3 | 2187:8 2187:21 2187:22 2187:23 2187:24 2187:25 2187:26 2187:27 2187:28 2187:29 | Canvas (craft), Jar of Yellow Paint, Crystal Lodestone (craft), Jade Maw's Eye Lens, Ruby Crystal (craft), Opal Crystal (craft), Beryl Crystal (craft), Charged Quartz Crystal (craft), Mystic Crystal (buy), Emerald Crystal (craft), Sapphire Crystal (craft), Potent Master Tuning Crystal (craft)
+trip Mount Maelstrom
+  make The Bifrost/3 | 2187:0 | Craft: Jar of Red Paint
+  stop Megadestroyer | Maelstrom's Waypoint [&BM0CAAA=] | The Bifrost/3 | 2187:6 | Canvas (craft), Paint Brush (craft), Jar of Red Paint
+trip Frostgorge Sound
+  make The Bifrost/3 | 2187:4 | Craft: Jar of Blue Paint
+  stop The Barrowstead | Highpeaks Waypoint [&BIICAAA=] | The Bifrost/3 | 2187:10 | Canvas (craft), Jar of Blue Paint
+trip Plains of Ashford
+  make The Bifrost/3 | 2187:1 | Craft: Jar of Orange Paint
+  stop Lamia Mire | Phasmatis Waypoint [&BMgDAAA=] | The Bifrost/3 | 2187:7 | Canvas (craft), Jar of Orange Paint
+end The Bifrost/3 | 2187:14 2187:30 2187:31 | Get: Wind Rider's Light · Buy: The Bifrost Vol. 3 · Craft, then salvage: Perfected Staff

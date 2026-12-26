@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- Blish HUD itself is a .NET Framework 4.7.2 program, so a module has to be one too.
+         The SDK gets the reference assemblies from NuGet: no targeting pack to install. -->
+    <TargetFramework>net472</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>10</LangVersion>
+    <!-- "package" in manifest.json has to match the assembly name. -->
+    <AssemblyName>LegendaryPlanner</AssemblyName>
+    <RootNamespace>LegendaryPlanner</RootNamespace>
+    <Version>0.1.0</Version>
+    <Deterministic>true</Deterministic>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Configurations>Debug;Release;Smoke</Configurations>
+  </PropertyGroup>
+
+  <!-- Clicks through its own window and saves pictures of it; run by tools/smoke/run.ps1. -->
+  <ItemGroup Condition="'$(Configuration)' == 'Smoke'">
+    <Compile Include="..\..\tools\smoke\*.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Blish HUD provides itself and its dependencies at run time: none of it goes in the .bhm.
+         The package's build targets zip the output folder into the .bhm. -->
+    <PackageReference Include="BlishHUD" Version="1.3.0" ExcludeAssets="runtime;contentFiles;analyzers" />
+    <!-- Part of .NET Framework: how Blish HUD finds the module class. -->
+    <Reference Include="System.ComponentModel.Composition" />
+  </ItemGroup>
+
+</Project>

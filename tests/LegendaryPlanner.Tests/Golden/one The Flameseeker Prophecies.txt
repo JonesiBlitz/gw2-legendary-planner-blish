@@ -1,0 +1,81 @@
+{"weapons":["The Flameseeker Prophecies"],"progress":[],"ticks":[],"runs":60}
+summary weapons=1 stops=43/43 minimum=43 trips=31/31
+trip Wayfarer Foothills
+  unlock The Flameseeker Prophecies/1
+  make The Flameseeker Prophecies/1 | 2479:0 | Buy the recipe and craft: Anthology of Villains
+  stop Champion Svanir Shaman Chief | Vendrake's Homestead Waypoint [&BH4BAAA=] | The Flameseeker Prophecies/1 | 2479:12 | Anthology of Villains
+trip Lion's Arch
+  stop The Breachmaker | - - | The Flameseeker Prophecies/1 | 2479:6 | Anthology of Villains
+trip Bloodtide Coast
+  stop Admiral Taidha Covington | Laughing Gull Waypoint [&BKgBAAA=] | The Flameseeker Prophecies/1 | 2479:4 | Anthology of Villains
+trip Brisban Wildlands
+  stop Champion Demagogue | Triforge Point Waypoint [&BGQAAAA=] | The Flameseeker Prophecies/1 | 2479:9 | Anthology of Villains
+trip Timberline Falls
+  stop Champion Frainn | Ogduk Waypoint [&BE0CAAA=] | The Flameseeker Prophecies/1 | 2479:13 | Anthology of Villains
+trip Instances and other places
+  stop Captain Mai Trin | - - | The Flameseeker Prophecies/1 | 2479:2 | Anthology of Villains
+trip Mount Maelstrom
+  stop Champion Infinity Coil Commander | - - | The Flameseeker Prophecies/1 | 2479:11 | Anthology of Villains
+  stop Champion Terror-Seven Krewe Leader | Judgment Waypoint [&BNUCAAA=] | The Flameseeker Prophecies/1 | 2479:10 | Anthology of Villains
+trip Kessex Hills
+  stop Help Aria Venom slay Draithor the Drill | Delanian Waypoint [&BAgAAAA=] | The Flameseeker Prophecies/1 | 2479:7 | Anthology of Villains
+  stop The Blood Witch | Ireko Tradecamp Waypoint [&BAoAAAA=] | The Flameseeker Prophecies/1 | 2479:8 | Anthology of Villains
+trip Straits of Devastation
+  stop Vizier's Tower | Lone Post Waypoint [&BPcCAAA=] | The Flameseeker Prophecies/1 | 2479:3 | Anthology of Villains
+trip Iron Marches
+  stop Defeat the fire shaman and his minions | Gladefall Waypoint [&BO4BAAA=] | The Flameseeker Prophecies/1 | 2479:5 | Anthology of Villains
+trip Fractals of the Mists
+  stop Molten Boss Fractal | - - | The Flameseeker Prophecies/1 | 2479:1 | Anthology of Villains
+trip Dragon's Stand
+  finish The Flameseeker Prophecies/2 | 2390:0 2390:1 2390:2 2390:3 2390:4 2390:5 2390:6 2390:7 2390:8 2390:9 2390:10 2390:11 2390:12 | Craft: The Art of Forging: Shield Boss Edition, Weighted Shield Boss, The Art of Forging: Shield Backing Edition, Balanced Shield Backing, Superior Shield Forging Tools · Get: Desert Magics: Shield Edition (Requires 1000 Bandit Crests), Jungle Magics: Shield Edition (Requires 400 Geodes), Old World Magics: Shield Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Shield Edition (Requires 100 Karka Shells), Herbal Magics: Shield Edition (Requires 25 Passion Flowers), Stabilizing Magics: Shield Edition (Requires 25 Stabilizing Matrices) · Buy: The Flameseeker Prophecies Vol. 2 · Craft, then salvage: The Chosen Experiment
+  unlock The Flameseeker Prophecies/3
+  stop Mordremoth | Dragon's Domain Southern Waypoint [&BFcIAAA=] | The Flameseeker Prophecies/3 | 2536:13 | Anthology of Heroes (buy)
+trip Lornar's Pass
+  stop Ogden Stonehealer | Durmand Priory Waypoint [&BOkAAAA=] | The Flameseeker Prophecies/3 | 2536:4 | Anthology of Heroes (buy)
+trip Plains of Ashford
+  stop Destroy the effigy before it reaches the Victory Cenotaph | Adorea Waypoint [&BIUBAAA=] | The Flameseeker Prophecies/3 | 2536:29 | Anthology of Heroes (buy)
+  stop Siegemaster Lormar | Ascalon City Waypoint [&BIcBAAA=] | The Flameseeker Prophecies/3 | 2536:3 | Anthology of Heroes (buy)
+  stop Battle in the Vault | Temperus Point Waypoint [&BIMBAAA=] | The Flameseeker Prophecies/3 | 2536:2 | Anthology of Heroes (buy)
+trip Gendarran Fields
+  stop Slay the centaur war beast | Northfields Waypoint [&BJABAAA=] | The Flameseeker Prophecies/3 | 2536:27 | Anthology of Heroes (buy)
+trip Fields of Ruin
+  stop Stronghold of Ebonhawke | Hawkgates Waypoint [&BNMAAAA=] | The Flameseeker Prophecies/3 | 2536:0 | Anthology of Heroes (buy)
+trip Queensdale
+  stop Shadow Behemoth | Swamplost Haven Waypoint [&BPcAAAA=] | The Flameseeker Prophecies/3 | 2536:20 | Anthology of Heroes (buy)
+trip Iron Marches
+  stop Kill the Flame Legion before they complete their ritual | Dewclaw Waypoint [&BOIBAAA=] | The Flameseeker Prophecies/3 | 2536:6 | Anthology of Heroes (buy)
+  stop Scholar Aimee Testibrie | Hellion Waypoint [&BOYBAAA=] | The Flameseeker Prophecies/3 | 2536:7 | Anthology of Heroes (buy)
+trip Dry Top
+  stop Defeat the legendary giant before the sandstorm dissipates | Vine Bridge Waypoint [&BIYHAAA=] | The Flameseeker Prophecies/3 | 2536:24 | Anthology of Heroes (buy)
+trip Dredgehaunt Cliffs
+  stop Granite Citadel | Granite Citadel Waypoint [&BO4EAAA=] | The Flameseeker Prophecies/3 | 2536:1 | Anthology of Heroes (buy)
+trip Mount Maelstrom
+  stop Megadestroyer | Maelstrom's Waypoint [&BM0CAAA=] | The Flameseeker Prophecies/3 | 2536:18 | Anthology of Heroes (buy)
+trip Southsun Cove
+  stop Defeat the Karka Queen threatening the settlements | Camp Karka Waypoint [&BNcGAAA=] | The Flameseeker Prophecies/3 | 2536:19 | Anthology of Heroes (buy)
+trip Blazeridge Steppes
+  stop Defeat the angry spirit of Kendrick Redstaff | Kinar Fort Waypoint [&BFADAAA=] | The Flameseeker Prophecies/3 | 2536:8 | Anthology of Heroes (buy)
+  stop The Shatterer | Lowland Burns Waypoint [&BE4DAAA=] | The Flameseeker Prophecies/3 | 2536:21 | Anthology of Heroes (buy)
+  stop The Hero Rashenna's Story | Refuge Sanctum Waypoint [&BAUCAAA=] | The Flameseeker Prophecies/3 | 2536:5 | Anthology of Heroes (buy)
+trip Metrica Province
+  stop Fire Elemental | Muridian Waypoint [&BEcAAAA=] | The Flameseeker Prophecies/3 | 2536:17 | Anthology of Heroes (buy)
+trip Sparkfly Fen
+  stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | The Flameseeker Prophecies/3 | 2536:16 | Anthology of Heroes (buy)
+trip Straits of Devastation
+  stop Eye of Zhaitan | Glorious Victory Waypoint [&BPoCAAA=] | The Flameseeker Prophecies/3 | 2536:22 | Anthology of Heroes (buy)
+trip Fractals of the Mists
+  stop Urban Battleground Fractal | - - | The Flameseeker Prophecies/3 | 2536:9 | Anthology of Heroes (buy)
+  stop Cliffside Fractal | - - | The Flameseeker Prophecies/3 | 2536:10 | Anthology of Heroes (buy)
+  stop Volcanic Fractal | - - | The Flameseeker Prophecies/3 | 2536:11 | Anthology of Heroes (buy)
+trip Cursed Shore
+  stop Ensure that the Pact holds the Gates of Arah | Arah Waypoint [&BCADAAA=] | The Flameseeker Prophecies/3 | 2536:23 | Anthology of Heroes (buy)
+  stop Defeat the ooze king | Meddler's Waypoint [&BB4DAAA=] | The Flameseeker Prophecies/3 | 2536:28 | Anthology of Heroes (buy)
+trip Kessex Hills
+  stop Tower of Nightmares | Viathan Waypoint [&BBAAAAA=] | The Flameseeker Prophecies/3 | 2536:12 | Anthology of Heroes (buy)
+trip Harathi Hinterlands
+  stop Ruins of Holy Demetra | Demetra Waypoint [&BKsAAAA=] | The Flameseeker Prophecies/3 | 2536:14 | Anthology of Heroes (buy)
+  stop Gargantula | Faun's Waypoint [&BKUAAAA=] | The Flameseeker Prophecies/3 | 2536:25 | Anthology of Heroes (buy)
+trip Frostgorge Sound
+  stop Defeat the champion | Skyheight Steading Waypoint [&BIECAAA=] | The Flameseeker Prophecies/3 | 2536:26 | Anthology of Heroes (buy)
+  stop Claw of Jormag | Watchful Waypoint [&BH0CAAA=] | The Flameseeker Prophecies/3 | 2536:15 | Anthology of Heroes (buy)
+end The Flameseeker Prophecies/3 | 2536:30 2536:31 | Buy: The Flameseeker Prophecies Vol. 3 · Craft, then salvage: Perfected Shield

@@ -1,0 +1,91 @@
+{"weapons":["Howler"],"progress":[],"ticks":[],"runs":60}
+summary weapons=1 stops=54/54 minimum=54 trips=30/29
+trip Fractals of the Mists
+  unlock Howler/1
+  stop Swampland Fractal | - - | Howler/1 | 2270:jar-of-wolf-pheromones | 
+trip Fireheart Rise
+  stop Champion Alpha Wolf | Breaktooth's Waypoint [&BBoCAAA=] | Howler/1 | 2270:alpha-wolf-spirit | 
+trip Instances and other places
+  make Howler/1 | 2270:0 | Buy the recipe and craft: Wolf Totem
+  stop Hawk | - - | Howler/1 | 2270:9 | Wolf Totem
+  stop Rabbit | - - | Howler/1 | 2270:14 | Wolf Totem
+trip Southsun Cove
+  stop Tropical Bird | Pearl Islet Waypoint [&BNUGAAA=] | Howler/1 | 2270:21 | Wolf Totem
+trip Blazeridge Steppes
+  stop Chicken | Expanse Waypoint [&BP4BAAA=] | Howler/1 | 2270:3 | Wolf Totem
+trip Fireheart Rise
+  stop Armadillo | Apostate Waypoint [&BB0CAAA=] | Howler/1 | 2270:1 | Wolf Totem
+trip Kessex Hills
+  stop Pig | Overlake Haven Waypoint [&BBMAAAA=] | Howler/1 | 2270:13 | Wolf Totem
+trip Metrica Province
+  stop Lightning Bug | Anthill Waypoint [&BLAEAAA=] | Howler/1 | 2270:10 | Wolf Totem
+  stop Osprey | Artergon Waypoint [&BLMEAAA=] | Howler/1 | 2270:12 | Wolf Totem
+  stop Mosquito | Jeztar Falls Waypoint [&BEEAAAA=] | Howler/1 | 2270:11 | Wolf Totem
+trip Harathi Hinterlands
+  stop Crow | Grey Gritta's Waypoint [&BKkAAAA=] | Howler/1 | 2270:5 | Wolf Totem
+  stop Rat | Grey Gritta's Waypoint [&BKkAAAA=] | Howler/1 | 2270:16 | Wolf Totem
+  stop Crab | Nightguard Waypoint [&BKoAAAA=] | Howler/1 | 2270:4 | Wolf Totem
+trip Queensdale
+  stop Spider | - - | Howler/1 | 2270:20 | Wolf Totem
+  stop Frog | Phinney Waypoint [&BPMAAAA=] | Howler/1 | 2270:8 | Wolf Totem
+  stop Sparkfly | Phinney Waypoint [&BPMAAAA=] | Howler/1 | 2270:19 | Wolf Totem
+trip Wayfarer Foothills
+  stop Snow Owl | Darkriven Waypoint [&BHUBAAA=] | Howler/1 | 2270:18 | Wolf Totem
+  stop Raven | Zelechor Hot Springs Waypoint [&BHcBAAA=] | Howler/1 | 2270:17 | Wolf Totem
+trip Lornar's Pass
+  stop Deer | Afgar's Waypoint [&BFMGAAA=] | Howler/1 | 2270:6 | Wolf Totem
+  stop Eagle | Vanjir's Stead Waypoint [&BOUAAAA=] | Howler/1 | 2270:7 | Wolf Totem
+trip Gendarran Fields
+  stop Raccoon | Provern Shore Waypoint [&BOQAAAA=] | Howler/1 | 2270:15 | Wolf Totem
+trip Brisban Wildlands
+  stop Bull | Triforge Point Waypoint [&BGQAAAA=] | Howler/1 | 2270:2 | Wolf Totem
+trip Mount Maelstrom
+  finish Howler/2 | 2588:0 2588:1 2588:2 2588:3 2588:4 2588:5 2588:6 2588:7 2588:8 2588:9 2588:10 2588:11 2588:12 | Craft: Basic Elder Wood Warhorn Requisition, The Art of Woodworking: Horn Edition, Balanced Horn, The Art of Forging: Warhorn Mouthpiece Edition, Weighted Warhorn Mouthpiece, Superior Warhorn Forging Tools · Get: Desert Magics: Warhorn Edition (Requires 1000 Bandit Crests), Jungle Magics: Warhorn Edition (Requires 400 Geodes), Old World Magics: Warhorn Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Warhorn Edition (Requires 100 Karka Shells), Stabilizing Magics: Warhorn Edition (Requires 25 Stabilizing Matrices) · Buy: Howler Vol. 2 · Craft, then salvage: Howl Experiment
+  unlock Howler/3
+  stop Disguise yourself and gather special roots for Drysdan's medicine | Broken Arrow Waypoint [&BNACAAA=] | Howler/3 | 2260:10 | 
+  stop Crusader Aliyana | Murkvale Waypoint [&BMcCAAA=] | Howler/3 | 2260:23 | 
+trip Metrica Province
+  stop Old Oola Lab | Akk Wilds Waypoint [&BEIAAAA=] | Howler/3 | 2260:13 | Energy Crystal
+trip Hoelbrak
+  stop Lost Spirits' Hallow | Legends Waypoint [&BIwDAAA=] | Howler/3 | 2260:2 | 
+trip Iron Marches
+  stop Defeat Bria to rescue the captured cubs | Hellion Waypoint [&BOYBAAA=] | Howler/3 | 2260:7 | 
+trip Snowden Drifts
+  stop Owl's Abattoir | Owl Waypoint [&BMEAAAA=] | Howler/3 | 2260:4 | 
+trip Lornar's Pass
+  stop Underworld Essence | False River Waypoint [&BDEHAAA=] | Howler/3 | 2260:19 | 
+  stop Leopardshadow Shrine | Icedevil's Waypoint [&BFEGAAA=] | Howler/3 | 2260:1 | 
+  stop Ravenbeak Shrine | Mistriven Waypoint [&BJkBAAA=] | Howler/3 | 2260:0 | 
+  stop Wolfpaw Shrine | Vanjir's Stead Waypoint [&BOUAAAA=] | Howler/3 | 2260:3 | 
+trip Plains of Ashford
+  stop Human's Lament | Watchcrag Tower Waypoint [&BIgBAAA=] | Howler/3 | 2260:12 | 
+trip Wayfarer Foothills
+  stop Shaman Vigmarr | Outcast's Waypoint [&BHIBAAA=] | Howler/3 | 2260:32 | 
+  stop Shaman's Rookery | Zelechor Hot Springs Waypoint [&BHcBAAA=] | Howler/3 | 2260:6 | 
+trip Gendarran Fields
+  stop Captain Greywind | Lionbridge Waypoint [&BJsDAAA=] | Howler/3 | 2260:21 | 
+  stop Anton | Snowblind Waypoint [&BMwDAAA=] | Howler/3 | 2260:26 | 
+trip Harathi Hinterlands
+  stop Tenad the Faithful | Demetra Waypoint [&BKsAAAA=] | Howler/3 | 2260:24 | 
+  stop Veteran "Slick" Ricki | Grey Gritta's Waypoint [&BKkAAAA=] | Howler/3 | 2260:28 | 
+  stop Fawcett's Bounty | Seraph's Landing Waypoint [&BKcAAAA=] | Howler/3 | 2260:30 | 
+trip Queensdale
+  stop Lady in White | Garrison Waypoint [&BPEAAAA=] | Howler/3 | 2260:14 | 
+  stop Temple of the Ages | Godslost Waypoint [&BPwAAAA=] | Howler/3 | 2260:18 | 
+  stop Cicely Otterly | Orchard Waypoint [&BEQDAAA=] | Howler/3 | 2260:22 | 
+  stop Shadow Behemoth | Swamplost Haven Waypoint [&BPcAAAA=] | Howler/3 | 2260:8 | 
+trip Malchor's Leap
+  stop Statue of Dwayna | Tempest Waypoint [&BLACAAA=] | Howler/3 | 2260:31 | 
+trip Sparkfly Fen
+  stop Veteran Captain Ferrine | Fort Cadence Waypoint [&BMUBAAA=] | Howler/3 | 2260:11 | 
+trip Dredgehaunt Cliffs
+  stop Veteran Jotun Spirit | Hessdallen Kenning Waypoint [&BF0CAAA=] | Howler/3 | 2260:16 | 
+  stop Veteran Bear Spirit | Toran Hollow Waypoint [&BFwCAAA=] | Howler/3 | 2260:5 | 
+  stop Protect Scholar Dane while she closes the portal | Wyrmblood Waypoint [&BGUCAAA=] | Howler/3 | 2260:17 | 
+trip Lion's Arch
+  stop Captain Weyandt | Farshore Waypoint [&BDMEAAA=] | Howler/3 | 2260:9 | 
+trip Brisban Wildlands
+  stop Return the arboreal spirit to its husk, and drive away the hylek | Mirkrise Waypoint [&BHYAAAA=] | Howler/3 | 2260:27 | 
+  stop Champion Demagogue | Triforge Point Waypoint [&BGQAAAA=] | Howler/3 | 2260:20 | 
+  stop Recover the Revered Terebinth from the Nightmare Court | Watchful Source Waypoint [&BFwAAAA=] | Howler/3 | 2260:25 | 
+end Howler/3 | 2260:15 2260:29 2260:33 2260:34 | Get: Ghostly Outlook, Ghostly Perspective · Buy: Howler Vol. 3 · Craft, then salvage: Perfected Warhorn

@@ -1,0 +1,62 @@
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Threading.Tasks;
+using LegendaryPlanner.Core;
+using Newtonsoft.Json;
+using Xunit;
+
+namespace LegendaryPlanner.Tests {
+
+    /// <summary>
+    /// The C# planner has to give the website's answer, line for line: every trip, stop, order,
+    /// preparation, item to bring and total. The files come from tools/make-golden.mjs, which
+    /// runs the website's own planner.
+    /// </summary>
+    public class GoldenTests {
+        private sealed class Case {
+            public List<string> Weapons { get; set; }
+            public List<AchievementProgress> Progress { get; set; }
+            public List<string> Ticks { get; set; }
+            public int Runs { get; set; }
+        }
+
+        [Fact]
+        public void EveryCaseMatchesTheJavaScriptPlanner() {
+            var files = Directory.GetFiles(Path.Combine(TestData.Folder, "Golden"), "*.txt");
+            Assert.True(files.Length >= 30, $"Only {files.Length} golden files found");
+            var differences = files.AsParallel().WithDegreeOfParallelism(System.Math.Min(6, System.Environment.ProcessorCount)).Select(Compare).Where(d => d != null).OrderBy(d => d).ToList();
+            Assert.True(differences.Count == 0, string.Join("\n\n", differences));
+        }
+
+        private static string Compare(string file) {
+            var lines = File.ReadAllLines(file);
+            var c = JsonConvert.DeserializeObject<Case>(lines[0]);
+            var input = new Progress(c.Progress, c.Ticks).Remaining(TestData.Route.Weapons, c.Weapons);
+            var actual = Describe(Planner.Run(input, TestData.Route, c.Runs)).ToList();
+            var expected = lines.Skip(1).ToList();
+            for (int i = 0; i < System.Math.Max(actual.Count, expected.Count); i++) {
+                string want = i < expected.Count ? expected[i] : "(nothing)";
+                string got = i < actual.Count ? actual[i] : "(nothing)";
+                if (want != got) return $"{Path.GetFileName(file)}, line {i + 2}:\n  JavaScript: {want}\n  C#:         {got}";
+            }
+            return null;
+        }
+
+        private static IEnumerable<string> Describe(Plan plan) {
+            string Serves(IEnumerable<Stage> stages) => string.Join(", ", stages.Select(s => $"{s.Weapon}/{s.Part}"));
+            string Listing(Preparation p) => $"{p.Stage.Weapon}/{p.Stage.Part} | {string.Join(" ", p.Steps.Select(s => s.Key))} | {string.Join(" · ", p.ByAction().Select(a => $"{a.Verb}: {a.Names}"))}";
+            var x = plan.Summary;
+            yield return $"summary weapons={x.Weapons} stops={x.Stops}/{x.StopsSeparately} minimum={x.StopsMinimum} trips={x.Trips}/{x.TripsSeparately}";
+            foreach (var t in plan.Trips) {
+                yield return $"trip {t.Area}";
+                foreach (var p in t.Finish) yield return $"  finish {Listing(p)}";
+                if (t.Unlock.Count > 0) yield return $"  unlock {Serves(t.Unlock)}";
+                foreach (var p in t.Make) yield return $"  make {Listing(p)}";
+                foreach (var s in t.Stops)
+                    yield return $"  stop {s.Target}{(s.ReturnVisit ? " (return)" : "")} | {s.Waypoint ?? "-"} {s.Code ?? "-"} | {Serves(s.Serves)} | {string.Join(" ", s.Steps.Select(k => k.Key))} | {string.Join(", ", s.Bring.Select(b => string.IsNullOrEmpty(b.How) ? b.Name : $"{b.Name} ({b.How})"))}";
+            }
+            foreach (var p in plan.AtTheEnd) yield return $"end {Listing(p)}";
+        }
+    }
+}

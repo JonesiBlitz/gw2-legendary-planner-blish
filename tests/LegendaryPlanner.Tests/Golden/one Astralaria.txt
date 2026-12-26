@@ -1,0 +1,147 @@
+{"weapons":["Astralaria"],"progress":[],"ticks":[],"runs":60}
+summary weapons=1 stops=79/79 minimum=75 trips=54/47
+trip Wayfarer Foothills
+  unlock Astralaria/1
+  stop Albin Chronicler | Twinspur Haven Waypoint [&BH0BAAA=] | Astralaria/1 | 2571:14 | 
+trip Snowden Drifts
+  stop King Jalis's Refuge | Highpass Haven Waypoint [&BLUAAAA=] | Astralaria/1 | 2571:17 | 
+trip Dredgehaunt Cliffs
+  stop Help Gerrvid search the ruins for treasure | Nottowr Fault Waypoint [&BGACAAA=] | Astralaria/1 | 2571:7 | 
+  stop Tomb of Blackpowder | Steelbrachen Waypoint [&BFsCAAA=] | Astralaria/1 | 2571:8 | 
+  stop Heimdahl's Last Stand | Steelbrachen Waypoint [&BFsCAAA=] | Astralaria/1 | 2571:12 | 
+  stop Leaning Grade | Toran Hollow Waypoint [&BFwCAAA=] | Astralaria/1 | 2571:10 | 
+  stop Ghost Stones | Wyrmblood Waypoint [&BGUCAAA=] | Astralaria/1 | 2571:11 | 
+trip Dry Top
+  stop Primeval Runescroll | - - | Astralaria/1 | 2571:15 | 
+  stop Omadd's Machine | Repair Station Waypoint [&BJcHAAA=] | Astralaria/1 | 2571:9 | 
+trip Cursed Shore
+  stop Reliquary Vault | Jofast's Waypoint [&BB0DAAA=] | Astralaria/1 | 2571:13 | 
+  stop Buried Archives | Shipwreck Rock Waypoint [&BOQGAAA=] | Astralaria/1 | 2571:0 | 
+trip Divinity's Reach
+  stop Chamber of Ministers | Ministers Waypoint [&BP4EAAA=] | Astralaria/1 | 2571:2 | 
+trip Metrica Province
+  stop Old Oola Lab | Akk Wilds Waypoint [&BEIAAAA=] | Astralaria/1 | 2571:4 | 
+trip Lornar's Pass
+  stop The Durmand Priory | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/1 | 2571:1 | 
+  stop Ogden Stonehealer | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/1 | 2571:18 | 
+trip Tangled Depths
+  stop Zinn's Print-o-Matic | Rata Novus Waypoint [&BAMIAAA=] | Astralaria/1 | 2571:3 | 
+trip Auric Basin
+  stop Tarir, the Forgotten City | Forgotten City Waypoint [&BMYHAAA=] | Astralaria/1 | 2571:5 2571:6 | 
+trip Fractals of the Mists
+  stop Cliffside Fractal | - - | Astralaria/1 | 2571:16 | 
+trip Fireheart Rise
+  finish Astralaria/2 | 2447:0 2447:1 2447:2 2447:3 2447:4 2447:5 2447:6 2447:7 2447:8 2447:9 2447:10 2447:11 2447:12 2447:13 | Craft: The Art of Forging: Axe Blade Edition Vol. 2, Honed Axe Blade (Craft the recipe unlocked by completing The Art of Forging: Axe Blade Edition Vol. 2), The Art of Woodworking: Axe Haft Edition Vol. 2, Weighted Axe Haft (Craft the recipe unlocked by completing The Art of Woodworking: Axe Haft Edition Vol. 2), Precise Axe Forging Tools, Basic Axe Requisition (Craft 250 Basic Mithril Axe) · Get: Desert Magics: Axe Edition Vol. 2 (Requires 1000 Bandit Crests), Jungle Magics: Axe Edition Vol. 2 (Requires 400 Geodes), Old World Magics: Axe Edition Vol. 2 (Requires 100 Obsidian Shards), Ancient Water Magics: Axe Edition Vol. 2 (Requires 100 Karka Shells), Herbal Magics: Axe Edition Vol. 2 (Requires 25 Passion Flowers), Stabilizing Magics: Axe Edition Vol. 2 (Requires 25 Stabilizing Matrices) · Buy: Astralaria Vol. 2 · Craft, then salvage: The Device
+  unlock Astralaria/3
+  make Astralaria/3 | 2433:8 | Craft: Obsidian Magma Container
+  stop Champion Flame Legion Effigy | Simurgh Waypoint [&BCUCAAA=] | Astralaria/3 | 2433:9 | Obsidian Magma Container
+  stop Vexa's Lab | Vidius Castrum Waypoint [&BBwCAAA=] | Astralaria/3 | 2433:18 | 
+trip Gendarran Fields
+  stop Second Aetherblade Site | Broadhollow Waypoint [&BOEAAAA=] | Astralaria/3 | 2433:14 | 
+trip Bloodtide Coast
+  stop Admiral Taidha Covington | Laughing Gull Waypoint [&BKgBAAA=] | Astralaria/3 | 2433:29 | 
+trip The Silverwastes
+  stop Retrospective Runaround | - - | Astralaria/3 | 2433:21 | 
+trip Tangled Depths
+  stop Legendary Chak Gerent | Ogre Camp Waypoint [&BMwHAAA=] | Astralaria/3 | 2433:27 | 
+  stop SCAR Bivouac | SCAR Camp Waypoint [&BAAIAAA=] | Astralaria/3 | 2433:16 | 
+trip Divinity's Reach
+  stop Central Plaza | Palace Waypoint [&BCkDAAA=] | Astralaria/3 | 2433:25 | 
+trip Metrica Province
+  stop C.L.E.A.N. Researcher Borpp | Survivor's Encampment Waypoint [&BEYAAAA=] | Astralaria/3 | 2433:4 | 
+  stop Fire Elemental | Muridian Waypoint [&BEcAAAA=] | Astralaria/3 | 2433:5 | Thaumanova Flames Siphon
+trip Fractals of the Mists
+  make Astralaria/3 | 2433:10 | Craft: Mists Imbued Jar
+  stop Volcanic Fractal | - - | Astralaria/3 | 2433:11 | Mists Imbued Jar
+  stop Molten Boss Fractal | - - | Astralaria/3 | 2433:13 | 
+  stop Uncategorized Fractal | - - | Astralaria/3 | 2433:17 | 
+trip Auric Basin
+  stop Mossheart Walk | Chak Hollow Waypoint [&BEkIAAA=] | Astralaria/3 | 2433:20 | 
+  stop Exalted Mastery Vendor | Forgotten City Waypoint [&BMYHAAA=] | Astralaria/3 | 2433:sheet-of-aurillium | 
+trip Verdant Brink
+  make Astralaria/3 | 2433:2 | Craft: Aurillium Capsule
+  stop Pact Airship Strut | - - | Astralaria/3 | 2433:24 | Flying Circus: Silver
+  stop Night and the Enemy | Pact Encampment Waypoint [&BAgIAAA=] | Astralaria/3 | 2433:3 | Aurillium Capsule
+trip Mount Maelstrom
+  make Astralaria/3 | 2433:6 | Craft: Quartz Vial
+  stop Megadestroyer | Maelstrom's Waypoint [&BM0CAAA=] | Astralaria/3 | 2433:7 | Quartz Vial
+trip Iron Marches
+  stop Ironhead Lake | Dewclaw Waypoint [&BOIBAAA=] | Astralaria/3 | 2433:1 | Wyvern's Liquid Fire, Elemental Flames, Destroyer's Heat, Flame Effigy Embers, Fire Imbued Heart
+trip Blazeridge Steppes
+  stop Tail of the Star God | Gastor Gullet Waypoint [&BE8DAAA=] | Astralaria/3 | 2433:26 | 
+trip Straits of Devastation
+  stop Champion Risen Captain | Sentry Waypoint [&BPsCAAA=] | Astralaria/3 | 2433:19 | 
+trip Dry Top
+  stop Scarlet Briar | Prosperity Waypoint [&BHoHAAA=] | Astralaria/3 | 2433:22 | Salvaged Compass, Damaged Airship Compass, Ancient Orrian Compass, Elder Dragons and Star Navigation Theories Vol. III
+trip Lornar's Pass
+  make Astralaria/3 | 2433:15 2433:0 | Get: Steam Cogs · Buy the recipe and craft: Meteorite Ingot
+  stop The Durmand Priory | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/3 | 2433:12 2433:30 | Stabilizing Gyroscope, Aetherblade Gearbox Mechanism, Steam Cogs, Charr Helicopter Gearbox, Mists Enchanted Mechanism, Ancient Runed Tablet, Meteorite Ingot
+trip Kessex Hills
+  finish Astralaria/3 | 2433:23 2433:28 2433:31 2433:32 | Buy the recipe and craft: Rune Enchanted Rings, Runed Sphere Casing · Buy: Astralaria Vol. 3 · Craft, then salvage: The Apparatus
+  unlock Astralaria/4
+  stop The Collapsed Observatory | Cereboth Waypoint [&BBIAAAA=] | Astralaria/4 | 2268:3 | 
+trip Dragon's Stand
+  stop Serenity's Cove | Dragon's Domain Northern Waypoint [&BK4IAAA=] | Astralaria/4 | 2268:46 | 
+  stop Mordremoth | Dragon's Domain Southern Waypoint [&BFcIAAA=] | Astralaria/4 | 2268:41 | 
+trip Malchor's Leap
+  stop Statue of Dwayna | Tempest Waypoint [&BLACAAA=] | Astralaria/4 | 2268:10 | 
+trip Tangled Depths
+  stop Ley-Line Hub Energy | - - | Astralaria/4 | 2268:43 | 
+  stop Ley-Line Confluence | Ley-Line Confluence Waypoint [&BPUHAAA=] | Astralaria/4 | 2268:44 | 
+trip Sparkfly Fen
+  stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | Astralaria/4 | 2268:38 | 
+trip Queensdale
+  stop Temple of the Ages | Godslost Waypoint [&BPwAAAA=] | Astralaria/4 | 2268:49 | Quartz Crystal
+trip Instances and other places
+  stop Deranged Spirit | - - | Astralaria/4 | 2268:50 | 
+trip Southsun Cove
+  stop Legendary Karka Queen | Camp Karka Waypoint [&BNcGAAA=] | Astralaria/4 | 2268:13 | 
+trip Cursed Shore
+  stop Ensure that the Pact holds the Gates of Arah | Arah Waypoint [&BCADAAA=] | Astralaria/4 | 2268:8 | 
+  stop Risen High Wizard | Arah Waypoint [&BCADAAA=] | Astralaria/4 | 2268:11 | 
+trip Fractals of the Mists
+  stop Swampland Fractal | - - | Astralaria/4 | 2268:15 | 
+  stop Aetherblade Fractal | - - | Astralaria/4 | 2268:19 | 
+  stop Solid Ocean Fractal | - - | Astralaria/4 | 2268:48 | 
+trip Auric Basin
+  stop Hollow Saurian Bone | - - | Astralaria/4 | 2268:9 | 
+  stop Exalted Energy | - - | Astralaria/4 | 2268:45 | 
+  stop Sage Salim | Forgotten City Waypoint [&BMYHAAA=] | Astralaria/4 | 2268:51 | 
+trip Mount Maelstrom
+  stop Inquest Golem Mark II | Old Sledge Site Waypoint [&BNQCAAA=] | Astralaria/4 | 2268:5 | 
+trip Lornar's Pass
+  stop Ogden Stonehealer | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/4 | 2268:17 | 
+  stop Windy Cave | Mistriven Waypoint [&BJkBAAA=] | Astralaria/4 | 2268:16 | 
+trip Straits of Devastation
+  stop Scholar Fryxx | Thunderhead Waypoint [&BPACAAA=] | Astralaria/4 | 2268:18 | 
+trip Dredgehaunt Cliffs
+  stop Champion Dredge Commissar | Sorrow's Embrace Waypoint [&BD8FAAA=] | Astralaria/4 | 2268:7 | 
+trip Lornar's Pass
+  make Astralaria/4 | 2268:6 2268:12 2268:14 2268:4 | Buy the recipe and craft: Counterweighting Mechanism, Finely Tuned Watchwork Mechanism, Star Charter's Bag · Get: Krait Oil
+  stop The Durmand Priory | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/4 | 2268:0 2268:1 2268:2 | Incomplete Star Charts, Star Charter's Bag, Ogden's Notes, Counterweighting Mechanism, Dredge Cogs, Magnification Lens, Hollow Saurian Bone, Ancient Charting Device, Ancient Planetarium Slide, Finely Tuned Watchwork Mechanism, Flawless Ancient Karka Husk
+trip Dredgehaunt Cliffs
+  stop Tribulation Rift Scaffolding | Sorrow's Embrace Waypoint [&BD8FAAA=] | Astralaria/4 | 2268:34 | Celestial Cartographer's Gear
+trip Auric Basin
+  stop Balthazar's Rest | Southwatch Waypoint [&BAIIAAA=] | Astralaria/4 | 2268:24 | Celestial Cartographer's Gear
+trip Frostgorge Sound
+  stop Shattered Ice Ruins | Ice Floe Waypoint [&BH4CAAA=] | Astralaria/4 | 2268:35 | Celestial Cartographer's Gear
+  stop Shifting Waves | Path of Starry Skies Waypoint [&BHsCAAA=] | Astralaria/4 | 2268:32 | Celestial Cartographer's Gear
+  stop Claw of Jormag | Watchful Waypoint [&BH0CAAA=] | Astralaria/4 | 2268:39 | 
+trip Blazeridge Steppes
+  stop The Shatterer | Lowland Burns Waypoint [&BE4DAAA=] | Astralaria/4 | 2268:40 | 
+  stop Steeleye Span | Steeleye Waypoint [&BPoBAAA=] | Astralaria/4 | 2268:29 | Celestial Cartographer's Gear
+trip Divinity's Reach
+  stop Ossan Quarter | Ossan Waypoint [&BC0DAAA=] | Astralaria/4 | 2268:25 | Celestial Cartographer's Gear
+trip Straits of Devastation
+  stop Vizier's Tower | Lone Post Waypoint [&BPcCAAA=] | Astralaria/4 | 2268:22 | Celestial Cartographer's Gear
+trip Mount Maelstrom
+  stop Hidden Garden | Crucible of Eternity Waypoint [&BEIFAAA=] | Astralaria/4 | 2268:23 | Celestial Cartographer's Gear
+trip Diessa Plateau
+  stop Wall Breach Blitz | Breached Wall Waypoint [&BGEBAAA=] | Astralaria/4 | 2268:28 | Celestial Cartographer's Gear
+trip Verdant Brink
+  stop Night and the Enemy | Pact Encampment Waypoint [&BAgIAAA=] | Astralaria/4 | 2268:30 | Celestial Cartographer's Gear
+trip Fractals of the Mists
+  stop Urban Battleground Fractal | - - | Astralaria/4 | 2268:27 | Celestial Cartographer's Gear
+trip Lornar's Pass
+  stop Griffonrook Run | False Lake Waypoint [&BOgAAAA=] | Astralaria/4 | 2268:33 | Celestial Cartographer's Gear
+end Astralaria/4 | 2268:21 2268:26 2268:31 2268:20 2268:37 2268:42 2268:47 2268:36 2268:52 2268:53 | Get: Human Constellation Chapter, Charr Constellation Chapter, Norn Constellation Chapter, Magic of the Elder Dragons · Buy the recipe and craft: Tyrian Constellation Almanac · Craft: Power of the Ley Lines, Energy of the Mists, Cosmic Power, The Mechanism · Buy: Astralaria Vol. 4

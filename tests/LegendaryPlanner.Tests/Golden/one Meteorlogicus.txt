@@ -1,0 +1,73 @@
+{"weapons":["Meteorlogicus"],"progress":[],"ticks":[],"runs":60}
+summary weapons=1 stops=40/40 minimum=39 trips=27/27
+trip Instances and other places
+  unlock Meteorlogicus/1
+  stop Ember | - - | Meteorlogicus/1 | 2441:10 | 
+  stop Air Elemental | - - | Meteorlogicus/1 | 2441:13 | 
+trip Southsun Cove
+  stop Pearl Islet | Pearl Islet Waypoint [&BNUGAAA=] | Meteorlogicus/1 | 2441:7 | 
+trip The Grove
+  stop The House of Aife | Ronan's Waypoint [&BLwEAAA=] | Meteorlogicus/1 | 2441:8 | 
+trip Mount Maelstrom
+  stop Hidden Garden | Crucible of Eternity Waypoint [&BEIFAAA=] | Meteorlogicus/1 | 2441:3 2441:5 | 
+trip Verdant Brink
+  stop Sandstorm! | Pact Encampment Waypoint [&BAgIAAA=] | Meteorlogicus/1 | 2441:1 | 
+trip Iron Marches
+  stop Champion Drakin Cinderspire | Gladefall Waypoint [&BO4BAAA=] | Meteorlogicus/1 | 2441:11 | 
+  stop Chaos Crystal Cavern | Old Piken Ruins Waypoint [&BOQBAAA=] | Meteorlogicus/1 | 2441:6 | 
+trip Wayfarer Foothills
+  stop Ice Elemental | Crossroads Haven Waypoint [&BHkBAAA=] | Meteorlogicus/1 | 2441:9 2441:12 | 
+trip Cursed Shore
+  stop Priest of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | Meteorlogicus/1 | 2441:4 | 
+  stop Temple of Melandru | Verdance Waypoint [&BBsDAAA=] | Meteorlogicus/1 | 2441:14 | 
+trip Dry Top
+  stop Dust Mite Twister | Restoration Refuge Waypoint [&BIgHAAA=] | Meteorlogicus/1 | 2441:2 | 
+trip Fractals of the Mists
+  stop Snowblind Fractal | - - | Meteorlogicus/1 | 2441:0 | 
+trip Rata Sum
+  finish Meteorlogicus/2 | 2391:0 2391:1 2391:2 2391:3 2391:4 2391:5 2391:6 2391:7 2391:8 2391:9 2391:10 | Craft: The Art of Woodworking: Scepter Core Edition, Polished Scepter Core, The Art of Woodworking: Scepter Rod Edition, Balanced Scepter Rod · Get: Desert Magics: Scepter Edition (Requires 1000 Bandit Crests), Jungle Magics: Scepter Edition (Requires 400 Geodes), Old World Magics: Scepter Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Scepter Edition (Requires 100 Karka Shells), Stabilizing Magics: Scepter Edition (Requires 25 Stabilizing Matrices) · Buy: Meteorlogicus Vol. 2 · Craft, then salvage: Storm Experiment
+  unlock Meteorlogicus/3
+  stop Intrusion Incarceration | - - | Meteorlogicus/3 | 2449:1 | 
+trip Blazeridge Steppes
+  stop InGenium Research Facility | Brandview Waypoint [&BAQCAAA=] | Meteorlogicus/3 | 2449:3 | 
+  stop Wark | Brokentooth Maw Waypoint [&BAICAAA=] | Meteorlogicus/3 | 2449:26 | 
+trip Dry Top
+  stop Rescue the captive Zephyrites | Dry Top Entry Waypoint [&BIAHAAA=] | Meteorlogicus/3 | 2449:2 | 
+trip Cursed Shore
+  stop Temple of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | Meteorlogicus/3 | 2449:24 | 
+  stop Temple of Melandru | Verdance Waypoint [&BBsDAAA=] | Meteorlogicus/3 | 2449:7 | 
+trip Caledon Forest
+  stop Locate and kill the transformed krait witch | Sperrins Waypoint [&BDkBAAA=] | Meteorlogicus/3 | 2449:22 | 
+trip Sparkfly Fen
+  stop Hexfoundry Unhinged | Darkweather Waypoint [&BM0BAAA=] | Meteorlogicus/3 | 2449:19 | 
+trip Iron Marches
+  stop Defeat Bria to rescue the captured cubs | Hellion Waypoint [&BOYBAAA=] | Meteorlogicus/3 | 2449:18 | 
+trip Timberline Falls
+  stop Champion Frainn | Ogduk Waypoint [&BE0CAAA=] | Meteorlogicus/3 | 2449:11 | 
+trip Fractals of the Mists
+  stop Volcanic Fractal | - - | Meteorlogicus/3 | 2449:8 | 
+  stop Cliffside Fractal | - - | Meteorlogicus/3 | 2449:9 | 
+  stop Molten Furnace Fractal | - - | Meteorlogicus/3 | 2449:15 | 
+trip Kessex Hills
+  stop Tillee | Darkwound Waypoint [&BBEAAAA=] | Meteorlogicus/3 | 2449:4 | 
+  stop Moogooloo | Viathan Waypoint [&BBAAAAA=] | Meteorlogicus/3 | 2449:16 | 
+trip Straits of Devastation
+  stop Temple of Balthazar | - - | Meteorlogicus/3 | 2449:25 | 
+trip Dredgehaunt Cliffs
+  stop Forsaken Halls | Nottowr Fault Waypoint [&BGACAAA=] | Meteorlogicus/3 | 2449:10 | 
+trip Diessa Plateau
+  stop Put on a cow disguise and demonstrate techniques to the cows | Charradis Estate Waypoint [&BGABAAA=] | Meteorlogicus/3 | 2449:14 | 
+  stop Disguise yourself as a Flame Legion soldier and attack the Separatist camp | Nageling Waypoint [&BN0AAAA=] | Meteorlogicus/3 | 2449:20 | 
+trip Fireheart Rise
+  stop Atrox Castrum | Apostate Waypoint [&BB0CAAA=] | Meteorlogicus/3 | 2449:21 | 
+  stop Orma | Havoc Waypoint [&BBsCAAA=] | Meteorlogicus/3 | 2449:13 | 
+  stop Vexa | Vidius Castrum Waypoint [&BBwCAAA=] | Meteorlogicus/3 | 2449:0 | 
+trip Malchor's Leap
+  stop Cathedral of Eternal Radiance | Lyssa Waypoint [&BK0CAAA=] | Meteorlogicus/3 | 2449:17 | 
+  stop Cathedral of Zephyrs | Tempest Waypoint [&BLACAAA=] | Meteorlogicus/3 | 2449:23 | 
+  stop Bauxite Alchemicals | Versoconjouring Waypoint [&BLECAAA=] | Meteorlogicus/3 | 2449:6 | 
+trip Wayfarer Foothills
+  stop Defend Ulfred while he creates the ice sculpture | Grawlenfjord Waypoint [&BMMDAAA=] | Meteorlogicus/3 | 2449:12 | 
+trip Bloodtide Coast
+  stop Professor Portmatt's Lab | Sorrowful Waypoint [&BKQBAAA=] | Meteorlogicus/3 | 2449:5 | 
+end Meteorlogicus/3 | 2449:27 2449:28 | Buy: Meteorlogicus Vol. 3 · Craft, then salvage: Perfected Scepter

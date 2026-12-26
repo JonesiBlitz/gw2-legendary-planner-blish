@@ -1,0 +1,159 @@
+{"weapons":["HOPE"],"progress":[],"ticks":[],"runs":60}
+summary weapons=1 stops=89/86 minimum=86 trips=58/47
+trip Straits of Devastation
+  unlock HOPE/1
+  stop Lightfoot Passage | Fort Trinity Waypoint [&BO4CAAA=] | HOPE/1 | 2450:4 | 
+trip Caledon Forest
+  stop Defend Annwen's wardens from the hylek raid | Hamlet of Annwen Waypoint [&BD8BAAA=] | HOPE/1 | 2450:5 | 
+  stop Female Mosquito | Sleive's Waypoint [&BP4FAAA=] | HOPE/1 | 2450:3 | 
+  stop Atzintli | Sperrins Waypoint [&BDkBAAA=] | HOPE/1 | 2450:16 | 
+  stop Great Jungle Wurm | Twilight Arbor Waypoint [&BEEFAAA=] | HOPE/1 | 2450:9 | 
+  stop Tears of Itlaocol | Falias Thorp Waypoint [&BD4BAAA=] | HOPE/1 | 2450:2 | Deadly Nightshade, Mosquito Blood, Hylek Dart Poison Gland
+trip Verdant Brink
+  stop Champion Mayatl the Fierce | Jaka Itzel Waypoint [&BOAHAAA=] | HOPE/1 | 2450:15 | 
+  stop Jaka Itzel | Jaka Itzel Waypoint [&BOAHAAA=] | HOPE/1 | 2450:17 | 
+trip Metrica Province
+  stop Cook Huelic | Desider Atum Waypoint [&BEgAAAA=] | HOPE/1 | 2450:8 | 
+trip Dry Top
+  stop Challenge and spar with Nochtli | Prosperity Waypoint [&BHoHAAA=] | HOPE/1 | 2450:12 | 
+trip Queensdale
+  stop Defend the beehives from hungry bears | Vale Waypoint [&BPQAAAA=] | HOPE/1 | 2450:10 | 
+trip Fractals of the Mists
+  stop Swampland Fractal | - - | HOPE/1 | 2450:18 | 
+trip Sparkfly Fen
+  stop Cuadinti | Zintl Holy Grounds Waypoint [&BMgBAAA=] | HOPE/1 | 2450:14 | Fire Bug Larva, Sun God's Vial, Frog's Breath, Bloomhunger Sap
+trip Timberline Falls
+  stop Atlalli, Master Alchemist | Eztlitl Grounds Waypoint [&BEoCAAA=] | HOPE/1 | 2450:0 2450:1 2450:11 2450:13 2450:19 | Vial of Potent Hylek Poison, Raw Honey, Sun God's Breath Flask
+trip Kessex Hills
+  stop Matlal | Ireko Tradecamp Waypoint [&BAoAAAA=] | HOPE/1 | 2450:7 | Michotl Tribe's Herbs, Jar of Wurmswort, Filtered Honey, Mamnoon Aloe
+trip Timberline Falls
+  stop Atlalli, Master Alchemist (return) | Eztlitl Grounds Waypoint [&BEoCAAA=] | HOPE/1 | 2450:6 | Vial of Healing Breath
+trip Mount Maelstrom
+  finish HOPE/2 | 2354:0 2354:1 2354:2 2354:3 2354:4 2354:5 2354:6 2354:7 2354:8 2354:9 2354:10 2354:11 2354:12 2354:13 | Craft: The Art of Woodworking: Pistol Frame Edition Vol. 2, Mechanical Pistol Frame, The Art of Forging: Pistol Barrel Edition Vol. 2, Precise Pistol Barrel, Precise Pistol Forging Tools, Basic Pistol Requisition · Get: Desert Magics: Pistol Edition Vol. 2 (Requires 1000 Bandit Crests), Jungle Magics: Pistol Edition Vol. 2 (Requires 400 Geodes), Old World Magics: Pistol Edition Vol. 2 (Requires 100 Obsidian Shards), Ancient Water Magics: Pistol Edition Vol. 2 (Requires 100 Karka Shells), Herbal Magics: Pistol Edition Vol. 2 (Requires 25 Passion Flowers), Stabilizing Magics: Pistol Edition Vol. 2 (Requires 25 Stabilizing Matrices) · Buy: HOPE Vol. 2 · Craft, then salvage: Research
+  unlock HOPE/3
+  stop Toil for the Coil | - - | HOPE/3 | 2556:8 | 
+  stop Conundrum Cubed | Govoran Waypoint [&BMgCAAA=] | HOPE/3 | 2556:17 | 
+  stop Lightbringer Krentch | Irwin Isle Waypoint [&BNICAAA=] | HOPE/3 | 2556:9 | 
+  stop Defeat the Inquest's golem Mark II | Old Sledge Site Waypoint [&BNQCAAA=] | HOPE/3 | 2556:2 | 
+trip Fractals of the Mists
+  stop Uncategorized Fractal | - - | HOPE/3 | 2556:3 | 
+  stop Captain Mai Trin Boss Fractal | - - | HOPE/3 | 2556:5 | 
+  stop Thaumanova Reactor Fractal | - - | HOPE/3 | 2556:6 | 
+trip Metrica Province
+  stop Fire Elemental | Muridian Waypoint [&BEcAAAA=] | HOPE/3 | 2556:1 | 
+trip Verdant Brink
+  stop Stonetwist Paths | Pact Encampment Waypoint [&BAgIAAA=] | HOPE/3 | 2556:22 | 
+trip Blazeridge Steppes
+  stop The Shatterer | Lowland Burns Waypoint [&BE4DAAA=] | HOPE/3 | 2556:11 | 
+trip Tangled Depths
+  stop Ley-Line Mercuric Compound | - - | HOPE/3 | 2556:21 | 
+  stop Ley-Line Crystal Charge | - - | HOPE/3 | 2556:16 | Empty Branded Crystal
+  stop Ley Line Node | Ogre Camp Waypoint [&BMwHAAA=] | HOPE/3 | 2556:13 | Empty Branded Crystal
+trip Dry Top
+  stop Defeat the Inquest's experimental Aspect suit | Repair Station Waypoint [&BJcHAAA=] | HOPE/3 | 2556:4 | 
+  stop Omadd's Machine | Repair Station Waypoint [&BJcHAAA=] | HOPE/3 | 2556:12 | Empty Branded Crystal
+trip Rata Sum
+  stop Snaff Memorial Lab | Magicat Court Waypoint [&BLQEAAA=] | HOPE/3 | 2556:0 | Damaged Reactor Housing, Golem Capacitor, Old Tom's New Reactor, Aspect Elemental Reactor, Aetherized Capacitor
+trip Sparkfly Fen
+  stop Hexfoundry Unhinged | Darkweather Waypoint [&BM0BAAA=] | HOPE/3 | 2556:15 | Empty Branded Crystal
+trip Iron Marches
+  stop Chaos Crystal Cavern | Old Piken Ruins Waypoint [&BOQBAAA=] | HOPE/3 | 2556:14 | Empty Branded Crystal
+trip Sparkfly Fen
+  make HOPE/3 | 2556:10 | Get: Energized Branded Crystal
+  stop Kamma | Splintered Coast Waypoint [&BNABAAA=] | HOPE/3 | 2556:7 | Energized Branded Crystal, Experimental Reactor, Infinitely Spiraled Device, Sabotaged Weapon Parts
+trip Auric Basin
+  stop Auran the Golden Ooze | Westwatch Waypoint [&BAYIAAA=] | HOPE/3 | 2556:20 | 
+trip Timberline Falls
+  make HOPE/3 | 2556:19 | Get: Charged Auric Particles
+  stop Atlalli, Master Alchemist | Eztlitl Grounds Waypoint [&BEoCAAA=] | HOPE/3 | 2556:18 | Charged Auric Particles, Golden Oxide Compound, Ley-Line Mercuric Compound, Nuhoch Saliva
+trip Rata Sum
+  stop Snaff Memorial Lab (return) | Magicat Court Waypoint [&BLQEAAA=] | HOPE/3 | 2556:23 | Perplexing Energized Cube, Perpetual Energy Coil, Alkaline Solution, Thaumanova Anomaly Spark
+trip Sparkfly Fen
+  stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | HOPE/3 | 2556:24 | Synergetic Generator
+trip Metrica Province
+  stop Goemm the Mad | Cuatl Waypoint [&BLIEAAA=] | HOPE/3 | 2556:25 | Synergetic Generator
+trip Mount Maelstrom
+  stop Megadestroyer | Maelstrom's Waypoint [&BM0CAAA=] | HOPE/3 | 2556:27 | Synergetic Generator
+trip Dry Top
+  stop Rescue the captive Zephyrites | Dry Top Entry Waypoint [&BIAHAAA=] | HOPE/3 | 2556:26 | Synergetic Generator
+trip Auric Basin
+  stop Proximity Test: Fungus Among Us Adventure | Southwatch Waypoint [&BAIIAAA=] | HOPE/3 | 2556:28 | Synergetic Generator
+trip Verdant Brink
+  finish HOPE/3 | 2556:29 2556:30 | Buy: HOPE Vol. 3 · Craft, then salvage: Development
+  unlock HOPE/4
+  stop Legendary Wyvern Matriarch | - - | HOPE/4 | 2250:28 | 
+trip Lornar's Pass
+  stop Ogden Stonehealer | Durmand Priory Waypoint [&BOkAAAA=] | HOPE/4 | 2250:1 | 
+trip Instances and other places
+  stop Toxic Ooze | - - | HOPE/4 | 2250:26 | 
+trip Southsun Cove
+  stop Legendary Karka Queen | Camp Karka Waypoint [&BNcGAAA=] | HOPE/4 | 2250:3 | Dwarven Spell Trap
+trip Dredgehaunt Cliffs
+  stop Veteran Fleshgrazer | Nottowr Fault Waypoint [&BGACAAA=] | HOPE/4 | 2250:4 | Dwarven Spell Trap
+trip Divinity's Reach
+  stop Priestess of Dwayna | Dwayna Waypoint [&BCMDAAA=] | HOPE/4 | 2250:10 | 
+  stop Countess Anise | Palace Waypoint [&BCkDAAA=] | HOPE/4 | 2250:5 | 
+trip Blazeridge Steppes
+  stop Wark | Brokentooth Maw Waypoint [&BAICAAA=] | HOPE/4 | 2250:25 | 
+  stop Veteran Branded Spark | Kindling Waypoint [&BAMCAAA=] | HOPE/4 | 2250:11 | Pure Crystalline Phial
+trip Snowden Drifts
+  stop Vilnia Shadowsong | Scholar's Cleft Waypoint [&BLcAAAA=] | HOPE/4 | 2250:27 | 
+trip Queensdale
+  stop Veteran Fleshreaver | Godslost Waypoint [&BPwAAAA=] | HOPE/4 | 2250:2 | Dwarven Spell Trap
+  stop Farmer Eda | Orchard Waypoint [&BEQDAAA=] | HOPE/4 | 2250:36 | 
+  stop Shadow Behemoth | Swamplost Haven Waypoint [&BPcAAAA=] | HOPE/4 | 2250:15 | Pure Crystalline Phial
+trip Fireheart Rise
+  stop Champion Canyon Spider Queen | Keeper's Waypoint [&BCYCAAA=] | HOPE/4 | 2250:39 | Spider Venom Extraction Technique
+trip Caledon Forest
+  stop Spekks's Laboratory | Gleaner's Cove Waypoint [&BDcBAAA=] | HOPE/4 | 2250:18 | 
+trip Frostgorge Sound
+  stop Champion Icebrood Quaggan | Slough of Despond Waypoint [&BHwCAAA=] | HOPE/4 | 2250:12 | Pure Crystalline Phial
+trip Fractals of the Mists
+  stop Urban Battleground Fractal | - - | HOPE/4 | 2250:19 | Crystallized Magic
+trip Gendarran Fields
+  stop Champion Enraged Spider Queen | Almuten Waypoint [&BJQBAAA=] | HOPE/4 | 2250:40 | Spider Venom Extraction Technique
+trip Dry Top
+  stop Earth Elemental | Repair Station Waypoint [&BJcHAAA=] | HOPE/4 | 2250:21 | Crystallized Magic
+trip Harathi Hinterlands
+  stop Gargantula | Faun's Waypoint [&BKUAAAA=] | HOPE/4 | 2250:37 | Spider Venom Extraction Technique
+trip Cursed Shore
+  stop Risen High Wizard | Arah Waypoint [&BCADAAA=] | HOPE/4 | 2250:6 | Soul Battery Fragment
+  stop Champion Risen King | Jofast's Waypoint [&BB0DAAA=] | HOPE/4 | 2250:7 | Soul Battery Fragment
+trip Kessex Hills
+  stop Champion Toxic Spider Queen | Gap Waypoint [&BLoDAAA=] | HOPE/4 | 2250:38 | Spider Venom Extraction Technique
+trip Malchor's Leap
+  stop Champion Risen Wraith | - - | HOPE/4 | 2250:13 | Pure Crystalline Phial
+  stop Kill the Risen knight that stalks the path through the ruins | Doric's Waypoint [&BKcCAAA=] | HOPE/4 | 2250:8 | Soul Battery Fragment
+  stop Karas the Undying | Valley of Lyss Waypoint [&BKoCAAA=] | HOPE/4 | 2250:9 | Soul Battery Fragment
+trip Timberline Falls
+  stop Atlalli, Master Alchemist | Eztlitl Grounds Waypoint [&BEoCAAA=] | HOPE/4 | 2250:24 2250:30 | 
+trip Iron Marches
+  stop Champion Branded Devourer Queen | Grostogg's Kraal Waypoint [&BO8BAAA=] | HOPE/4 | 2250:33 | Ichor Extraction Technique
+  stop Old Piken Ruins | Old Piken Ruins Waypoint [&BOQBAAA=] | HOPE/4 | 2250:20 | Crystallized Magic
+trip Fields of Ruin
+  stop Kill the giant wasps in the Ebonhawke Delegation | Summit Waypoint [&BNUAAAA=] | HOPE/4 | 2250:32 | Ichor Extraction Technique
+trip Tangled Depths
+  stop King of the Jungle | Ogre Camp Waypoint [&BMwHAAA=] | HOPE/4 | 2250:34 | Ichor Extraction Technique
+  stop G.O.X. 2.0 | Rata Novus Waypoint [&BAMIAAA=] | HOPE/4 | 2250:50 | 
+  stop Rata Novus Lane | Rata Novus Waypoint [&BAMIAAA=] | HOPE/4 | 2250:31 | Ichor Extraction Technique
+trip Dragon's Stand
+  stop Mordremoth | Dragon's Domain Southern Waypoint [&BFcIAAA=] | HOPE/4 | 2250:51 2250:53 2250:54 | Incomplete Catalytic Converter
+  stop Defeat Axemaster Hareth | Dragon's Domain Southern Waypoint [&BFcIAAA=] | HOPE/4 | 2250:52 | Incomplete Catalytic Converter
+trip Auric Basin
+  stop Legendary Vinetooth Prime | Eastwatch Waypoint [&BGwIAAA=] | HOPE/4 | 2250:14 | Pure Crystalline Phial
+  stop Jett | Southwatch Waypoint [&BAIIAAA=] | HOPE/4 | 2250:41 | 
+  stop Mordrem Stonehead Alpha | - - | HOPE/4 | 2250:48 | M-PEC
+  stop Veteran Vampire Beast Bloodsucker | Eastwatch Waypoint [&BGwIAAA=] | HOPE/4 | 2250:44 | M-PEC
+  stop Champion Arrowhead | Northwatch Waypoint [&BN0HAAA=] | HOPE/4 | 2250:47 | M-PEC
+  stop Veteran Deep-Cave Troll | Southwatch Waypoint [&BAIIAAA=] | HOPE/4 | 2250:46 | M-PEC
+  stop Veteran Follower of Zintl | Wanderer's Waypoint [&BNYHAAA=] | HOPE/4 | 2250:45 | M-PEC
+trip Malchor's Leap
+  make HOPE/4 | 2250:56 2250:55 2250:16 2250:17 | Get: Charged Dwarven Spell Trap, Energized Soul Battery Fragment, Case of Corrupted Crystalline Phials · Craft: Chaotic Magics
+  stop Pyrite Peninsula | Waste Hollows Waypoint [&BKgCAAA=] | HOPE/4 | 2250:0 | Charged Dwarven Spell Trap, Energized Soul Battery Fragment, Case of Corrupted Crystalline Phials, Chaotic Magics, Quartz Crystal
+trip Tangled Depths
+  stop Champion Mushroom Emperor | Ogre Camp Waypoint [&BMwHAAA=] | HOPE/4 | 2250:43 | M-PEC
+  stop Decayed Hive | Rata Novus Waypoint [&BAMIAAA=] | HOPE/4 | 2250:49 | Incomplete Catalytic Converter, Vision Crystal (craft), Blademaster's Core, Axemaster's Core, Stavemaster's Core, Mordremoth's Core
+trip Timberline Falls
+  make HOPE/4 | 2250:23 2250:29 2250:35 2250:42 | Get: Concentrated Volatile Substance · Craft: Ichor Alkahest, Arachnid Venom Decanter, Concentrated Maguuma Bacteria
+  stop Atlalli, Master Alchemist (return) | Eztlitl Grounds Waypoint [&BEoCAAA=] | HOPE/4 | 2250:22 | Concentrated Volatile Substance, Ichor Alkahest, Arachnid Venom Decanter, Concentrated Maguuma Bacteria
+end HOPE/4 | 2250:57 2250:58 | Buy: HOPE Vol. 4 · Craft: Prototype

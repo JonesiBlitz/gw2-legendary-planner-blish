@@ -1,0 +1,42 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using Newtonsoft.Json;
+
+namespace LegendaryPlanner.Core {
+
+    /// <summary>Picked weapons, hand ticks and the last progress read, kept in one small file.</summary>
+    public sealed class SavedState {
+        public HashSet<string> Weapons { get; set; } = new();
+        /// <summary>"achievementId:bit" for collection steps, "craft:weapon:item" for the crafted weapons.</summary>
+        public HashSet<string> Ticks { get; set; } = new();
+        public DateTime? ProgressAt { get; set; }
+        public List<AchievementProgress> Progress { get; set; } = new();
+
+        /// <summary>
+        /// An unreadable file is set aside as "….bad" rather than overwritten: hand ticks can't
+        /// be got back from anywhere else.
+        /// </summary>
+        public static SavedState Load(string path) {
+            if (!File.Exists(path)) return new SavedState();
+            try {
+                var state = JsonConvert.DeserializeObject<SavedState>(File.ReadAllText(path)) ?? throw new JsonException("The file is empty.");
+                state.Weapons ??= new HashSet<string>();
+                state.Ticks ??= new HashSet<string>();
+                state.Progress ??= new List<AchievementProgress>();
+                return state;
+            } catch (JsonException) {
+                File.Copy(path, path + ".bad", true);
+                return new SavedState();
+            }
+        }
+
+        /// <summary>Written beside the old file and swapped in, so a crash can't leave half a file.</summary>
+        public void Save(string path) {
+            string fresh = path + ".new";
+            File.WriteAllText(fresh, JsonConvert.SerializeObject(this));
+            if (File.Exists(path)) File.Replace(fresh, path, null);
+            else File.Move(fresh, path);
+        }
+    }
+}

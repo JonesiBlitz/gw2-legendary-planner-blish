@@ -1,0 +1,69 @@
+{"weapons":["The Dreamer"],"progress":[],"ticks":[],"runs":60}
+summary weapons=1 stops=38/38 minimum=37 trips=25/25
+trip Brisban Wildlands
+  unlock The Dreamer/1
+  stop Skritt King | East End Waypoint [&BGAAAAA=] | The Dreamer/1 | 2481:5 | Shiny Orb
+trip The Silverwastes
+  stop Ambassador Ikkhit'ch | Camp Resolve Waypoint [&BH8HAAA=] | The Dreamer/1 | 2481:1 | Cactus Flower
+trip Blazeridge Steppes
+  stop Rescue Wark from the infatuated harpy matriarch | Brokentooth Maw Waypoint [&BAICAAA=] | The Dreamer/1 | 2481:4 | 
+trip Fractals of the Mists
+  stop Uncategorized Fractal | - - | The Dreamer/1 | 2481:0 | Letter to Dessa
+  stop Urban Battleground Fractal | - - | The Dreamer/1 | 2481:3 | Red Iris Flower
+  stop Underground Facility Fractal | - - | The Dreamer/1 | 2481:6 | 
+  stop Cliffside Fractal | - - | The Dreamer/1 | 2481:7 | 
+trip Lornar's Pass
+  stop Pirate Vintner | Demon's Maw Waypoint [&BOYAAAA=] | The Dreamer/1 | 2481:9 | 
+  stop Ogden Stonehealer | Durmand Priory Waypoint [&BOkAAAA=] | The Dreamer/1 | 2481:2 2481:12 | 
+trip Caledon Forest
+  stop Spekks's Laboratory | Gleaner's Cove Waypoint [&BDcBAAA=] | The Dreamer/1 | 2481:8 | 
+trip Fields of Ruin
+  stop Chief Otyugh | Ogre Road Waypoint [&BE8BAAA=] | The Dreamer/1 | 2481:10 | 
+trip Malchor's Leap
+  stop Sculptor's End | Tempest Waypoint [&BLACAAA=] | The Dreamer/1 | 2481:13 | 
+trip Lion's Arch
+  stop Peneloopee | Claw Island Portage Waypoint [&BA8EAAA=] | The Dreamer/1 | 2481:11 | 
+trip Caledon Forest
+  finish The Dreamer/2 | 2610:0 2610:1 2610:2 2610:3 2610:4 2610:5 2610:6 2610:7 2610:8 2610:9 2610:10 2610:11 2610:12 2610:13 2610:14 2610:15 | Craft: Basic Elder Short Bow Requisition, The Art of Woodworking: Short Bow Stave Edition, Elder Short Bow Stave Requisition, Balanced Short Bow Stave, The Art of Tanning: Short Bow String Edition, Thick Short Bow String Requisition, Reinforced Short Bow String, Superior Short Bow Woodworking Tools · Get: Desert Magics: Short Bow Edition (Requires 1000 Bandit Crests), Jungle Magics: Short Bow Edition (Requires 400 Geodes), Old World Magics: Short Bow Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Short Bow Edition (Requires 100 Karka Shells), Herbal Magics: Short Bow Edition (Requires 25 Passion Flowers), Stabilizing Magics: Short Bow Edition (Requires 25 Stabilizing Matrices) · Buy: The Dreamer Vol. 2 · Craft, then salvage: The Lover Experiment
+  unlock The Dreamer/3
+  stop Nightmare Courtier | - - | The Dreamer/3 | 2428:9 | 
+trip Straits of Devastation
+  stop Cathedral of Glorious Victory | Glorious Victory Waypoint [&BPoCAAA=] | The Dreamer/3 | 2428:25 | 
+trip Plains of Ashford
+  stop Badazar's Champion | Martyr's Waypoint [&BIIBAAA=] | The Dreamer/3 | 2428:26 | 
+trip Diessa Plateau
+  stop Font of Rhand | Font of Rhand Waypoint [&BNwAAAA=] | The Dreamer/3 | 2428:15 | 
+trip Fractals of the Mists
+  stop Swampland Fractal | - - | The Dreamer/3 | 2428:5 | 
+  stop Urban Battleground Fractal | - - | The Dreamer/3 | 2428:6 | 
+  stop Aquatic Ruins Fractal | - - | The Dreamer/3 | 2428:17 | 
+trip Instances and other places
+  stop Son of Svanir | - - | The Dreamer/3 | 2428:8 | 
+trip Blazeridge Steppes
+  stop Dream of Kralkatorrik | - - | The Dreamer/3 | 2428:10 | 
+trip Kessex Hills
+  stop Dominion Killing Zone | Cereboth Waypoint [&BBIAAAA=] | The Dreamer/3 | 2428:11 | 
+trip Cursed Shore
+  stop Reliquary Vault | Jofast's Waypoint [&BB0DAAA=] | The Dreamer/3 | 2428:18 | Superior Sigil of Dreams
+  stop Priest of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | The Dreamer/3 | 2428:24 | 
+  stop Cathedral of Verdance | Verdance Waypoint [&BBsDAAA=] | The Dreamer/3 | 2428:22 | 
+trip Malchor's Leap
+  stop Kill the Corrupted High Priestess | Lyssa Waypoint [&BK0CAAA=] | The Dreamer/3 | 2428:23 | 
+  stop Cathedral of Zephyrs | Tempest Waypoint [&BLACAAA=] | The Dreamer/3 | 2428:21 | 
+trip Lornar's Pass
+  stop Protect Suwash from the pirate onslaught | False Lake Waypoint [&BOgAAAA=] | The Dreamer/3 | 2428:20 | 
+  stop Lake of Lamentation | Lamentation Waypoint [&BOoAAAA=] | The Dreamer/3 | 2428:4 | 
+trip The Grove
+  stop Omphalos Chamber | Upper Commons Waypoint [&BLoEAAA=] | The Dreamer/3 | 2428:2 | Superior Sigil of Dreams
+trip Gendarran Fields
+  stop Provernic Crypt | Provern Shore Waypoint [&BOQAAAA=] | The Dreamer/3 | 2428:14 | 
+trip Southsun Cove
+  stop Legendary Karka Queen | Camp Karka Waypoint [&BNcGAAA=] | The Dreamer/3 | 2428:13 | 
+  stop Owain | Owain's Refuge Waypoint [&BNgGAAA=] | The Dreamer/3 | 2428:3 | 
+trip Fields of Ruin
+  stop Legionnaire Crunchbone | Summit Waypoint [&BNUAAAA=] | The Dreamer/3 | 2428:16 | 
+trip Lion's Arch
+  stop Wreckage of the Breachmaker | Claw Island Portage Waypoint [&BA8EAAA=] | The Dreamer/3 | 2428:27 | Superior Sigil of Dreams
+  stop Captain Ellen Kiel | Commodore's Quarter Waypoint [&BAwEAAA=] | The Dreamer/3 | 2428:1 | 
+  stop Evon Gnashblade | Trader's Forum Waypoint [&BBAEAAA=] | The Dreamer/3 | 2428:0 | 
+end The Dreamer/3 | 2428:7 2428:12 2428:19 2428:28 2428:29 | Get: Dream of the Ascalonians, Dream of Zhaitan, Dream of the Titans · Buy: The Dreamer Vol. 3 · Craft, then salvage: Perfected Short Bow

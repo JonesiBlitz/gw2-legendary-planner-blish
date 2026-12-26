@@ -1,0 +1,26 @@
+{
+  "name": "Legendary Precursor Planner",
+  "version": "0.1.0",
+  "namespace": "jonesiblitz.legendaryplanner",
+  "package": "LegendaryPlanner.dll",
+  "manifest_version": 1,
+  "description": "Unofficial fan module. Lines up the legendary precursor collections so one boss, event or map trip counts for as many weapons as possible, and shows what to do on the map you are on. Steps and notes come from the Guild Wars 2 Wiki (GFDL).",
+  "dependencies": {
+    "bh.blishhud": ">=1.3.0"
+  },
+  "contributors": [
+    { "name": "JonesiBlitz" }
+  ],
+  "directories": [ "legendary-planner" ],
+  "enable_without_gw2": false,
+  "api_permissions": {
+    "account": {
+      "optional": true,
+      "details": "Needed by the Guild Wars 2 API for every other permission."
+    },
+    "progression": {
+      "optional": true,
+      "details": "Reads which collection steps you have finished, so they drop out of the route. Without it, tick steps off by hand."
+    }
+  }
+}

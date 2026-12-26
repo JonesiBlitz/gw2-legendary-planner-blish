@@ -1,0 +1,73 @@
+{"weapons":["The Moot"],"progress":[],"ticks":[],"runs":60}
+summary weapons=1 stops=39/39 minimum=38 trips=28/28
+trip Plains of Ashford
+  unlock The Moot/1
+  stop Rock Drake Broodmother | Feritas Waypoint [&BJcDAAA=] | The Moot/1 | 2177:12 | 
+trip Fireheart Rise
+  stop Ice Drake Broodmother | Rustbowl Waypoint [&BB4CAAA=] | The Moot/1 | 2177:7 | 
+trip Fractals of the Mists
+  stop Aquatic Ruins Fractal | - - | The Moot/1 | 2177:5 | 
+trip Dry Top
+  stop Colocal | - - | The Moot/1 | 2177:1 | 
+trip Fields of Ruin
+  stop River Drake Broodmother | Fangfury Watch Waypoint [&BEwBAAA=] | The Moot/1 | 2177:11 | 
+  stop Veteran Giant Devourer | Thunderbreak Waypoint [&BD4EAAA=] | The Moot/1 | 2177:2 | 
+trip Instances and other places
+  stop Ice Wurm | - - | The Moot/1 | 2177:4 | 
+trip Southsun Cove
+  stop Reef Drake Broodmother | - - | The Moot/1 | 2177:9 | 
+  stop Legendary Karka Queen | Camp Karka Waypoint [&BNcGAAA=] | The Moot/1 | 2177:6 | 
+  stop Champion Reef Shark | Pearl Islet Waypoint [&BNUGAAA=] | The Moot/1 | 2177:3 | 
+trip Blazeridge Steppes
+  stop Salamander Drake Broodmother | Brandview Waypoint [&BAQCAAA=] | The Moot/1 | 2177:13 | 
+  stop Cave Troll | Expanse Waypoint [&BP4BAAA=] | The Moot/1 | 2177:0 | 
+trip Metrica Province
+  stop Marsh Drake Broodmother | Hydrone Unit Waypoint [&BPcEAAA=] | The Moot/1 | 2177:8 | 
+trip Straits of Devastation
+  stop Champion Risen Drake Broodmother | Underbelly Waypoint [&BFkGAAA=] | The Moot/1 | 2177:10 | 
+trip Metrica Province
+  finish The Moot/2 | 2291:0 2291:1 2291:2 2291:3 2291:4 2291:5 2291:6 2291:7 2291:8 2291:9 2291:10 2291:11 2291:12 2291:13 | Craft: Basic Mithril Mace Requisition, The Art of Forging: Mace Head Edition, Weighted Mace Head, The Art of Woodworking: Mace Haft Edition, Balanced Mace Haft · Get: Superior Mace Forging Tools, Desert Magics: Mace Edition (Requires 1000 Bandit Crests), Jungle Magics: Mace Edition (Requires 400 Geodes), Old World Magics: Mace Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Mace Edition (Requires 100 Karka Shells), Herbal Magics: Mace Edition (Requires 25 Passion Flowers), Stabilizing Magics: Mace Edition (Requires 25 Stabilizing Matrices) · Buy: The Moot Vol. 2 · Craft, then salvage: The Energizer Experiment
+  unlock The Moot/3
+  stop Fire Elemental | Muridian Waypoint [&BEcAAAA=] | The Moot/3 | 2374:1 | 
+trip Caledon Forest
+  stop Great Jungle Wurm | Twilight Arbor Waypoint [&BEEFAAA=] | The Moot/3 | 2374:2 | 
+trip Frostgorge Sound
+  stop Jormag | Highpeaks Waypoint [&BIICAAA=] | The Moot/3 | 2374:32 | 
+trip Harathi Hinterlands
+  stop Modniir Ulgoth | Cloven Hoof Waypoint [&BLEAAAA=] | The Moot/3 | 2374:3 | 
+trip Malchor's Leap
+  stop Cathedral of Eternal Radiance | Lyssa Waypoint [&BK0CAAA=] | The Moot/3 | 2374:23 | 
+  stop Cathedral of Zephyrs | Tempest Waypoint [&BLACAAA=] | The Moot/3 | 2374:20 | 
+trip Diessa Plateau
+  stop Oxnard Bonestrap | Butcher's Block Waypoint [&BF8BAAA=] | The Moot/3 | 2374:16 | 
+trip Timberline Falls
+  stop Scholar Tholin | Krongar Waypoint [&BFICAAA=] | The Moot/3 | 2374:14 | 
+trip Lion's Arch
+  stop Evon Gnashblade | Trader's Forum Waypoint [&BBAEAAA=] | The Moot/3 | 2374:21 | 
+trip Dredgehaunt Cliffs
+  stop Arcanist Vance | Granite Citadel Waypoint [&BO4EAAA=] | The Moot/3 | 2374:12 | 
+trip Straits of Devastation
+  stop Cathedral of Glorious Victory | Glorious Victory Waypoint [&BPoCAAA=] | The Moot/3 | 2374:19 | 
+trip Brisban Wildlands
+  stop Skritt King | East End Waypoint [&BGAAAAA=] | The Moot/3 | 2374:26 | 
+trip Bloodtide Coast
+  stop Admiral Taidha Covington | Laughing Gull Waypoint [&BKgBAAA=] | The Moot/3 | 2374:0 | 
+trip Cursed Shore
+  stop Cathedral of Silence | Murdered Dreams Waypoint [&BCIDAAA=] | The Moot/3 | 2374:22 | 
+  stop Cathedral of Verdance | Verdance Waypoint [&BBsDAAA=] | The Moot/3 | 2374:24 | 
+trip Lornar's Pass
+  stop The Durmand Priory | Durmand Priory Waypoint [&BOkAAAA=] | The Moot/3 | 2374:18 | 
+  stop Leopardshadow Shrine | Icedevil's Waypoint [&BFEGAAA=] | The Moot/3 | 2374:30 | Fireworks (buy)
+  stop Ravenbeak Shrine | Mistriven Waypoint [&BJkBAAA=] | The Moot/3 | 2374:29 | Fireworks (buy)
+  stop Bearstone Shrine | Stonescatter Waypoint [&BJcBAAA=] | The Moot/3 | 2374:28 | Fireworks (buy)
+  stop Wolfpaw Shrine | Vanjir's Stead Waypoint [&BOUAAAA=] | The Moot/3 | 2374:31 | Fireworks (buy)
+trip Blazeridge Steppes
+  stop Shelp | Expanse Waypoint [&BP4BAAA=] | The Moot/3 | 2374:15 | 
+trip Divinity's Reach
+  stop Queen Jennah | Palace Waypoint [&BCkDAAA=] | The Moot/3 | 2374:25 | 
+  stop Seraph Headquarters | Palace Waypoint [&BCkDAAA=] | The Moot/3 | 2374:27 | 
+trip Southsun Cove
+  stop Legendary Karka Queen | Camp Karka Waypoint [&BNcGAAA=] | The Moot/3 | 2374:4 | 
+trip Hoelbrak
+  stop Lost Spirits' Hallow | Legends Waypoint [&BIwDAAA=] | The Moot/3 | 2374:17 | Draught of Hunter's Ale (buy)
+end The Moot/3 | 2374:5 2374:6 2374:7 2374:8 2374:9 2374:10 2374:11 2374:13 2374:33 2374:34 | Get: Crunchy Grasshopper, Honeypot Ant, Bottle of Ancient Orrian Wine · Buy the recipe and craft: Indigo Mushroom Milkshake, Mashed Purple Potatoes, Plate of Mushrooms Yakkington, Piece of Orrian Sea Urchin Roe Sushi, Piece of Undersea Wurm Sushi · Buy: The Moot Vol. 3 · Craft, then salvage: Perfected Mace

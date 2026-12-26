@@ -1,0 +1,104 @@
+{"weapons":["The Juggernaut"],"progress":[],"ticks":[],"runs":60}
+summary weapons=1 stops=57/57 minimum=57 trips=38/35
+trip Divinity's Reach
+  unlock The Juggernaut/1
+  stop Ossan Quarter | Ossan Waypoint [&BC0DAAA=] | The Juggernaut/1 | 2438:15 | 
+  stop Rurikton | Rurikton Waypoint [&BCsDAAA=] | The Juggernaut/1 | 2438:16 | 
+trip Malchor's Leap
+  stop Cathedral of Eternal Radiance | Lyssa Waypoint [&BK0CAAA=] | The Juggernaut/1 | 2438:21 | 
+  stop Cathedral of Zephyrs | Tempest Waypoint [&BLACAAA=] | The Juggernaut/1 | 2438:22 | 
+trip Plains of Ashford
+  stop Victory Cenotaph | Temperus Point Waypoint [&BIMBAAA=] | The Juggernaut/1 | 2438:18 | 
+trip Harathi Hinterlands
+  stop Champion Kol Skullsmasher | Barricade Camp Waypoint [&BK0AAAA=] | The Juggernaut/1 | 2438:26 | 
+  stop Fen | Demetra Waypoint [&BKsAAAA=] | The Juggernaut/1 | 2438:29 | 
+trip Straits of Devastation
+  stop Cathedral of Glorious Victory | Glorious Victory Waypoint [&BPoCAAA=] | The Juggernaut/1 | 2438:20 | 
+trip Diessa Plateau
+  stop Defeat the giant assaulting the Town of Nageling | Nageling Waypoint [&BN0AAAA=] | The Juggernaut/1 | 2438:25 | 
+trip Hoelbrak
+  stop Eir Stegalkin | Eastern Watchpost Waypoint [&BI0DAAA=] | The Juggernaut/1 | 2438:14 | 
+trip Lornar's Pass
+  stop Tomtom | Stonescatter Waypoint [&BJcBAAA=] | The Juggernaut/1 | 2438:30 | 
+trip Timberline Falls
+  stop The Great Oouo | Ogduk Waypoint [&BE0CAAA=] | The Juggernaut/1 | 2438:0 | 
+trip Black Citadel
+  stop Ponder Ferro the Butcher | Memorial Waypoint [&BKYDAAA=] | The Juggernaut/1 | 2438:8 | 
+  stop Ponder Kalla Scorchrazor | Memorial Waypoint [&BKYDAAA=] | The Juggernaut/1 | 2438:9 | 
+  stop Ponder Boles Deathrain | Memorial Waypoint [&BKYDAAA=] | The Juggernaut/1 | 2438:10 | 
+  stop Ponder Nox Darkheart | Memorial Waypoint [&BKYDAAA=] | The Juggernaut/1 | 2438:11 | 
+  stop Ponder Ofela Soulcleave | Memorial Waypoint [&BKYDAAA=] | The Juggernaut/1 | 2438:12 | 
+  stop Ponder Violo Raptorgaze | Memorial Waypoint [&BKYDAAA=] | The Juggernaut/1 | 2438:13 | 
+trip Lion's Arch
+  stop Field of the Fallen | Western Ward Waypoint [&BC4EAAA=] | The Juggernaut/1 | 2438:17 | 
+trip Wayfarer Foothills
+  stop Wurmhowl Spikes | Halvaunt Waypoint [&BHgBAAA=] | The Juggernaut/1 | 2438:7 | 
+trip Kessex Hills
+  stop Gort | Darkwound Waypoint [&BBEAAAA=] | The Juggernaut/1 | 2438:28 | 
+trip Fields of Ruin
+  stop Stronghold of Ebonhawke | Hawkgates Waypoint [&BNMAAAA=] | The Juggernaut/1 | 2438:19 | 
+trip Dry Top
+  stop Defeat the legendary giant before the sandstorm dissipates | Vine Bridge Waypoint [&BIYHAAA=] | The Juggernaut/1 | 2438:27 | 
+trip Fireheart Rise
+  stop Wupwup Chief | Apostate Waypoint [&BB0CAAA=] | The Juggernaut/1 | 2438:1 | 
+trip Queensdale
+  stop Minister Caudecus | Beetletun Waypoint [&BPoAAAA=] | The Juggernaut/1 | 2438:6 | 
+  stop Temple of the Ages | Godslost Waypoint [&BPwAAAA=] | The Juggernaut/1 | 2438:4 | 
+trip Blazeridge Steppes
+  stop Ponder Serenity Temple | Refuge Sanctum Waypoint [&BAUCAAA=] | The Juggernaut/1 | 2438:5 | 
+trip Fractals of the Mists
+  stop Urban Battleground Fractal | - - | The Juggernaut/1 | 2438:2 | 
+  stop Cliffside Fractal | - - | The Juggernaut/1 | 2438:31 | 
+trip Caledon Forest
+  stop Wychmire Swamp | Falias Thorp Waypoint [&BD4BAAA=] | The Juggernaut/1 | 2438:3 | 
+trip Cursed Shore
+  stop Keeper Jonez Deadrun | Murdered Dreams Waypoint [&BCIDAAA=] | The Juggernaut/1 | 2438:24 | 
+  stop Defend the Pact interrupter device while it charges to cleanse the temple | Verdance Waypoint [&BBsDAAA=] | The Juggernaut/1 | 2438:23 | 
+trip Bloodtide Coast
+  finish The Juggernaut/2 | 2241:0 2241:1 2241:2 2241:3 2241:4 2241:5 2241:6 2241:7 2241:8 2241:9 2241:10 2241:11 2241:12 2241:13 2241:14 2241:15 | Craft: Basic Mithril Hammer Requisition, The Art of Forging: Hammer Head Edition, Mithril Hammer Head Requisition, Weighted Hammer Head, The Art of Woodworking: Hammer Haft Edition, Elder Hammer Haft Requisition, Balanced Hammer Haft, Superior Hammer Forging Tools · Get: Desert Magics: Hammer Edition, Jungle Magics: Hammer Edition, Old World Magics: Hammer Edition, Ancient Water Magics: Hammer Edition, Herbal Magics: Hammer Edition, Stabilizing Magics: Hammer Edition · Buy: The Juggernaut Vol. 2 · Craft, then salvage: The Colossus Experiment
+  unlock The Juggernaut/3
+  make The Juggernaut/3 | 2468:0 | Craft: Ooze Terrarium
+  stop Blood Ooze | Firthside Vigil Waypoint [&BKoBAAA=] | The Juggernaut/3 | 2468:1 | Ooze Terrarium, Tiny Blood Ooze
+trip Queensdale
+  stop Translucent Ooze | - - | The Juggernaut/3 | 2468:5 | Ooze Terrarium, Tiny Translucent Ooze
+  stop Chromatic Ooze | - - | The Juggernaut/3 | 2468:7 | Ooze Terrarium, Glob of Chromatic Ooze
+trip Fireheart Rise
+  stop Red Ooze | - - | The Juggernaut/3 | 2468:3 | Ooze Terrarium, Tiny Red Ooze
+trip Instances and other places
+  stop Toxic Ooze | - - | The Juggernaut/3 | 2468:4 | Ooze Terrarium, Tiny Toxic Ooze
+trip Cursed Shore
+  stop Blue Ooze | - - | The Juggernaut/3 | 2468:2 | Ooze Terrarium, Tiny Blue Ooze
+  stop Yellow Ooze | - - | The Juggernaut/3 | 2468:6 | Ooze Terrarium, Tiny Yellow Ooze
+trip Blazeridge Steppes
+  make The Juggernaut/3 | 2468:8 | Craft: Tiny Chromatic Ooze
+  stop Chieftain Seegor | Expanse Waypoint [&BP4BAAA=] | The Juggernaut/3 | 2468:10 | Growth Tonic (buy), Tiny Chromatic Ooze
+  stop The Shatterer | Lowland Burns Waypoint [&BE4DAAA=] | The Juggernaut/3 | 2468:15 | Grumble Cake, Tiny Chromatic Ooze
+trip Rata Sum
+  stop Gastronome Plikk | - - | The Juggernaut/3 | 2468:12 | Petri Dish Delight (buy), Tiny Chromatic Ooze
+trip Dredgehaunt Cliffs
+  stop Murellow | Sorrow's Embrace Waypoint [&BD8FAAA=] | The Juggernaut/3 | 2468:13 | Murrellow Stimulant Snack (buy), Tiny Chromatic Ooze
+trip Metrica Province
+  stop Doctor Bleent | Desider Atum Waypoint [&BEgAAAA=] | The Juggernaut/3 | 2468:9 | Bottle of Experimental Ooze Booze (buy), Tiny Chromatic Ooze
+trip Cursed Shore
+  stop Destroy the Risen broodmother to free Rakkan | R&D Waypoint [&BBgDAAA=] | The Juggernaut/3 | 2468:14 | Experimental Remnant (buy), Tiny Chromatic Ooze
+trip Mount Maelstrom
+  make The Juggernaut/3 | 2468:11 2468:16 | Get: Inscrutable Ooze · Craft: Mystic Chromatic Ooze
+  stop Singed Ooze | Maelstrom's Waypoint [&BM0CAAA=] | The Juggernaut/3 | 2468:17 | Mystic Chromatic Ooze
+  stop Inquest Golem Mark II | Old Sledge Site Waypoint [&BNQCAAA=] | The Juggernaut/3 | 2468:19 | Mystic Chromatic Ooze
+trip Fractals of the Mists
+  stop Molten Furnace Fractal | - - | The Juggernaut/3 | 2468:20 | Mystic Chromatic Ooze
+  stop Aquatic Ruins Fractal | - - | The Juggernaut/3 | 2468:21 | Mystic Chromatic Ooze
+  stop Thaumanova Reactor Fractal | - - | The Juggernaut/3 | 2468:22 | Mystic Chromatic Ooze
+  stop Uncategorized Fractal | - - | The Juggernaut/3 | 2468:25 | Mystic Chromatic Ooze
+trip Instances and other places
+  stop Chronicle Mistwalker | - - | The Juggernaut/3 | 2468:24 | Mystic Chromatic Ooze
+trip Sparkfly Fen
+  stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | The Juggernaut/3 | 2468:26 | Mystic Chromatic Ooze
+trip Cursed Shore
+  stop Risen Priest of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | The Juggernaut/3 | 2468:27 | Mystic Chromatic Ooze
+trip Caledon Forest
+  stop Spekks's Laboratory | Gleaner's Cove Waypoint [&BDcBAAA=] | The Juggernaut/3 | 2468:29 | Mystic Chromatic Ooze
+  stop Great Jungle Wurm | Twilight Arbor Waypoint [&BEEFAAA=] | The Juggernaut/3 | 2468:23 | Mystic Chromatic Ooze
+trip Frostgorge Sound
+  stop Claw of Jormag | Watchful Waypoint [&BH0CAAA=] | The Juggernaut/3 | 2468:18 | Mystic Chromatic Ooze
+end The Juggernaut/3 | 2468:28 2468:30 2468:31 | Get: Aerated Ooze · Buy: The Juggernaut Vol. 3 · Craft, then salvage: Perfected Hammer

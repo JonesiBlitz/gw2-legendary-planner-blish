@@ -1,0 +1,45 @@
+{"weapons":["Frenzy"],"progress":[],"ticks":[],"runs":60}
+summary weapons=1 stops=22/22 minimum=22 trips=17/17
+trip Diessa Plateau
+  unlock Frenzy/1
+  stop Veteran Spiketail Fish | Blackblade Waypoint [&BEIEAAA=] | Frenzy/1 | 2637:4 | 
+trip Dredgehaunt Cliffs
+  stop Ancient Barracuda | Wyrmblood Waypoint [&BGUCAAA=] | Frenzy/1 | 2637:0 | 
+trip Fractals of the Mists
+  stop Aquatic Ruins Fractal | - - | Frenzy/1 | 2637:5 | 
+trip Mount Maelstrom
+  stop Veteran Electric Fish | Old Sledge Site Waypoint [&BNQCAAA=] | Frenzy/1 | 2637:2 | 
+trip Malchor's Leap
+  stop Veteran Armored Fish | Versoconjouring Waypoint [&BLECAAA=] | Frenzy/1 | 2637:1 | 
+trip Frostgorge Sound
+  stop Veteran Giant Arctic Jellyfish | Watchful Waypoint [&BH0CAAA=] | Frenzy/1 | 2637:3 | 
+trip Kessex Hills
+  finish Frenzy/2 | 2232:0 2232:1 2232:2 2232:3 2232:4 2232:5 2232:6 | Craft: Weighted Harpoon, Balanced Harpoon Gun Stock · Get: Desert Magics: Harpoon Gun Edition (Requires 1000 Bandit Crests), Jungle Magics: Harpoon Gun Edition (Requires 400 Geodes), Old World Magics: Harpoon Gun Edition (Requires 100 Obsidian Shards) · Buy: Frenzy Vol. 2 · Craft, then salvage: Rage Experiment
+  unlock Frenzy/3
+  stop Doolsileep | Viathan Waypoint [&BBAAAAA=] | Frenzy/3 | 2409:6 | 
+trip Bloodtide Coast
+  stop Defeat the Risen attackers and protect the quaggan guards | Barrier Camp Waypoint [&BKkBAAA=] | Frenzy/3 | 2409:5 | 
+  stop Admiral Taidha Covington | Laughing Gull Waypoint [&BKgBAAA=] | Frenzy/3 | 2409:3 | 
+  stop Wuaruakoo | Sorrowful Waypoint [&BKQBAAA=] | Frenzy/3 | 2409:4 | 
+trip Frostgorge Sound
+  stop Qualdup | Dimotiki Waypoint [&BH8CAAA=] | Frenzy/3 | 2409:12 | 
+  stop Assist Aloogwa with combat training | Twoloop Waypoint [&BIACAAA=] | Frenzy/3 | 2409:13 | 
+  stop Help the Moshpoipoi village guards defend against icebrood | Watchful Waypoint [&BH0CAAA=] | Frenzy/3 | 2409:11 | 
+trip Sparkfly Fen
+  stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | Frenzy/3 | 2409:0 | 
+trip Gendarran Fields
+  stop Pastkeeper | Northfields Waypoint [&BJABAAA=] | Frenzy/3 | 2409:7 | 
+trip Malchor's Leap
+  stop Drive the Risen krait out of Kahloipoi | Murmur Waypoint [&BK8CAAA=] | Frenzy/3 | 2409:8 | 
+trip Lornar's Pass
+  stop Suwash | False Lake Waypoint [&BOgAAAA=] | Frenzy/3 | 2409:9 | 
+trip Timberline Falls
+  stop Prevent krait from kidnapping Okarinoo quaggans | Okarinoo Waypoint [&BEYCAAA=] | Frenzy/3 | 2409:14 | 
+trip Mount Maelstrom
+  stop Inquest Golem Mark II | Old Sledge Site Waypoint [&BNQCAAA=] | Frenzy/3 | 2409:2 | 
+trip Snowden Drifts
+  stop Guard Lugung | Exile Waypoint [&BLwAAAA=] | Frenzy/3 | 2409:15 | 
+  stop Clear the poisonous urchins from Lashoosh | Isenfall Waypoint [&BLgAAAA=] | Frenzy/3 | 2409:10 | 
+trip Caledon Forest
+  stop Fisher Leudap | Titan's Staircase Waypoint [&BD0BAAA=] | Frenzy/3 | 2409:1 | 
+end Frenzy/3 | 2409:16 2409:17 | Buy: Frenzy Vol. 3 · Craft, then salvage: Perfected Harpoon Gun

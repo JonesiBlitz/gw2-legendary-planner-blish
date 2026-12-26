@@ -1,0 +1,55 @@
+{"weapons":["Incinerator"],"progress":[],"ticks":[],"runs":60}
+summary weapons=1 stops=31/31 minimum=28 trips=17/16
+trip Dredgehaunt Cliffs
+  unlock Incinerator/1
+  stop Dostoev Sky Peak | Kenning Testing Ground Waypoint [&BF4CAAA=] | Incinerator/1 | 2564:0 | Beryl Orb (craft)
+  stop De Molish Post | Tribulation Waypoint [&BFYCAAA=] | Incinerator/1 | 2564:10 | 
+trip Snowden Drifts
+  stop King Jalis's Refuge | Highpass Haven Waypoint [&BLUAAAA=] | Incinerator/1 | 2564:12 | 
+trip Timberline Falls
+  stop Giant Destroyer Troll | Foundation 86 Waypoint [&BE4CAAA=] | Incinerator/1 | 2564:11 | 
+trip Straits of Devastation
+  stop Vizier's Tower | Lone Post Waypoint [&BPcCAAA=] | Incinerator/1 | 2564:15 | 
+trip Fireheart Rise
+  stop Pig Iron Mine | Severed Breach Waypoint [&BBkCAAA=] | Incinerator/1 | 2564:14 | 
+trip Fractals of the Mists
+  stop Thaumanova Reactor Fractal | - - | Incinerator/1 | 2564:13 | 
+  stop Molten Boss Fractal | - - | Incinerator/1 | 2564:16 | 
+  stop Aetherblade Fractal | - - | Incinerator/1 | 2564:17 | 
+trip Sparkfly Fen
+  finish Incinerator/1 | 2564:1 2564:2 2564:3 2564:4 2564:5 2564:6 2564:7 2564:8 2564:9 | Get: Bauxite Ore, Nickel Ore, Zinc Ore · Buy the recipe and craft: Jar of Lye, Lump of Aluminum, Lump of Beryllium Copper, Lump of Aluminum Bronze, Lump of Invar, Lump of Mizin
+  finish Incinerator/2 | 2458:0 2458:1 2458:2 2458:3 2458:4 2458:5 2458:6 2458:7 2458:8 2458:9 2458:10 2458:11 2458:12 2458:13 2458:14 | Craft: Basic Mithril Dagger Requisition, The Art of Forging: Dagger Blade Edition, Mithril Dagger Blade Requisition, Weighted Dagger Blade, The Art of Forging: Dagger Hilt Edition, Mithril Dagger Hilt Requisition, Balanced Dagger Hilt, Superior Dagger Forging Tools · Get: Desert Magics: Dagger Edition (Requires 1000 Bandit Crests), Jungle Magics: Dagger Edition (Requires 400 Geodes), Old World Magics: Dagger Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Dagger Edition (Requires 100 Karka Shells), Stabilizing Magics: Dagger Edition (Requires 25 Stabilizing Matrices) · Buy: Incinerator Vol. 2 · Craft, then salvage: Spark Experiment
+  unlock Incinerator/3
+  stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | Incinerator/3 | 2502:2 | 
+trip Wayfarer Foothills
+  stop The Frozen Maw | Vendrake's Homestead Waypoint [&BH4BAAA=] | Incinerator/3 | 2502:0 | 
+trip Metrica Province
+  stop Goemm's Lab | Cuatl Waypoint [&BLIEAAA=] | Incinerator/3 | 2502:13 | Pile of Bloodstone Dust (craft), Putrid Ichor
+  stop Fire Elemental | Muridian Waypoint [&BEcAAAA=] | Incinerator/3 | 2502:1 | 
+trip Mount Maelstrom
+  stop Gelid Paste | Maelstrom's Waypoint [&BM0CAAA=] | Incinerator/3 | 2502:10 | Pile of Bloodstone Dust (craft), Icy Core
+  stop Inquest Golem Mark II | Old Sledge Site Waypoint [&BNQCAAA=] | Incinerator/3 | 2502:5 | 
+trip Iron Marches
+  stop Champion Drakin Cinderspire | Gladefall Waypoint [&BO4BAAA=] | Incinerator/3 | 2502:6 | 
+trip Frostgorge Sound
+  stop Drakkar Spurs | Drakkar Waypoint [&BIYCAAA=] | Incinerator/3 | 2502:8 | Ever-Burning Ember, Pile of Bloodstone Dust (craft)
+  stop Iron Horse Mines | Slough of Despond Waypoint [&BHwCAAA=] | Incinerator/3 | 2502:12 | Mordrem Thrasher Gas Bladder, Pile of Bloodstone Dust (craft)
+  stop Claw of Jormag | Watchful Waypoint [&BH0CAAA=] | Incinerator/3 | 2502:3 | 
+trip Caledon Forest
+  stop Spekks's Laboratory | Gleaner's Cove Waypoint [&BDcBAAA=] | Incinerator/3 | 2502:18 | Blasting Powder, Volatile Compound
+trip Fractals of the Mists
+  stop Swampland Fractal | - - | Incinerator/3 | 2502:4 | 
+  stop Snowblind Fractal | - - | Incinerator/3 | 2502:7 | Fire Core, Pile of Bloodstone Dust (craft)
+  stop Volcanic Fractal | - - | Incinerator/3 | 2502:9 | Pile of Bloodstone Dust (craft), Corrupted Ice Shard
+  stop Uncategorized Fractal | - - | Incinerator/3 | 2502:14 | Pile of Bloodstone Dust (craft), Inquest Power Core
+  stop Aquatic Ruins Fractal | - - | Incinerator/3 | 2502:11 | Pile of Bloodstone Dust (craft), Swamp Gas
+  stop Underground Facility Fractal | - - | Incinerator/3 | 2502:15 | Flame Jelly, Caustic Paste
+  stop Molten Boss Fractal | - - | Incinerator/3 | 2502:16 | Cryo Dust, Unstable Miasma
+  stop Aetherblade Fractal | - - | Incinerator/3 | 2502:20 | Smouldering Concoction, Combustive Substance
+trip Fireheart Rise
+  stop Vexa's Lab | Vidius Castrum Waypoint [&BBwCAAA=] | Incinerator/3 | 2502:17 | Gelid Paste, Explosive Fumes
+trip Malchor's Leap
+  stop Bashing Bauxite Alchemicals | Versoconjouring Waypoint [&BLECAAA=] | Incinerator/3 | 2502:19 | Acrid Jelly, Corrosive Paste
+trip Fractals of the Mists
+  stop Thaumanova Reactor Fractal | - - | Incinerator/3 | 2502:21 | Destructive Substance, Searing Concoction
+end Incinerator/3 | 2502:22 2502:23 | Buy: Incinerator Vol. 3 · Craft: Perfected Dagger

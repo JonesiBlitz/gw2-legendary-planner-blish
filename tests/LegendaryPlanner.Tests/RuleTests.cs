@@ -1,0 +1,129 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading;
+using LegendaryPlanner.Core;
+using Xunit;
+
+namespace LegendaryPlanner.Tests {
+
+    /// <summary>
+    /// The rules a route has to keep, checked against the collection data itself rather than
+    /// the planner's own bookkeeping, for made-up progress the golden files don't have.
+    /// </summary>
+    public class RuleTests {
+
+        public static IEnumerable<object[]> Seeds => Enumerable.Range(1, 12).Select(i => new object[] { i });
+
+        [Theory]
+        [MemberData(nameof(Seeds))]
+        public void RoutesKeepTheRules(int seed) {
+            var random = new Random(seed);
+            var names = TestData.Route.Weapons.Where(_ => random.NextDouble() < 0.35).Select(w => w.Name).DefaultIfEmpty("Bolt").ToList();
+            var ticks = TestData.Route.Weapons.SelectMany(w => w.Collections).SelectMany(c => c.Steps).Where(_ => random.NextDouble() < seed % 4 * 0.2).Select(s => s.Key).ToList();
+            var progress = new Progress(null, ticks);
+            Check(progress, names, Planner.Run(progress.Remaining(TestData.Route.Weapons, names), TestData.Route, 20));
+        }
+
+        [Fact]
+        public void TheFullSetKeepsTheRules() {
+            var names = TestData.Route.Weapons.Select(w => w.Name).ToList();
+            Check(new Progress(), names, Planner.Run(new Progress().Remaining(TestData.Route.Weapons, names), TestData.Route, 5));
+        }
+
+        private static void Check(Progress progress, List<string> names, Plan plan) {
+            // When each step is done: (trip, 0 before it / 1 on it, position).
+            var when = new Dictionary<string, (int Trip, int Phase, int Position)>();
+            int position = 0;
+            for (int i = 0; i < plan.Trips.Count; i++) {
+                var trip = plan.Trips[i];
+                Assert.NotEmpty(trip.Stops);
+                foreach (var s in trip.Finish.SelectMany(p => p.Steps)) when.Add(s.Key, (i, 0, position++));
+                foreach (var s in trip.Make.SelectMany(p => p.Steps)) when.Add(s.Key, (i, 0, position++));
+                foreach (var stop in trip.Stops) {
+                    Assert.Equal(trip.Area, TestData.Route.Places[stop.Target].Area);
+                    Assert.NotEmpty(stop.Steps);
+                    foreach (var s in stop.Steps) {
+                        Assert.Equal(stop.Target, s.Step.Target);
+                        when.Add(s.Key, (i, 1, position));
+                    }
+                    position++;
+                }
+            }
+            foreach (var s in plan.AtTheEnd.SelectMany(p => p.Steps)) when.Add(s.Key, (plan.Trips.Count, 0, position++));
+
+            // Every step left is there, once (Add throws on a second), and nothing else.
+            Assert.Equal(progress.KeysLeft(TestData.Route.Weapons.Where(w => names.Contains(w.Name))).OrderBy(k => k), when.Keys.OrderBy(k => k));
+
+            foreach (var w in TestData.Route.Weapons.Where(w => names.Contains(w.Name))) {
+                var stages = w.Collections.GroupBy(c => c.Part).OrderBy(g => g.Key).Select(g => g.SelectMany(progress.StepsLeft).ToList()).Where(s => s.Count > 0).ToList();
+
+                // A stage only opens on a later trip than the one before it was finished on.
+                for (int i = 1; i < stages.Count; i++) {
+                    var last = stages[i - 1].Max(s => when[s.Key]);
+                    var first = stages[i].Min(s => when[s.Key]);
+                    Assert.True(last.CompareTo(first) < 0, $"{w.Name}: a stage opens before the one before it is finished");
+                    if (last.Phase == 1) Assert.True(last.Trip < first.Trip, $"{w.Name}: a stage opens on the trip that finishes the one before it");
+                }
+
+                foreach (var steps in stages) {
+                    var byName = steps.GroupBy(s => s.Name).ToDictionary(g => g.Key, g => g.Last());
+                    IEnumerable<Step> Needed(Step s) => s.Needs.Where(n => byName.ContainsKey(n.Name) && !n.Name.StartsWith("Completed ")).Select(n => byName[n.Name]);
+                    bool Reaches(Step from, Step to, HashSet<Step> seen) => seen.Add(from) && Needed(from).Any(n => n == to || Reaches(n, to, seen));
+                    foreach (var s in steps)
+                        foreach (var need in Needed(s).Where(n => n != s && !Reaches(n, s, new HashSet<Step>()))) // two steps that mention each other have no order
+                            Assert.True(when[need.Key].CompareTo(when[s.Key]) <= 0, $"{w.Name}: {s.Name} comes before {need.Name}, which it needs");
+                }
+            }
+        }
+
+        [Fact]
+        public void TheRavenStaffStepsComeInOrder() {
+            var names = new[] { "Nevermore" };
+            var plan = Planner.Run(new Progress().Remaining(TestData.Route.Weapons, names), TestData.Route, 20);
+            var order = plan.Trips.SelectMany(t => t.Finish.Concat(t.Make).SelectMany(p => p.Steps).Concat(t.Stops.SelectMany(s => s.Steps.Select(x => x.Step)))).Concat(plan.AtTheEnd.SelectMany(p => p.Steps)).Select(s => s.Name).ToList();
+            int At(string name) {
+                int i = order.IndexOf(name);
+                Assert.True(i >= 0, name + " is missing");
+                return i;
+            }
+            Assert.True(At("The Hatching") < At("Prepare Raven"));
+            Assert.True(At("Prepare Raven") < At("Primed Raven"));
+            Assert.True(At("Primed Raven") < At("Combine Raven and Spirit"));
+        }
+
+        [Fact]
+        public void EssencesAreCaughtInACraftedJarBeforeTheyAreDistilled() {
+            var plan = Planner.Run(new Progress().Remaining(TestData.Route.Weapons, new[] { "Frostfang" }), TestData.Route, 20);
+            var order = plan.Trips.SelectMany(t => t.Finish.Concat(t.Make).SelectMany(p => p.Steps).Concat(t.Stops.SelectMany(s => s.Steps.Select(x => x.Step)))).Select(s => s.Name).ToList();
+            foreach (var (jar, dragon) in new[] { ("Destroyer", "Primordus"), ("Corrupted", "Jormag"), ("Evergreen", "Mordremoth"), ("Crystal", "Kralkatorrik"), ("Vile", "Zhaitan") }) {
+                int made = order.IndexOf($"{jar} Jar"), filled = order.IndexOf($"Essence of {dragon}"), distilled = order.IndexOf($"Distilled Essence of {dragon}");
+                Assert.True(made >= 0 && made < filled && filled < distilled, $"{dragon}: jar {made}, essence {filled}, distilled {distilled}");
+            }
+        }
+
+        [Theory]
+        [InlineData("Quip", "Prank Knut", "Confetti Pouch")]
+        [InlineData("Quip", "Prank Tequatl", "Trickster's Cream Pie")]
+        [InlineData("HOPE", "Beetle Juice", "M-PEC")]
+        [InlineData("HOPE", "Alkaline Solution", "Nuhoch Saliva")]
+        [InlineData("The Bifrost", "The Jotun Star", "The Theign Star Fragment")]
+        [InlineData("The Minstrel", "Ode to Ascalon", "Learn the Minstrel's Song")]
+        public void WhatTheWikiOnlyMentionsIsNeededToo(string weapon, string step, string need) =>
+            Assert.Contains(TestData.Route.Weapons.Single(w => w.Name == weapon).Collections.SelectMany(c => c.Steps).Single(s => s.Name == step).Needs, n => n.Name == need);
+
+        [Fact]
+        public void ARecipeYouBuyIsStillACraft() {
+            foreach (var s in TestData.Route.Weapons.SelectMany(w => w.Collections).SelectMany(c => c.Steps).Where(s => s.Verb == "Buy"))
+                Assert.DoesNotContain("the recipe", TestData.Notes[s.Key].Text, StringComparison.OrdinalIgnoreCase);
+        }
+
+        [Fact]
+        public void APlanCanBeCancelled() {
+            using var cancel = new CancellationTokenSource();
+            cancel.Cancel();
+            var input = new Progress().Remaining(TestData.Route.Weapons, new[] { "Bolt" });
+            Assert.Throws<OperationCanceledException>(() => Planner.Run(input, TestData.Route, cancel: cancel.Token));
+        }
+    }
+}

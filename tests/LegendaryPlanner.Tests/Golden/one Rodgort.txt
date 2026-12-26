@@ -1,0 +1,46 @@
+{"weapons":["Rodgort"],"progress":[],"ticks":[],"runs":60}
+summary weapons=1 stops=26/26 minimum=26 trips=14/14
+trip Fireheart Rise
+  unlock Rodgort/1
+  stop Division Shrine | Havoc Waypoint [&BBsCAAA=] | Rodgort/1 | 2180:0 2180:1 2180:2 2180:3 2180:4 2180:5 2180:6 2180:7 2180:8 2180:9 2180:10 | 
+trip Diessa Plateau
+  finish Rodgort/2 | 2596:0 2596:1 2596:2 2596:3 2596:4 2596:5 2596:6 2596:7 2596:8 2596:9 2596:10 2596:11 | Craft: The Art of Forging: Torch Head Edition, Weighted Torch Head, The Art of Woodworking: Torch Handle Edition, Balanced Torch Handle · Get: Desert Magics: Torch Edition (Requires 1000 Bandit Crests), Jungle Magics: Torch Edition (Requires 400 Geodes), Old World Magics: Torch Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Torch Edition (Requires 100 Karka Shells), Herbal Magics: Torch Edition (Requires 25 Passion Flowers), Stabilizing Magics: Torch Edition (Requires 25 Stabilizing Matrices) · Buy: Rodgort Vol. 2 · Craft, then salvage: Rodgort's Flame Experiment
+  unlock Rodgort/3
+  stop Bloodsaw Mill | Bloodsaw Mill Waypoint [&BNsAAAA=] | Rodgort/3 | 2388:23 | 
+trip Caledon Forest
+  stop Sleive's Inlet | Sleive's Waypoint [&BP4FAAA=] | Rodgort/3 | 2388:28 | 
+trip Brisban Wildlands
+  stop Joy's End | Watchful Source Waypoint [&BFwAAAA=] | Rodgort/3 | 2388:26 | 
+trip Frostgorge Sound
+  stop Veteran Pinesoul | Arundon Waypoint [&BHgCAAA=] | Rodgort/3 | 2388:0 | 
+  stop Veteran Eagle Griffon | Highpeaks Waypoint [&BIICAAA=] | Rodgort/3 | 2388:2 2388:10 | 
+  stop Veteran Longhorn Sheep | Ridgerock Camp Waypoint [&BIMCAAA=] | Rodgort/3 | 2388:1 2388:14 | 
+  stop Veteran Alpine Stalker | Ridgerock Camp Waypoint [&BIMCAAA=] | Rodgort/3 | 2388:4 | 
+  stop Veteran Arctodus | Yak's Bend Waypoint [&BIQCAAA=] | Rodgort/3 | 2388:3 | 
+trip Fractals of the Mists
+  stop Snowblind Fractal | - - | Rodgort/3 | 2388:20 | 
+trip Fireheart Rise
+  stop Veteran Moose | Apostate Waypoint [&BB0CAAA=] | Rodgort/3 | 2388:5 | 
+  stop Veteran Marmox | Apostate Waypoint [&BB0CAAA=] | Rodgort/3 | 2388:8 | 
+  stop Veteran Tar Elemental | Breaktooth's Waypoint [&BBoCAAA=] | Rodgort/3 | 2388:9 | 
+trip Blazeridge Steppes
+  stop Defeat the Marmox Packleader and His Pack | Lunk Kraal Waypoint [&BAACAAA=] | Rodgort/3 | 2388:22 | 
+trip Fields of Ruin
+  stop Draw out and defeat the giant Branded griffon | Skoll's Bivouac Waypoint [&BEoBAAA=] | Rodgort/3 | 2388:21 | 
+trip Sparkfly Fen
+  stop Southwatch Post | Zintl Holy Grounds Waypoint [&BMgBAAA=] | Rodgort/3 | 2388:25 | 
+trip The Silverwastes
+  stop Red Rock Bastion | Hidden Depths Waypoint [&BKwHAAA=] | Rodgort/3 | 2388:27 | 
+trip Mount Maelstrom
+  stop Keeper of Waves | Firebreak Fort Waypoint [&BMoCAAA=] | Rodgort/3 | 2388:16 2388:18 | 
+  stop Veteran Mossheart | Firebreak Fort Waypoint [&BMoCAAA=] | Rodgort/3 | 2388:17 | 
+  stop Veteran Jungle Spider | Firebreak Fort Waypoint [&BMoCAAA=] | Rodgort/3 | 2388:19 | 
+  stop Veteran Firefly | Murkvale Waypoint [&BMcCAAA=] | Rodgort/3 | 2388:15 | 
+trip Queensdale
+  stop Veteran Oakheart | Phinney Waypoint [&BPMAAAA=] | Rodgort/3 | 2388:6 2388:7 | 
+trip Harathi Hinterlands
+  stop Veteran Eagle Raptor | Barricade Camp Waypoint [&BK0AAAA=] | Rodgort/3 | 2388:12 | 
+  stop Veteran Bear | Barricade Camp Waypoint [&BK0AAAA=] | Rodgort/3 | 2388:13 | 
+  stop Blackhold Mine Camp | Barricade Camp Waypoint [&BK0AAAA=] | Rodgort/3 | 2388:24 | 
+  stop Veteran Freshwater Crab | Grey Gritta's Waypoint [&BKkAAAA=] | Rodgort/3 | 2388:11 | 
+end Rodgort/3 | 2388:29 2388:30 | Buy: Rodgort Vol. 3 · Craft, then salvage: Perfected Torch

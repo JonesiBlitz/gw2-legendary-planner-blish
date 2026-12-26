@@ -1,0 +1,12 @@
+Legendary Precursor Planner: an unofficial fan module, not affiliated with ArenaNet or NCSoft.
+
+route.json, notes.json and crafted.json hold collection steps, notes, tips, directions and
+recipe facts from the Guild Wars 2 Wiki (https://wiki.guildwars2.com/), written by its
+contributors, shortened and rearranged. That text is available under the GNU Free Documentation
+License 1.3 (https://www.gnu.org/licenses/fdl-1.3.html); see
+https://wiki.guildwars2.com/wiki/Guild_Wars_2_Wiki:Copyrights. In notes.json, "page" names the
+wiki page each note comes from; its history lists the authors.
+
+Map ids, waypoint names and chat codes come from the official Guild Wars 2 API.
+(c) ArenaNet LLC. All rights reserved. NCSOFT, ArenaNet, Guild Wars, Guild Wars 2 and all
+associated logos and designs are trademarks or registered trademarks of NCSOFT Corporation.

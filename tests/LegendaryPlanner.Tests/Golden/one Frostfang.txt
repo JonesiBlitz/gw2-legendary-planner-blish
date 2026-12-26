@@ -1,0 +1,74 @@
+{"weapons":["Frostfang"],"progress":[],"ticks":[],"runs":60}
+summary weapons=1 stops=34/34 minimum=34 trips=28/27
+trip Blazeridge Steppes
+  unlock Frostfang/1
+  make Frostfang/1 | 2478:9 | Buy the recipe and craft: Crystal Jar
+  stop The Shatterer | Lowland Burns Waypoint [&BE4DAAA=] | Frostfang/1 | 2478:10 | Crystal Jar
+trip The Silverwastes
+  make Frostfang/1 | 2478:6 | Buy the recipe and craft: Evergreen Jar
+  stop Mordrem Vinewrath | Drydock Grotto Waypoint [&BLoHAAA=] | Frostfang/1 | 2478:7 | Evergreen Jar
+trip Verdant Brink
+  stop The Corpse Grove | Mellaggan's Valor Waypoint [&BNUHAAA=] | Frostfang/1 | 2478:8 | Essence of Mordremoth
+trip Iron Marches
+  stop Lake Desolann | Viper's Run Waypoint [&BOoBAAA=] | Frostfang/1 | 2478:11 | Essence of Kralkatorrik
+trip Sparkfly Fen
+  make Frostfang/1 | 2478:12 | Buy the recipe and craft: Vile Jar
+  stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | Frostfang/1 | 2478:13 | Vile Jar
+trip Cursed Shore
+  stop Gates of Arah | Arah Waypoint [&BCADAAA=] | Frostfang/1 | 2478:14 | Essence of Zhaitan
+trip Mount Maelstrom
+  make Frostfang/1 | 2478:0 | Buy the recipe and craft: Destroyer Jar
+  stop Megadestroyer | Maelstrom's Waypoint [&BM0CAAA=] | Frostfang/1 | 2478:1 | Destroyer Jar
+trip Kessex Hills
+  stop Dominion Killing Zone | Cereboth Waypoint [&BBIAAAA=] | Frostfang/1 | 2478:2 | Essence of Primordus
+trip Frostgorge Sound
+  make Frostfang/1 | 2478:3 | Buy the recipe and craft: Corrupted Jar
+  stop Claw of Jormag | Watchful Waypoint [&BH0CAAA=] | Frostfang/1 | 2478:4 | Corrupted Jar
+trip Frostgorge Sound
+  stop Drakkar Spurs | Drakkar Waypoint [&BIYCAAA=] | Frostfang/1 | 2478:5 | Essence of Jormag
+trip Fireheart Rise
+  finish Frostfang/2 | 2606:0 2606:1 2606:2 2606:3 2606:4 2606:5 2606:6 2606:7 2606:8 2606:9 2606:10 2606:11 | Craft: Basic Mithril Axe Requisition, The Art of Forging: Axe Blade Edition, Weighted Axe Blade, The Art of Woodworking: Axe Haft Edition, Balanced Axe Haft · Get: Desert Magics: Axe Edition (Requires 1000 Bandit Crests), Jungle Magics: Axe Edition (Requires 400 Geodes), Old World Magics: Axe Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Axe Edition (Requires 100 Karka Shells), Stabilizing Magics: Axe Edition (Requires 25 Stabilizing Matrices) · Buy: Frostfang Vol. 2 · Craft, then salvage: Tooth of Frostfang Experiment
+  unlock Frostfang/3
+  make Frostfang/3 | 2393:0 | Craft: Glacial Imbued Jar
+  stop Sloven Pitch | Simurgh Waypoint [&BCUCAAA=] | Frostfang/3 | 2393:6 | Glacial Imbued Jar
+trip Caledon Forest
+  stop Ogham Wilds | Caer Astorea Waypoint [&BDYBAAA=] | Frostfang/3 | 2393:4 | Glacial Imbued Jar
+trip Brisban Wildlands
+  stop Gotala Cascade | Tunnels Waypoint [&BF4AAAA=] | Frostfang/3 | 2393:12 | Glacial Imbued Jar
+trip Kessex Hills
+  stop Cereboth Canyon | Cereboth Waypoint [&BBIAAAA=] | Frostfang/3 | 2393:11 | Glacial Imbued Jar
+trip Wayfarer Foothills
+  stop Ice Elemental | Crossroads Haven Waypoint [&BHkBAAA=] | Frostfang/3 | 2393:17 2393:25 2393:26 2393:27 2393:28 2393:29 2393:30 2393:31 | Glacial Imbued Jar
+trip Gendarran Fields
+  stop Stonebore Vaults | Traveler's Dale Waypoint [&BN8AAAA=] | Frostfang/3 | 2393:5 | Glacial Imbued Jar
+trip Iron Marches
+  stop Fellmyst Falls | Gladefall Waypoint [&BO4BAAA=] | Frostfang/3 | 2393:13 | Glacial Imbued Jar
+trip Malchor's Leap
+  stop Hope Falls | Valley of Lyss Waypoint [&BKoCAAA=] | Frostfang/3 | 2393:9 | Glacial Imbued Jar
+trip Southsun Cove
+  stop Pristine Hot-Spring Water Sample | Camp Karka Waypoint [&BNcGAAA=] | Frostfang/3 | 2393:10 | Glacial Imbued Jar
+trip Sparkfly Fen
+  stop Orvar's Glen | Orvar's Glen Waypoint [&BMQBAAA=] | Frostfang/3 | 2393:7 | Glacial Imbued Jar
+trip Fractals of the Mists
+  stop Underground Facility Fractal | - - | Frostfang/3 | 2393:23 | Glacial Imbued Jar
+  stop Snowblind Fractal | - - | Frostfang/3 | 2393:24 | Glacial Imbued Jar
+trip Frostgorge Sound
+  stop The Barrowstead | Highpeaks Waypoint [&BIICAAA=] | Frostfang/3 | 2393:18 | Glacial Imbued Jar
+  stop Blue Ice Station | Skyheight Steading Waypoint [&BIECAAA=] | Frostfang/3 | 2393:19 | Glacial Imbued Jar
+trip Dredgehaunt Cliffs
+  stop Talecrafting Steading | Graupel Waypoint [&BGICAAA=] | Frostfang/3 | 2393:20 | Glacial Imbued Jar
+  stop Tribulation Caverns | Sorrow's Embrace Waypoint [&BD8FAAA=] | Frostfang/3 | 2393:21 | Glacial Imbued Jar
+  stop Murellow | Sorrow's Embrace Waypoint [&BD8FAAA=] | Frostfang/3 | 2393:22 | Glacial Imbued Jar
+trip Lornar's Pass
+  stop Icebound Plunge | Afgar's Waypoint [&BFMGAAA=] | Frostfang/3 | 2393:14 | Glacial Imbued Jar
+  stop Frostgate Falls | Pinnacle Enclave Waypoint [&BJgBAAA=] | Frostfang/3 | 2393:15 | Glacial Imbued Jar
+trip Straits of Devastation
+  stop Bramble Pass | Plinth Timberland Waypoint [&BFgGAAA=] | Frostfang/3 | 2393:8 | Glacial Imbued Jar
+trip Mount Maelstrom
+  stop Hidden Garden | Crucible of Eternity Waypoint [&BEIFAAA=] | Frostfang/3 | 2393:2 | Glacial Imbued Jar
+  stop Infinite Coil Reactor | Crucible of Eternity Waypoint [&BEIFAAA=] | Frostfang/3 | 2393:3 | Glacial Imbued Jar
+trip Snowden Drifts
+  stop Darkhoof Heights | Scholar's Cleft Waypoint [&BLcAAAA=] | Frostfang/3 | 2393:16 | Glacial Imbued Jar
+trip Dry Top
+  stop Uplands Oasis | Vine Bridge Waypoint [&BIYHAAA=] | Frostfang/3 | 2393:1 | Glacial Imbued Jar
+end Frostfang/3 | 2393:32 2393:33 | Craft: Frostfang Vol. 3 · Craft, then salvage: Perfected Axe

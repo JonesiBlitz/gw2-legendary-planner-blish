@@ -1,0 +1,49 @@
+{"weapons":["Kamohoali'i Kotaki"],"progress":[],"ticks":[],"runs":60}
+summary weapons=1 stops=30/30 minimum=30 trips=13/13
+trip Plains of Ashford
+  unlock Kamohoali'i Kotaki/1
+  stop Shark | - - | Kamohoali'i Kotaki/1 | 2642:1 2642:2 | 
+trip Frostgorge Sound
+  stop Clear the Quaggan Games competition grounds of hostile creatures | Dimotiki Waypoint [&BH8CAAA=] | Kamohoali'i Kotaki/1 | 2642:3 | 
+trip Bloodtide Coast
+  stop Tropical Shark Tooth | Archen Foreland Waypoint [&BKMBAAA=] | Kamohoali'i Kotaki/1 | 2642:0 | 
+trip Sparkfly Fen
+  stop Champion Risen Megalodon | Ocean's Gullet Waypoint [&BMkBAAA=] | Kamohoali'i Kotaki/1 | 2642:5 | 
+trip Straits of Devastation
+  stop Risen Bull Shark | - - | Kamohoali'i Kotaki/1 | 2642:4 | 
+trip Straits of Devastation
+  finish Kamohoali'i Kotaki/2 | 2306:0 2306:1 2306:2 2306:3 2306:4 2306:5 2306:6 | Craft: Weighted Spearhead, Balanced Spear Haft · Get: Desert Magics: Spear Edition (Requires 1000 Bandit Crests), Jungle Magics: Spear Edition (Requires 400 Geodes), Old World Magics: Spear Edition (Requires 100 Obsidian Shards) · Buy: Kamohoali'i Kotaki Vol. 2 · Craft, then salvage: Carcharias Experiment
+  unlock Kamohoali'i Kotaki/3
+  stop Fort Trinity | Fort Trinity Waypoint [&BO4CAAA=] | Kamohoali'i Kotaki/3 | 2535:5 | 
+  stop Vizier's Tower | Lone Post Waypoint [&BPcCAAA=] | Kamohoali'i Kotaki/3 | 2535:6 | 
+  stop Strait of Malediction | Royal Forum Waypoint [&BPMCAAA=] | Kamohoali'i Kotaki/3 | 2535:12 2535:13 | 
+  stop Agent Alyxx | Thunderhead Waypoint [&BPACAAA=] | Kamohoali'i Kotaki/3 | 2535:15 | 
+  stop Scholar Fryxx | Thunderhead Waypoint [&BPACAAA=] | Kamohoali'i Kotaki/3 | 2535:16 | 
+  stop The Long Way Around | Vesper Bell Waypoint [&BPICAAA=] | Kamohoali'i Kotaki/3 | 2535:14 | 
+trip Cursed Shore
+  stop Buried Archives | Shipwreck Rock Waypoint [&BOQGAAA=] | Kamohoali'i Kotaki/3 | 2535:2 | 
+  stop Mausollus Sea | Shipwreck Rock Waypoint [&BOQGAAA=] | Kamohoali'i Kotaki/3 | 2535:23 | 
+  stop Cathedral of Verdance | Verdance Waypoint [&BBsDAAA=] | Kamohoali'i Kotaki/3 | 2535:3 | 
+trip Mount Maelstrom
+  stop Benthic Kelp Beds | Judgment Waypoint [&BNUCAAA=] | Kamohoali'i Kotaki/3 | 2535:25 | 
+  stop Sunken Droknah | Old Sledge Site Waypoint [&BNQCAAA=] | Kamohoali'i Kotaki/3 | 2535:24 | 
+trip Caledon Forest
+  stop Titan's Plunge | Titan's Staircase Waypoint [&BD0BAAA=] | Kamohoali'i Kotaki/3 | 2535:1 | 
+trip Frostgorge Sound
+  stop Shattered Ice Ruins | Ice Floe Waypoint [&BH4CAAA=] | Kamohoali'i Kotaki/3 | 2535:7 | 
+trip Malchor's Leap
+  stop Champion Captain Cork | Lights Waypoint [&BLICAAA=] | Kamohoali'i Kotaki/3 | 2535:20 | 
+  stop Drowned Brine | Lights Waypoint [&BLICAAA=] | Kamohoali'i Kotaki/3 | 2535:22 | 
+  stop Whisper Bay | Murmur Waypoint [&BK8CAAA=] | Kamohoali'i Kotaki/3 | 2535:18 | 
+  stop Sculptor's End | Tempest Waypoint [&BLACAAA=] | Kamohoali'i Kotaki/3 | 2535:4 | 
+  stop Jinx Isle | Versoconjouring Waypoint [&BLECAAA=] | Kamohoali'i Kotaki/3 | 2535:19 | 
+  stop Veteran Armored Fish | Versoconjouring Waypoint [&BLECAAA=] | Kamohoali'i Kotaki/3 | 2535:21 | 
+  stop Upsilon Test Facility | Waste Hollows Waypoint [&BKgCAAA=] | Kamohoali'i Kotaki/3 | 2535:17 | 
+trip Sparkfly Fen
+  stop Admiral Clarinda Demard | Forvar's Waypoint [&BMoBAAA=] | Kamohoali'i Kotaki/3 | 2535:11 | 
+  stop Sink the Ash Horizon! | Mire Waypoint [&BLQDAAA=] | Kamohoali'i Kotaki/3 | 2535:10 | 
+trip Bloodtide Coast
+  stop Sanguine Bay | Barrier Camp Waypoint [&BKkBAAA=] | Kamohoali'i Kotaki/3 | 2535:9 | 
+  stop Bloody Bill's Base | Remanda Waypoint [&BKcBAAA=] | Kamohoali'i Kotaki/3 | 2535:0 | 
+  stop Captain Penzan | Remanda Waypoint [&BKcBAAA=] | Kamohoali'i Kotaki/3 | 2535:8 | 
+end Kamohoali'i Kotaki/3 | 2535:26 2535:27 | Buy: Kamohoali'i Kotaki Vol. 3 · Craft, then salvage: Perfected Spear

@@ -1,0 +1,150 @@
+using System;
+using System.Collections.Concurrent;
+using System.Collections.Generic;
+using System.Linq;
+using LegendaryPlanner.Core;
+using Xunit;
+
+namespace LegendaryPlanner.Tests {
+
+    /// <summary>The window's behaviour, with a queue standing in for Blish HUD's UI thread.</summary>
+    public sealed class SessionTests : IDisposable {
+        private readonly BlockingCollection<Action> _ui = new();
+        private readonly SavedState _state = new();
+        private readonly Session _session;
+        private int _saves;
+
+        public SessionTests() => _session = new Session(TestData.Route, TestData.Crafted, TestData.Notes, _state, _ => _saves++, _ui.Add);
+
+        public void Dispose() => _session.Dispose();
+
+        private void WaitForPlan() {
+            while (_session.IsPlanning) {
+                Assert.True(_ui.TryTake(out var action, TimeSpan.FromSeconds(30)), "The planner never answered");
+                action();
+            }
+        }
+
+        private static AchievementProgress Finished(Collection c) => new() { Id = c.AchievementId, Done = true };
+
+        [Fact]
+        public void PickingAWeaponPlansAndSaves() {
+            _session.Choose("Bolt", true);
+            Assert.True(_session.IsPlanning);
+            WaitForPlan();
+            Assert.Null(_session.PlanError);
+            Assert.NotEmpty(_session.Plan.Trips);
+            Assert.Equal(1, _saves);
+            Assert.Equal(0, _session.NextTrip());
+        }
+
+        [Fact]
+        public void OnlyTheLastPickCounts() {
+            _session.Choose("Bolt", true);
+            _session.Choose("Howler", true);
+            _session.Choose("Bolt", false);
+            WaitForPlan();
+            Assert.All(_session.Plan.Trips.SelectMany(t => t.Stops).SelectMany(s => s.Serves), s => Assert.Equal("Howler", s.Weapon));
+        }
+
+        [Fact]
+        public void TickingKeepsTheRouteUntilRebuilt() {
+            _session.Choose("Bolt", true);
+            WaitForPlan();
+            var plan = _session.Plan;
+            var keys = plan.Trips[0].Keys.ToList();
+            _session.Tick(keys, true);
+            Assert.Same(plan, _session.Plan);
+            Assert.True(_session.IsStale);
+            Assert.True(_session.IsDone(keys));
+            Assert.Equal(1, _session.NextTrip());
+            _session.Tick(keys, false);
+            Assert.False(_session.IsDone(keys));
+            _session.Tick(keys, true);
+            _session.Rebuild();
+            WaitForPlan();
+            Assert.False(_session.IsStale);
+            Assert.DoesNotContain(_session.Plan.Trips.SelectMany(t => t.Keys), keys.Contains);
+        }
+
+        [Fact]
+        public void AccountProgressCannotBeUnticked() {
+            var c = TestData.Weapon("Bolt").Collections[0];
+            _session.SetProgress(new[] { Finished(c) }, true);
+            Assert.True(_session.IsDone(c.Steps.Select(s => s.Key)));
+            Assert.False(_session.CanTick(new[] { c.Steps[0].Key }));
+            Assert.True(_session.CanTick(new[] { TestData.Weapon("Bolt").Collections[1].Steps[0].Key }));
+        }
+
+        [Fact]
+        public void LaterAutomaticProgressOnlyMarksTheRoute() {
+            _session.Choose("Bolt", true);
+            WaitForPlan();
+            var plan = _session.Plan;
+            var c = TestData.Weapon("Bolt").Collections[0];
+            _session.SetProgress(new[] { Finished(c) }, false);
+            Assert.Same(plan, _session.Plan);
+            Assert.True(_session.IsStale);
+            _session.SetProgress(new[] { Finished(c), new AchievementProgress { Id = 1, Done = true } }, true);
+            Assert.Same(plan, _session.Plan); // nothing new
+            Assert.Equal(c.AchievementId, _state.Progress.Single().Id); // other achievements aren't kept
+            _session.SetProgress(null, true);
+            WaitForPlan();
+            Assert.NotSame(plan, _session.Plan);
+            Assert.Null(_state.ProgressAt);
+        }
+
+        [Fact]
+        public void TickingACraftLeavesTheRouteAlone() {
+            _session.Choose(new[] { "Bolt", "Eureka" });
+            WaitForPlan();
+            var eureka = TestData.Crafted.Weapons.Single(w => w.Name == "Eureka");
+            Assert.True(_session.NeedsTributes);
+            _session.Tick(eureka.Crafts.Select(eureka.KeyOf), true);
+            Assert.False(_session.IsStale);
+            Assert.False(_session.NeedsTributes);
+        }
+
+        [Fact]
+        public void AnUnlockTickedByHandStaysOffTheList() {
+            _session.Choose(new[] { "Frostfang", "Chuka and Champawat" });
+            WaitForPlan();
+            var before = _session.Plan;
+            foreach (string weapon in _state.Weapons) {
+                var stage = before.Trips.SelectMany(t => t.Unlock).Single(s => s.Weapon == weapon && s.Part == 1);
+                Assert.False(_session.IsUnlocked(stage));
+                _session.Tick(_session.UnlockKeys(stage), true);
+                Assert.True(_session.IsUnlocked(stage));
+            }
+            Assert.False(_session.IsStale); // the route goes the same way
+            _session.Rebuild();
+            WaitForPlan();
+            Assert.DoesNotContain(_session.Plan.Trips.SelectMany(t => t.Unlock), s => s.Part == 1);
+            Assert.Contains(_session.Plan.Trips.SelectMany(t => t.Unlock), s => s.Weapon == "Frostfang" && s.Part == 3);
+            Assert.Equal(before.Trips.SelectMany(t => t.Stops).Select(s => s.Target), _session.Plan.Trips.SelectMany(t => t.Stops).Select(s => s.Target));
+
+            _session.Tick(_session.UnlockKeys(new Stage("Frostfang", 1)), false);
+            _session.Rebuild();
+            WaitForPlan();
+            Assert.Contains(_session.Plan.Trips.SelectMany(t => t.Unlock), s => s.Weapon == "Frostfang" && s.Part == 1);
+        }
+
+        [Fact]
+        public void CraftedWeaponsAloneNeedNoRoute() {
+            _session.Choose("Eureka", true);
+            Assert.False(_session.IsPlanning);
+            Assert.Null(_session.Plan);
+            Assert.False(_session.HasCollectionWeapon);
+        }
+
+        [Fact]
+        public void NothingArrivesAfterDispose() {
+            bool told = false;
+            _session.Choose("Bolt", true);
+            _session.RouteChanged += () => told = true;
+            _session.Dispose();
+            while (_ui.TryTake(out var action, 300)) action();
+            Assert.False(told);
+        }
+    }
+}
