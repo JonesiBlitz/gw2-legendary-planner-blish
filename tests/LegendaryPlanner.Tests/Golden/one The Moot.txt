@@ -53,7 +53,7 @@ trip Brisban Wildlands
 trip Bloodtide Coast
   stop Admiral Taidha Covington | Laughing Gull Waypoint [&BKgBAAA=] | The Moot/3 | 2374:0 | 
 trip Cursed Shore
-  stop Cathedral of Silence | Murdered Dreams Waypoint [&BCIDAAA=] | The Moot/3 | 2374:22 | 
+  stop Temple of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | The Moot/3 | 2374:22 | 
   stop Cathedral of Verdance | Verdance Waypoint [&BBsDAAA=] | The Moot/3 | 2374:24 | 
 trip Lornar's Pass
   stop The Durmand Priory | Durmand Priory Waypoint [&BOkAAAA=] | The Moot/3 | 2374:18 | 

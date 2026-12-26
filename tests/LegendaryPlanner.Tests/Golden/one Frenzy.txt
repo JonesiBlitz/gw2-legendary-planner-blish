@@ -32,7 +32,7 @@ trip Gendarran Fields
 trip Malchor's Leap
   stop Drive the Risen krait out of Kahloipoi | Murmur Waypoint [&BK8CAAA=] | Frenzy/3 | 2409:8 | 
 trip Lornar's Pass
-  stop Suwash | False Lake Waypoint [&BOgAAAA=] | Frenzy/3 | 2409:9 | 
+  stop Protect Suwash from the pirate onslaught | False Lake Waypoint [&BOgAAAA=] | Frenzy/3 | 2409:9 | 
 trip Timberline Falls
   stop Prevent krait from kidnapping Okarinoo quaggans | Okarinoo Waypoint [&BEYCAAA=] | Frenzy/3 | 2409:14 | 
 trip Mount Maelstrom

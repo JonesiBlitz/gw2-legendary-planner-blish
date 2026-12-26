@@ -1,534 +1,540 @@
-{"weapons":["Astralaria","Bolt","Chuka and Champawat","Frostfang","Incinerator","Kraitkin","Kudzu","Meteorlogicus","Quip","Rodgort","Sunrise","The Bifrost","The Dreamer","The Minstrel","The Predator","Twilight"],"progress":[{"id":2571,"done":false,"bits":[2,5,6,9,13,15,16]},{"id":2447,"done":false,"bits":[0,1,4,5,7,8,9,10],"unlocked":true},{"id":2268,"done":false,"bits":[0,4,5,7,8,9,15,16,18,21,22,25,28,30,32,34,42,45,47,49,53]},{"id":2355,"done":false,"bits":[0,2,11,12,13,19],"unlocked":true},{"id":2356,"done":false,"bits":[2,5,7,8,9,10,12]},{"id":2920,"done":false,"bits":[0,1,2,3,6,10,13,15,16],"unlocked":true},{"id":2921,"done":true},{"id":2946,"done":false,"bits":[0,4,5,6,7,8,9,10,15],"unlocked":true},{"id":2951,"done":true},{"id":2913,"done":false,"unlocked":true},{"id":2933,"done":true},{"id":2943,"done":false,"bits":[9,11,13],"unlocked":true},{"id":2974,"done":false,"bits":[0,1,8],"unlocked":true},{"id":2478,"done":false,"bits":[0,2,5,11],"unlocked":true},{"id":2606,"done":true},{"id":2564,"done":false,"bits":[0,4,6,7,10,14,15,17]},{"id":2502,"done":true},{"id":2296,"done":false,"bits":[0,2,3,11,15,16,17,19],"unlocked":true},{"id":2193,"done":false,"bits":[1,2,4,5,6,8,10]},{"id":2311,"done":false,"bits":[0,7,10,14],"unlocked":true},{"id":2441,"done":false,"bits":[0,2,3,5,8,12,13,14],"unlocked":true},{"id":2498,"done":true},{"id":2524,"done":false,"bits":[3,4,6,10,11,15,18,20,21,29,30,34]},{"id":2180,"done":false,"bits":[3,6,9,10],"unlocked":true},{"id":2630,"done":false,"bits":[0,1,2,3,6,7,9,10,14,15,17,19,33],"unlocked":true},{"id":2530,"done":false,"bits":[2,4,5,8,12]},{"id":2187,"done":true},{"id":2481,"done":true},{"id":2610,"done":false,"bits":[0,1,4,10,11,13]},{"id":2428,"done":false,"bits":[3,4,7,8,10,12,13,14,15,16,18,23,25,26]},{"id":2313,"done":false,"bits":[1,2,4,7,9,12,13,14],"unlocked":true},{"id":2242,"done":false,"bits":[0,2,6,8,11,14,16,17,19,20,23,25,28,29],"unlocked":true},{"id":2534,"done":false,"unlocked":true}],"ticks":["2571:5","2447:2","2447:3","2447:13","2268:6","2268:8","2268:9","2268:21","2268:47","2355:1","2355:17","2356:0","2356:2","2356:3","2480:10","2480:11","2920:8","2920:19","2990:3","2990:4","2946:0","2946:8","2946:13","2951:13","2913:4","2913:12","2974:0","2974:1","2478:4","2393:8","2393:9","2393:10","2393:12","2393:21","2393:23","2393:26","2393:28","2458:2","2502:2","2502:19","2296:1","2296:6","2296:14","2296:16","2193:1","2193:9","2311:3","2311:5","2311:9","2311:12","2311:14","2383:7","2383:10","2441:8","2449:16","2449:19","2389:0","2389:5","2389:11","2498:10","2498:11","2498:12","2524:1","2524:20","2524:21","2524:22","2524:31","2180:5","2180:8","2596:6","2388:3","2388:5","2388:25","2388:29","2253:11","2278:1","2630:0","2630:2","2630:7","2630:13","2630:28","2530:4","2530:12","2530:14","2500:9","2500:12","2187:9","2187:15","2187:18","2187:25","2610:1","2610:10","2428:10","2428:21","2428:27","2428:28","2313:2","2313:8","2313:12","2313:swift-egg","2213:3","2213:6","2213:9","2213:10","2242:8","2242:12","2242:20","2242:22","2534:4","2534:6","2503:2","2503:4","2503:11","2280:2","2184:2","2184:13","2184:14","2183:6","2183:17"],"runs":40}
-summary weapons=16 stops=340/414 minimum=319 trips=142/301
-trip Black Citadel
-  stop Proteus Formshaper | Diessa Gate Waypoint [&BKgDAAA=] | Bolt/1 | 2355:3 | 
-trip Plains of Ashford
-  unlock Twilight/1
-  stop Drottot Lashtail | Greysteel Armory Waypoint [&BIEBAAA=] | The Minstrel/1 | 2313:10 | 
-  stop Latres Bladebane | Spirit Hunter Camp Waypoint [&BJkDAAA=] | Chuka and Champawat/1 | 2920:14 | Hunter's Journal: Entry 13
-  stop Shards of War | Spirit Hunter Camp Waypoint [&BJkDAAA=] | Twilight/1 | 2420:3 | 
-trip The Grove
-  finish The Dreamer/2 | 2610:2 2610:3 2610:5 2610:6 2610:7 2610:8 2610:9 2610:12 2610:14 2610:15 | Craft: Elder Short Bow Stave Requisition, Balanced Short Bow Stave, Thick Short Bow String Requisition, Reinforced Short Bow String, Superior Short Bow Woodworking Tools · Get: Desert Magics: Short Bow Edition (Requires 1000 Bandit Crests), Jungle Magics: Short Bow Edition (Requires 400 Geodes), Herbal Magics: Short Bow Edition (Requires 25 Passion Flowers) · Buy: The Dreamer Vol. 2 · Craft, then salvage: The Lover Experiment
-  stop Kandien | Upper Commons Waypoint [&BLoEAAA=] | Bolt/1 | 2355:5 | 
-  stop Omphalos Chamber | Upper Commons Waypoint [&BLoEAAA=] | The Dreamer/3 | 2428:2 | Superior Sigil of Dreams
-trip Lion's Arch
-  stop Captain Ellen Kiel | Commodore's Quarter Waypoint [&BAwEAAA=] | The Dreamer/3 | 2428:1 | 
-  stop Crow's Nest Tavern | Sanctum Harbor Waypoint [&BC8EAAA=] | Quip/1 | 2389:14 | Piece of Candy Corn (at least 5)
-  stop Marcello DiGiacomo | Trader's Forum Waypoint [&BBAEAAA=] | Quip/1 | 2389:7 | 
-  stop Evon Gnashblade | Trader's Forum Waypoint [&BBAEAAA=] | The Dreamer/3 | 2428:0 | 
-trip Dredgehaunt Cliffs
-  stop Frusenfell Creek | Graupel Waypoint [&BGICAAA=] | Chuka and Champawat/1 | 2920:11 | Hunter's Journal: Entry 10
-  stop Hessdallen Kenning | Hessdallen Kenning Waypoint [&BF0CAAA=] | The Bifrost/1 | 2530:13 | 
-  stop Theign Kenning | Kenning Testing Ground Waypoint [&BF4CAAA=] | The Bifrost/1 | 2530:3 2530:9 | 
-  stop Help Gerrvid search the ruins for treasure | Nottowr Fault Waypoint [&BGACAAA=] | Astralaria/1 | 2571:7 | 
-  stop Tomb of Blackpowder | Steelbrachen Waypoint [&BFsCAAA=] | Astralaria/1 | 2571:8 | 
-  stop Heimdahl's Last Stand | Steelbrachen Waypoint [&BFsCAAA=] | Astralaria/1, The Bifrost/1 | 2571:12 2530:15 | The Jotun Star
-  stop Leaning Grade | Toran Hollow Waypoint [&BFwCAAA=] | Astralaria/1, The Bifrost/1 | 2571:10 2530:6 | 
-  stop Ghost Stones | Wyrmblood Waypoint [&BGUCAAA=] | Astralaria/1, The Bifrost/1 | 2571:11 2530:7 | 
-trip Southsun Cove
-  unlock Kraitkin/1
-  stop Reef Rider | - - | Kraitkin/1 | 2483:0 | 
-  stop Legendary Karka Queen | Camp Karka Waypoint [&BNcGAAA=] | Sunrise/1, The Minstrel/1 | 2253:14 2313:5 | 
-  stop Pearl Islet | Pearl Islet Waypoint [&BNUGAAA=] | Meteorlogicus/1 | 2441:7 | 
-trip Rata Sum
-  stop Synergetics Expert Pixx | Metrical Court Waypoint [&BBMEAAA=] | Bolt/1 | 2355:4 | 
-trip Instances and other places
-  stop Breeze Rider | - - | Kraitkin/1 | 2483:1 | 
-  stop Jellyfish | - - | Kraitkin/1 | 2483:5 | 
-  stop Ember | - - | Meteorlogicus/1 | 2441:10 | 
-  stop Captain Mai Trin | - - | Quip/1, The Predator/1 | 2389:3 2534:12 | Jar of Harpy Pheromones
-trip Sparkfly Fen
-  stop Sink the Ash Horizon! | Mire Waypoint [&BLQDAAA=] | Twilight/1 | 2420:10 | 
-  stop The Tower of Modius | Ocean's Gullet Waypoint [&BMkBAAA=] | Chuka and Champawat/1 | 2920:7 | Hunter's Journal: Entry 6
-  stop Refugee | Zintl Holy Grounds Waypoint [&BMgBAAA=] | Bolt/1 | 2355:6 | 
-  stop Astrozintli Forelands | Zintl Holy Grounds Waypoint [&BMgBAAA=] | Quip/1 | 2389:13 | Piece of Candy Corn (at least 5)
-  stop Zintl Holy Grounds | Zintl Holy Grounds Waypoint [&BMgBAAA=] | Sunrise/1 | 2253:9 | 
-trip Queensdale
-  stop Lady in White | Garrison Waypoint [&BPEAAAA=] | Meteorlogicus/1 | 2441:4 | 
-  stop Assistant Chef Victor | Scaver Waypoint [&BEUDAAA=] | The Minstrel/1 | 2313:11 | 
-trip Kessex Hills
-  stop Dominion Killing Zone | Cereboth Waypoint [&BBIAAAA=] | The Dreamer/3 | 2428:11 | 
-  stop Clear ettins from Gort's Pit for Gort | Darkwound Waypoint [&BBEAAAA=] | Quip/1 | 2389:9 | 
-  stop Viathan Lake | Ireko Tradecamp Waypoint [&BAoAAAA=] | Sunrise/1 | 2253:5 | 
-  stop Champion Toxic Alchemist | Overlake Haven Waypoint [&BBMAAAA=] | Twilight/1 | 2420:9 | 
-  stop Champion Harathi Overlord | Overlord's Waypoint [&BAQAAAA=] | Twilight/1 | 2420:13 | 
-trip Lornar's Pass
-  stop Functional Steam Gizmo | - - | The Predator/1 | 2534:0 | 
-  stop Free Venpa and help her reach safety | Demon's Maw Waypoint [&BOYAAAA=] | Chuka and Champawat/1 | 2920:9 | Hunter's Journal: Entry 8
-  stop The Durmand Priory | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/1 | 2571:1 | 
-  stop Ogden Stonehealer | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/1 | 2571:18 | 
-  stop Scarlet's Secret Lair | Durmand Priory Waypoint [&BOkAAAA=] | The Predator/1 | 2534:3 | 
-  stop Arcanist Timble | Durmand Priory Waypoint [&BOkAAAA=] | The Predator/1 | 2534:5 | 
-  stop Protect Suwash from the pirate onslaught | False Lake Waypoint [&BOgAAAA=] | The Dreamer/3 | 2428:20 | 
-  stop Marionette's Landing | False River Waypoint [&BDEHAAA=] | Twilight/1 | 2420:5 | 
+{"weapons":["Astralaria","Bolt","Chuka and Champawat","Frenzy","Kamohoali'i Kotaki","Kraitkin","Meteorlogicus","Nevermore","Quip","The Dreamer","The Moot","The Predator","Twilight"],"progress":[{"id":2268,"done":false,"bits":[3,5,6,8,11,17,25,26,29,31,32,34,36,40,44,45,46,47,48,49,50,51],"unlocked":true},{"id":2355,"done":true},{"id":2480,"done":false,"bits":[2,3,5,6,9,11,19,20,22,23]},{"id":2990,"done":false,"unlocked":true},{"id":2946,"done":false,"bits":[0,1,2,4,6,10,13,14]},{"id":2913,"done":false,"bits":[0,2,4,6,7,8,11,13],"unlocked":true},{"id":2933,"done":false,"bits":[0,1,5],"unlocked":true},{"id":2637,"done":false,"bits":[2,3,4,5],"unlocked":true},{"id":2232,"done":false,"unlocked":true},{"id":2306,"done":true},{"id":2483,"done":true},{"id":2522,"done":false,"bits":[4,5,6],"unlocked":true},{"id":2441,"done":true},{"id":2449,"done":false,"bits":[0,1,2,8,10,12,15,18,21,22,26,27]},{"id":2528,"done":true},{"id":2336,"done":true},{"id":2389,"done":false,"unlocked":true},{"id":2498,"done":false,"bits":[0,3,4,6,8,9,10,11,12],"unlocked":true},{"id":2610,"done":false,"bits":[1,2,4,5,8,10,13,14],"unlocked":true},{"id":2428,"done":false,"unlocked":true},{"id":2177,"done":false,"bits":[1,2,3,6,8,9,11,12],"unlocked":true},{"id":2291,"done":false,"unlocked":true},{"id":2534,"done":false,"bits":[0,2,3,7,13,14],"unlocked":true},{"id":2420,"done":false,"bits":[0,2,3,6,8,9],"unlocked":true},{"id":2184,"done":false,"bits":[0,2,5,14,15],"unlocked":true}],"ticks":["2571:15","2447:8","2433:2","2433:6","2433:22","2433:23","2433:31","2433:32","2268:12","2268:13","2268:50","2268:51","2268:52","2355:7","2355:11","2480:1","2480:16","2920:4","2990:5","2921:5","2921:7","2946:2","2951:0","2951:4","2913:3","2913:6","2933:8","2637:4","2409:13","2409:14","2642:4","2306:1","2306:3","2535:4","2535:14","2535:22","2535:27","2522:6","2296:4","2296:6","2441:2","2441:5","2391:0","2449:12","2449:17","2449:23","2528:6","2288:12","2336:4","2336:5","2336:8","2336:20","2336:28","2336:30","2550:5","2550:11","2550:14","2550:21","2550:31","2550:42","2389:6","2498:1","2498:6","2524:9","2524:12","2524:18","2524:22","2524:25","2481:0","2481:1","2481:12","2610:10","2610:14","2428:10","2428:12","2177:4","2291:5","2374:9","2374:11","2374:27","2534:5","2503:4","2280:11","2280:23","2420:0","2420:2","2420:5","2184:0","2184:3","2184:6","2183:15","2183:20","2183:23","2183:26","2183:28"],"runs":40}
+summary weapons=13 stops=337/419 minimum=316 trips=161/284
 trip Wayfarer Foothills
-  stop Skaald Fearin | Grawlenfjord Waypoint [&BMMDAAA=] | Bolt/1 | 2355:15 | 
-  stop Kresdor Kenning | Grawlenfjord Waypoint [&BMMDAAA=] | The Bifrost/1 | 2530:1 2530:11 | 
-  stop Alpine Skelk | Horncall Waypoint [&BHQBAAA=] | The Minstrel/1 | 2313:6 | 
-  stop Haivoissen Kenning | Osenfold Waypoint [&BAEEAAA=] | The Bifrost/1 | 2530:0 2530:10 | Pile of Bloodstone Dust (craft)
+  finish Nevermore/2 | 2288:0 2288:1 2288:2 2288:3 2288:4 2288:5 2288:6 2288:7 2288:8 2288:9 2288:10 2288:11 2288:13 | Craft: Basic Staff Requisition, The Art of Woodworking: Staff Head Edition Vol. 2, Imbued Staff Head, The Art of Woodworking: Staff Shaft Edition Vol. 2, Runed Staff Shaft, Precise Staff Woodworking Tools · Get: Desert Magics: Staff Edition Vol. 2 (Requires 1000 Bandit Crests), Jungle Magics: Staff Edition Vol. 2 (Requires 400 Geodes), Old World Magics: Staff Edition Vol. 2 (Requires 100 Obsidian Shards), Ancient Water Magics: Staff Edition Vol. 2 (Requires 100 Karka Shells), Herbal Magics: Staff Edition Vol. 2 (Requires 25 Passion Flowers), Stabilizing Magics: Staff Edition Vol. 2 (Requires 25 Stabilizing Matrices) · Craft, then salvage: Ravenswood Branch
+  stop Stop the grawl from stealing drake eggs | Grawlenfjord Waypoint [&BMMDAAA=] | Nevermore/4 | 2550:53 | 
+  stop Defend the Bear shrine from the Sons of Svanir | Grawlenfjord Waypoint [&BMMDAAA=] | Nevermore/4 | 2550:54 | 
+  stop Shaman Sigrytha | Hero's Moot Waypoint [&BHMBAAA=] | Nevermore/4 | 2550:0 | 
+  stop Heart of the Raven | Hero's Moot Waypoint [&BHMBAAA=] | Nevermore/4 | 2550:1 | 
+  stop Answer riddles posed by Raven's statues | Hero's Moot Waypoint [&BHMBAAA=] | Nevermore/4 | 2550:50 | 
   stop Albin Chronicler | Twinspur Haven Waypoint [&BH0BAAA=] | Astralaria/1 | 2571:14 | 
-trip Brisban Wildlands
-  stop Seraph Watchman Morina | East End Waypoint [&BGAAAAA=] | Chuka and Champawat/1 | 2990:5 | 
-  stop Recover the Revered Terebinth from the Nightmare Court | Watchful Source Waypoint [&BFwAAAA=] | Kudzu/1 | 2193:0 | 
-  stop Zinder Slope | Watchful Source Waypoint [&BFwAAAA=] | Sunrise/1 | 2253:6 | 
+  stop Moleberia | Zelechor Hot Springs Waypoint [&BHcBAAA=] | The Predator/1 | 2534:6 | 
+trip Dredgehaunt Cliffs
+  finish Bolt/2 | 2356:0 2356:1 2356:2 2356:3 2356:4 2356:5 2356:6 2356:7 2356:8 2356:9 2356:10 2356:11 2356:12 | Craft: Basic Mithril Sword Requisition, The Art of Forging: Sword Blade Edition, Weighted Sword Blade, The Art of Forging: Sword Hilt Edition, Balanced Sword Hilt, Superior Sword Forging Tools · Get: Desert Magics: Sword Edition (Requires 1000 Bandit Crests), Jungle Magics: Sword Edition (Requires 400 Geodes), Old World Magics: Sword Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Sword Edition (Requires 100 Karka Shells), Stabilizing Magics: Sword Edition (Requires 25 Stabilizing Matrices) · Buy: Bolt Vol. 2 · Craft, then salvage: Zap Experiment
+  stop The Grey Terror | Granite Citadel Waypoint [&BO4EAAA=] | The Predator/1 | 2534:4 | 
+  stop Forsaken Halls | Nottowr Fault Waypoint [&BGACAAA=] | Astralaria/1, Bolt/3 | 2571:7 2480:27 | Charged Quartz Crystal (craft)
+  stop Tomb of Blackpowder | Steelbrachen Waypoint [&BFsCAAA=] | Astralaria/1 | 2571:8 | 
+  stop Heimdahl's Last Stand | Steelbrachen Waypoint [&BFsCAAA=] | Astralaria/1 | 2571:12 | 
+  stop Leaning Grade | Toran Hollow Waypoint [&BFwCAAA=] | Astralaria/1 | 2571:10 | 
+  stop Raven's Wing Shrine | Wide Expanse Waypoint [&BF8CAAA=] | Nevermore/4 | 2550:3 | Raven Egg
+  stop Ghost Stones | Wyrmblood Waypoint [&BGUCAAA=] | Astralaria/1 | 2571:11 | 
+  stop Ancient Barracuda | Wyrmblood Waypoint [&BGUCAAA=] | Frenzy/1 | 2637:0 | 
+trip Queensdale
+  stop Herd the pygmy moas into the pen | Krytan Waypoint [&BPgAAAA=] | Nevermore/4 | 2550:55 | 
+  stop Hunt and slay the giant boar | Ojon's Lumbermill Waypoint [&BPkAAAA=] | Chuka and Champawat/1 | 2990:4 | 
+  stop Cassie | Orchard Waypoint [&BEQDAAA=] | Nevermore/4 | 2550:49 | 
+  stop Shoo rabbits back into their pen | Shaemoor Waypoint [&BO8AAAA=] | Nevermore/4 | 2550:48 | 
+trip Blazeridge Steppes
+  finish Meteorlogicus/2 | 2391:1 2391:2 2391:3 2391:4 2391:5 2391:6 2391:7 2391:8 2391:9 2391:10 | Craft: Polished Scepter Core, The Art of Woodworking: Scepter Rod Edition, Balanced Scepter Rod · Get: Desert Magics: Scepter Edition (Requires 1000 Bandit Crests), Jungle Magics: Scepter Edition (Requires 400 Geodes), Old World Magics: Scepter Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Scepter Edition (Requires 100 Karka Shells), Stabilizing Magics: Scepter Edition (Requires 25 Stabilizing Matrices) · Buy: Meteorlogicus Vol. 2 · Craft, then salvage: Storm Experiment
+  stop InGenium Research Facility | Brandview Waypoint [&BAQCAAA=] | Meteorlogicus/3 | 2449:3 | 
+  stop Salamander Drake Broodmother | Brandview Waypoint [&BAQCAAA=] | The Moot/1 | 2177:13 | 
+  stop Rescue Wark from the infatuated harpy matriarch | Brokentooth Maw Waypoint [&BAICAAA=] | Quip/1, The Dreamer/1 | 2389:0 2481:4 | 
+  stop Help the weak ogres of Degun Shun tame new pets | Expanse Waypoint [&BP4BAAA=] | Quip/1 | 2389:8 | 
+  stop Cave Troll | Expanse Waypoint [&BP4BAAA=] | The Moot/1 | 2177:0 | 
+  stop Torruh Sweptweave | Splintercrest Fort Waypoint [&BFEDAAA=] | The Predator/1 | 2534:9 | 
+trip Dragon's Stand
+  stop Broken Altar | Northern Forward Camp Waypoint [&BFIIAAA=] | Nevermore/4 | 2550:7 | Raven Egg
+trip Kessex Hills
+  stop Tillee | Darkwound Waypoint [&BBEAAAA=] | Meteorlogicus/3 | 2449:4 | 
+  stop Veteran Spider Queen | Darkwound Waypoint [&BBEAAAA=] | Nevermore/4 | 2550:10 | 
+  stop Gort | Darkwound Waypoint [&BBEAAAA=] | Quip/1 | 2389:9 | 
+  stop Shark | Overlake Haven Waypoint [&BBMAAAA=] | Kamohoali'i Kotaki/1 | 2642:1 | 
+  stop Champion Harathi Overlord | Overlord's Waypoint [&BAQAAAA=] | Twilight/1 | 2420:13 | 
+  stop Moogooloo | Viathan Waypoint [&BBAAAAA=] | Meteorlogicus/3 | 2449:16 | 
+trip Metrica Province
+  make Bolt/3 | 2480:0 | Buy the recipe and craft: Capacitive Bottle
+  stop Old Oola Lab | Akk Wilds Waypoint [&BEIAAAA=] | Astralaria/1, Bolt/3 | 2571:4 2480:17 | Capacitive Bottle
+  stop Goemm's Lab | Cuatl Waypoint [&BLIEAAA=] | Bolt/3 | 2480:10 | Capacitive Bottle
+  stop Spark | Jeztar Falls Waypoint [&BEEAAAA=] | Bolt/3 | 2480:7 | Capacitive Bottle
+  stop Blopp | Loch Waypoint [&BK8EAAA=] | Nevermore/4 | 2550:45 | 
 trip Snowden Drifts
   stop Defeat the largos before it kills Silent Snowfall | Exile Waypoint [&BLwAAAA=] | Chuka and Champawat/1 | 2990:6 | 
-  stop Shengra the Stalker | Lornar's Waypoint [&BLQAAAA=] | Bolt/1 | 2355:14 | 
-trip Divinity's Reach
-  stop Chamber of Ministers | Ministers Waypoint [&BP4EAAA=] | Quip/1 | 2389:15 | Piece of Candy Corn (at least 5)
-trip Malchor's Leap
-  stop Valley of Lyss | Doric's Waypoint [&BKcCAAA=] | Kudzu/1 | 2193:3 | 
-  stop Risen Chicken | Doric's Waypoint [&BKcCAAA=] | The Minstrel/1 | 2313:0 | 
-  stop Agent Livilla | Doric's Waypoint [&BKcCAAA=] | The Predator/1 | 2534:14 | 
-  stop EVAC-U-ATOR 9000 | Versoconjouring Waypoint [&BLECAAA=] | The Predator/1 | 2534:10 | 
-  stop Bashing Bauxite Alchemicals | Versoconjouring Waypoint [&BLECAAA=] | Twilight/1 | 2420:11 | 
-trip Harathi Hinterlands
-  stop Hinterlands Liberator | - - | Sunrise/1 | 2253:3 | 
-  stop Modniir Ulgoth | Cloven Hoof Waypoint [&BLEAAAA=] | Quip/1, Twilight/1 | 2389:1 2420:14 | Jar of Harpy Pheromones
-  stop Protect Fen as he makes his way into the Bonerattler Caverns | Demetra Waypoint [&BKsAAAA=] | Twilight/1 | 2420:0 | 
-trip Blazeridge Steppes
-  stop Help the weak ogres of Degun Shun tame new pets | Expanse Waypoint [&BP4BAAA=] | Quip/1 | 2389:8 | 
-  stop Torruh Sweptweave | Splintercrest Fort Waypoint [&BFEDAAA=] | The Predator/1 | 2534:9 | 
-  stop The Steeleye Span | Steeleye Waypoint [&BPoBAAA=] | Sunrise/1 | 2253:10 | 
-trip Fields of Ruin
-  stop Captain Carbins | Rosko's Campsite Waypoint [&BNgAAAA=] | Chuka and Champawat/1 | 2920:17 | Hunter's Journal: Entry 16
-  stop Legionnaire Crunchbone | Summit Waypoint [&BNUAAAA=] | The Predator/1 | 2534:8 | 
-  stop Legendary Champawat (Fields of Ruin) | Rosko's Campsite Waypoint [&BNgAAAA=] | Chuka and Champawat/1 | 2920:18 | Hunter's Journal: Entry 17
-trip Fireheart Rise
-  stop Wupwup Chief | Apostate Waypoint [&BB0CAAA=] | Bolt/1 | 2355:18 | 
-  stop Nrocroc Chief | Apostate Waypoint [&BB0CAAA=] | Kudzu/1 | 2193:12 | 
-  stop Yhrinnage | Havoc Waypoint [&BBsCAAA=] | Bolt/1 | 2355:8 | 
-  stop Division Shrine | Havoc Waypoint [&BBsCAAA=] | Rodgort/1 | 2180:0 2180:1 2180:2 2180:4 2180:7 | 
-trip Harathi Hinterlands
-  finish Rodgort/2 | 2596:0 2596:1 2596:2 2596:3 2596:4 2596:5 2596:7 2596:8 2596:9 2596:10 2596:11 | Craft: The Art of Forging: Torch Head Edition, Weighted Torch Head, The Art of Woodworking: Torch Handle Edition, Balanced Torch Handle · Get: Desert Magics: Torch Edition (Requires 1000 Bandit Crests), Jungle Magics: Torch Edition (Requires 400 Geodes), Ancient Water Magics: Torch Edition (Requires 100 Karka Shells), Herbal Magics: Torch Edition (Requires 25 Passion Flowers), Stabilizing Magics: Torch Edition (Requires 25 Stabilizing Matrices) · Buy: Rodgort Vol. 2 · Craft, then salvage: Rodgort's Flame Experiment
-  stop Veteran Eagle Raptor | Barricade Camp Waypoint [&BK0AAAA=] | Rodgort/3 | 2388:12 | 
-  stop Veteran Bear | Barricade Camp Waypoint [&BK0AAAA=] | Rodgort/3 | 2388:13 | 
-  stop Blackhold Mine Camp | Barricade Camp Waypoint [&BK0AAAA=] | Rodgort/3 | 2388:24 | 
-  stop Veteran Longhorn Sheep (Harathi Hinterlands) | Demetra Waypoint [&BKsAAAA=] | Rodgort/3 | 2388:14 | 
-  stop Veteran Eagle Griffon (Harathi Hinterlands) | Grey Gritta's Waypoint [&BKkAAAA=] | Rodgort/3 | 2388:10 | 
-  stop Veteran Freshwater Crab | Grey Gritta's Waypoint [&BKkAAAA=] | Rodgort/3 | 2388:11 | 
-trip Frostgorge Sound
-  stop Arctic Jellyfish | - - | Kraitkin/1 | 2483:6 | 
-  stop Savior of the Moletariate | - - | Sunrise/1 | 2253:13 | 
-  stop Veteran Pinesoul | Arundon Waypoint [&BHgCAAA=] | Rodgort/3 | 2388:0 | 
-  stop Villager | Dimotiki Waypoint [&BH8CAAA=] | Bolt/1 | 2355:7 | 
-  stop Veteran Eagle Griffon | Highpeaks Waypoint [&BIICAAA=] | Rodgort/3 | 2388:2 | 
-  stop Veteran Longhorn Sheep | Ridgerock Camp Waypoint [&BIMCAAA=] | Rodgort/3 | 2388:1 | 
-  stop Veteran Alpine Stalker | Ridgerock Camp Waypoint [&BIMCAAA=] | Rodgort/3 | 2388:4 | 
-trip Mount Maelstrom
-  stop Sik'klak | Bard's Waypoint [&BMwCAAA=] | The Predator/1 | 2534:15 | 
-  stop Dierdre | Crucible of Eternity Waypoint [&BEIFAAA=] | Bolt/1 | 2355:9 | 
-  stop Keeper of Waves | Firebreak Fort Waypoint [&BMoCAAA=] | Rodgort/3 | 2388:16 2388:18 | 
-  stop Veteran Mossheart | Firebreak Fort Waypoint [&BMoCAAA=] | Rodgort/3 | 2388:17 | 
-  stop Veteran Jungle Spider | Firebreak Fort Waypoint [&BMoCAAA=] | Rodgort/3 | 2388:19 | 
-  stop Veteran Firefly | Murkvale Waypoint [&BMcCAAA=] | Rodgort/3 | 2388:15 | 
-trip Caledon Forest
-  stop Nightmare Courtier | - - | The Dreamer/3 | 2428:9 | 
-  stop Legendary Champawat (Caledon Forest) | Brigid's Overlook Waypoint [&BDgBAAA=] | Chuka and Champawat/1 | 2920:4 | Hunter's Journal: Entry 3
-  stop Soggorsort | Hamlet of Annwen Waypoint [&BD8BAAA=] | Sunrise/1 | 2253:4 | 
-  stop Sleive's Inlet | Sleive's Waypoint [&BP4FAAA=] | Rodgort/3 | 2388:28 | 
-trip Southsun Cove
-  stop Lionguard Liella | Kiel's Outpost Waypoint [&BNwGAAA=] | Chuka and Champawat/1 | 2920:5 | Hunter's Journal: Entry 4
-trip Diessa Plateau
-  stop Bloodsaw Mill | Bloodsaw Mill Waypoint [&BNsAAAA=] | Rodgort/3 | 2388:23 | 
-  stop Anya Fairmind | Nolan Waypoint [&BN4AAAA=] | Chuka and Champawat/1 | 2920:12 | Hunter's Journal: Entry 11
-trip Snowden Drifts
-  stop Bagred the Hunter | Snowdrift Haven Waypoint [&BLkAAAA=] | Chuka and Champawat/1 | 2990:0 2990:1 2990:2 | Crude Leather Book (craft), Hunter's Journal: Entry 1, Hunter's Journal: Entry 2, Hunter's Journal: Entry 3, Hunter's Journal: Entry 4, Hunter's Journal: Entry 5, Hunter's Journal: Entry 6, Hunter's Journal: Entry 7, Hunter's Journal: Entry 8, Hunter's Journal: Entry 9, Hunter's Journal: Entry 10, Hunter's Journal: Entry 11, Hunter's Journal: Entry 12, Hunter's Journal: Entry 13, Hunter's Journal: Entry 14, Hunter's Journal: Entry 15, Hunter's Journal: Entry 16, Hunter's Journal: Entry 17, Hunter's Journal: Entry 18, Hunter's Journal: Entry 19
-trip Fields of Ruin
-  stop Halkor Meadows | Rosko's Campsite Waypoint [&BNgAAAA=] | Chuka and Champawat/3, Sunrise/1 | 2946:14 2253:8 | Naturalist's Journal
-  stop Draw out and defeat the giant Branded griffon | Skoll's Bivouac Waypoint [&BEoBAAA=] | Rodgort/3 | 2388:21 | 
-trip Tangled Depths
-  stop Zinn's Print-o-Matic | Rata Novus Waypoint [&BAMIAAA=] | Astralaria/1 | 2571:3 | 
-  stop Outpost: SCAR Bivouac | SCAR Camp Waypoint [&BAAIAAA=] | Chuka and Champawat/3 | 2946:3 | Naturalist's Journal
-trip Brisban Wildlands
-  stop Joy's End | Watchful Source Waypoint [&BFwAAAA=] | Rodgort/3 | 2388:26 | 
-trip Fireheart Rise
-  stop Veteran Oakheart (Fireheart Rise) | Apostate Waypoint [&BB0CAAA=] | Rodgort/3 | 2388:6 2388:7 | 
-  stop Veteran Marmox | Apostate Waypoint [&BB0CAAA=] | Rodgort/3 | 2388:8 | 
-  stop Veteran Tar Elemental | Breaktooth's Waypoint [&BBoCAAA=] | Rodgort/3 | 2388:9 | 
-trip Diessa Plateau
-  stop Crimson Plateau | Redreave Mill Waypoint [&BMYDAAA=] | Chuka and Champawat/3 | 2946:12 | Naturalist's Journal
-trip Timberline Falls
-  stop Giant Destroyer Troll | Foundation 86 Waypoint [&BE4CAAA=] | Incinerator/1 | 2564:11 | 
-  stop Sizza | Ogduk Waypoint [&BE0CAAA=] | Bolt/1 | 2355:16 | 
-trip Dry Top
-  stop Sandstorm! | - - | Meteorlogicus/1 | 2441:1 | 
-  stop Dune Soarer | Restoration Refuge Waypoint [&BIgHAAA=] | Kraitkin/1 | 2483:2 | 
-trip Verdant Brink
-  stop Destroy the Mordrem breachers to cut off enemy reinforcements | Shipwreck Peak Waypoint [&BN4HAAA=] | The Predator/1 | 2534:11 | 
-trip The Silverwastes
-  stop Red Rock Bastion | Hidden Depths Waypoint [&BKwHAAA=] | Rodgort/3 | 2388:27 | 
-trip Straits of Devastation
-  stop Vizier's Tower | Lone Post Waypoint [&BPcCAAA=] | Twilight/1 | 2420:2 | 
-trip Cursed Shore
-  stop Explorer Loana | Meddler's Waypoint [&BB4DAAA=] | Bolt/1 | 2355:10 | 
-  stop Cathedral of Verdance | Verdance Waypoint [&BBsDAAA=] | The Dreamer/3 | 2428:22 | 
-trip Lornar's Pass
-  stop Twoheaded Meadows | Demon's Maw Waypoint [&BOYAAAA=] | Chuka and Champawat/3 | 2946:11 | Naturalist's Journal
-trip Fractals of the Mists
-  stop Molten Boss Fractal | - - | Incinerator/1, Quip/1, Twilight/1 | 2564:16 2389:4 2420:8 | Jar of Harpy Pheromones
-  stop Thaumanova Reactor Fractal | - - | Incinerator/1, The Predator/1, Twilight/1 | 2564:13 2534:13 2420:6 | 
-  stop Urban Battleground Fractal | - - | Bolt/1, Sunrise/1, The Dreamer/3, The Minstrel/1 | 2355:20 2253:0 2428:6 2313:3 | 
-trip Instances and other places
-  finish Bolt/2 | 2356:1 2356:4 2356:6 2356:11 | Craft: The Art of Forging: Sword Blade Edition, Balanced Sword Hilt · Get: Desert Magics: Sword Edition (Requires 1000 Bandit Crests) · Buy: Bolt Vol. 2
-  make Bolt/3 | 2480:0 | Buy the recipe and craft: Capacitive Bottle
-  stop Inquest Technician | - - | Bolt/3 | 2480:4 | Capacitive Bottle
-  stop Veteran Air Elemental | - - | Bolt/3 | 2480:5 | Capacitive Bottle
-trip Lion's Arch
-  stop Wreckage of the Breachmaker | Claw Island Portage Waypoint [&BA8EAAA=] | Bolt/3, Twilight/1 | 2480:20 2420:4 | Charged Quartz Crystal (craft)
-trip Metrica Province
-  stop Old Oola Lab | Akk Wilds Waypoint [&BEIAAAA=] | Astralaria/1, Bolt/3 | 2571:4 2480:17 | Capacitive Bottle
-  stop Luminates Plant | Hexane Regrade Waypoint [&BEUAAAA=] | Bolt/3 | 2480:19 | Charged Quartz Crystal (craft)
-  stop Spark | Jeztar Falls Waypoint [&BEEAAAA=] | Bolt/3 | 2480:7 | Capacitive Bottle
-  stop Aqualimit Leader | Old Golem Factory Waypoint [&BK4EAAA=] | Chuka and Champawat/3 | 2946:1 2946:2 | Naturalist's Journal
-trip Timberline Falls
-  finish The Minstrel/2 | 2213:0 2213:1 2213:2 2213:4 2213:5 2213:7 2213:8 2213:11 | Craft: Basic Elder Focus Requisition, The Art of Woodworking: Focus Core Edition, Polished Focus Core, Balanced Focus Casing · Get: Desert Magics: Focus Edition (Requires 1000 Bandit Crests), Old World Magics: Focus Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Focus Edition (Requires 100 Karka Shells) · Craft, then salvage: The Bard Experiment
-  stop Champion Ram | Krongar Waypoint [&BFICAAA=] | Chuka and Champawat/4 | 2943:5 | Tiger cub (pick one up in your Tiger Den)
-  stop Guilty Tears | Ogduk Waypoint [&BE0CAAA=] | Bolt/3 | 2480:23 | Charged Quartz Crystal (craft)
-  stop Coddler's Cove | Okarinoo Waypoint [&BEYCAAA=] | Chuka and Champawat/4, The Minstrel/3 | 2943:10 2242:21 | Tiger cub (pick one up in your Tiger Den)
-trip Mount Maelstrom
-  stop Tiger Den | - - | Chuka and Champawat/4 | 2913:2 | Heat Stone (craft)
-  stop Dierdre's Steps | Crucible of Eternity Waypoint [&BEIFAAA=] | The Minstrel/3 | 2242:1 | Cantle of Sky
-  stop Maelstrom's Bile | Maelstrom's Waypoint [&BM0CAAA=] | Bolt/3 | 2480:26 | Charged Quartz Crystal (craft)
-  stop Defeat the Inquest's golem Mark II | Old Sledge Site Waypoint [&BNQCAAA=] | Chuka and Champawat/4 | 2943:1 | Tiger cub (pick one up in your Tiger Den)
-trip Harathi Hinterlands
-  stop Defeat Ulgoth the Modniir and his minions | Cloven Hoof Waypoint [&BLEAAAA=] | Chuka and Champawat/4 | 2943:3 | Tiger cub (pick one up in your Tiger Den)
-trip Gendarran Fields
-  stop Tholaun | Almuten Waypoint [&BJQBAAA=] | Chuka and Champawat/4 | 2943:12 | Recipe: Small Flute, Small Flute (craft), Tiger cub (pick one up in your Tiger Den)
-  stop Jackdaw Pirate | Brigantine Waypoint [&BM0DAAA=] | The Minstrel/3 | 2242:18 | 
-  stop Not So Secret | Broadhollow Waypoint [&BOEAAAA=] | The Predator/1 | 2534:1 | 
-  stop Aetherblade Striker | Broadhollow Waypoint [&BOEAAAA=] | Bolt/3 | 2480:12 | Capacitive Bottle
-trip Fields of Ruin
-  stop Cymbel | Deathblade's Watch Waypoint [&BNQAAAA=] | Chuka and Champawat/4 | 2913:0 2913:1 2913:3 2913:5 2913:6 2913:7 2913:8 2913:9 2913:10 2913:11 2943:0 2974:2 2974:3 2974:4 2974:5 2974:6 | Crude Leather Book (craft), Tiger Nesting Materials (craft), Artificial Tiger Milk (craft), Infused Tiger Milk (craft), Tiger Food (craft), Nutritional Tiger Food (craft), Infused Tiger Food (craft), Tough Leather Ball (craft), Tiger Scratching Post (craft), Tiger Pole (craft)
+  stop King Jalis's Refuge | Highpass Haven Waypoint [&BLUAAAA=] | Astralaria/1 | 2571:17 | 
+  stop Protect the owl spirits from Jormag's minions | Owl Waypoint [&BMEAAAA=] | Nevermore/4 | 2550:51 2550:52 | 
+  stop Darkhoof Heights | Scholar's Cleft Waypoint [&BLcAAAA=] | Nevermore/4 | 2550:32 | 
 trip Brisban Wildlands
   stop Duskstruck Moors | Triforge Point Waypoint [&BGQAAAA=] | Bolt/3 | 2480:21 | Charged Quartz Crystal (craft)
-trip Wayfarer Foothills
-  stop Shaman Sigarr | Outcast's Waypoint [&BHIBAAA=] | Chuka and Champawat/4 | 2913:13 2913:14 | Lesser Vision Crystal (craft)
-  stop Burrisson the Blue | Zelechor Hot Springs Waypoint [&BHcBAAA=] | The Minstrel/3 | 2242:27 | 
-trip Diessa Plateau
-  stop Roj the Rowdy Butcher | Blasted Moors Waypoint [&BNoAAAA=] | The Minstrel/3 | 2242:30 | 
-trip Cursed Shore
-  stop Maklain the Minstrel | Meddler's Waypoint [&BB4DAAA=] | The Minstrel/3 | 2242:9 | 
-  stop Risen Gorilla | Murdered Dreams Waypoint [&BCIDAAA=] | Chuka and Champawat/4 | 2943:8 | Tiger cub (pick one up in your Tiger Den)
-  stop Buried Archives | Shipwreck Rock Waypoint [&BOQGAAA=] | Astralaria/1, The Minstrel/3 | 2571:0 2242:3 | 
-trip Snowden Drifts
-  stop King Jalis's Refuge | Highpass Haven Waypoint [&BLUAAAA=] | Astralaria/1, Incinerator/1, The Minstrel/3 | 2571:17 2564:12 2242:15 | The Minstrel's Song, Marriner's Horn (buy), Musical Harp (buy), Musical Lute (buy), Musical Verdarach (buy), Unbreakable Choir Bell, Learn the Minstrel's Song
+  stop Champion Demagogue | Triforge Point Waypoint [&BGQAAAA=] | Nevermore/4 | 2550:58 | 
+trip Instances and other places
+  finish Kraitkin/2 | 2522:0 2522:1 2522:2 2522:3 2522:7 2522:8 | Craft: Weighted Trident Head, Balanced Trident Shaft · Get: Desert Magics: Trident Edition, Jungle Magics: Trident Edition · Buy: Kraitkin Vol. 2 · Craft, then salvage: Venom Experiment
+  stop Inquest Technician | - - | Bolt/3 | 2480:4 | Capacitive Bottle
+  stop Tiger | - - | Chuka and Champawat/1 | 2990:3 | 
+  stop Krait Hypnoss | - - | Kraitkin/3 | 2296:0 | 
+trip Sparkfly Fen
+  make Kraitkin/3 | 2296:1 | Craft: Krait Focusing Crystal
+  stop Splintered Coast | Brooloonu Waypoint [&BNEBAAA=] | Kraitkin/3 | 2296:9 2296:18 | Krait Focusing Crystal
+  stop Hexfoundry Unhinged | Darkweather Waypoint [&BM0BAAA=] | Meteorlogicus/3 | 2449:19 | 
+  stop Astrozintli Forelands | Zintl Holy Grounds Waypoint [&BMgBAAA=] | Quip/1 | 2389:13 | Piece of Candy Corn (at least 5)
+trip Dry Top
+  stop Omadd's Machine | Repair Station Waypoint [&BJcHAAA=] | Astralaria/1 | 2571:9 | 
 trip Tangled Depths
-  finish Astralaria/2 | 2447:6 2447:11 2447:12 | Get: Desert Magics: Axe Edition Vol. 2 (Requires 1000 Bandit Crests), Stabilizing Magics: Axe Edition Vol. 2 (Requires 25 Stabilizing Matrices) · Buy: Astralaria Vol. 2
-  unlock Astralaria/3
-  stop Chak Zapper | - - | Bolt/3 | 2480:2 | Capacitive Bottle
-  stop Legendary Chak Gerent | Ogre Camp Waypoint [&BMwHAAA=] | Astralaria/3 | 2433:27 | 
-  stop SCAR Bivouac | SCAR Camp Waypoint [&BAAIAAA=] | Astralaria/3 | 2433:16 | 
+  stop Tranquil Refuge | Ogre Camp Waypoint [&BMwHAAA=] | Nevermore/4 | 2550:6 | Raven Egg
+  stop Zinn's Print-o-Matic | Rata Novus Waypoint [&BAMIAAA=] | Astralaria/1 | 2571:3 | 
+trip Fractals of the Mists
+  stop Cliffside Fractal | - - | Astralaria/1, Meteorlogicus/3, Quip/1, The Dreamer/1 | 2571:16 2449:9 2389:11 2481:7 | Piece of Candy Corn (at least 5)
+  stop Thaumanova Reactor Fractal | - - | Bolt/3 | 2480:14 | Capacitive Bottle
+  stop Underground Facility Fractal | - - | Nevermore/4, The Dreamer/1 | 2550:40 2481:6 | 
+  stop Urban Battleground Fractal | - - | Nevermore/4, The Dreamer/1 | 2550:red-iris-flower 2481:red-iris-flower | 
+  stop Aquatic Ruins Fractal | - - | Kraitkin/3, The Moot/1 | 2296:12 2177:5 | Krait Focusing Crystal
+trip Plains of Ashford
+  stop Siegemaster Lormar | Ascalon City Waypoint [&BIcBAAA=] | Nevermore/4 | 2550:56 | 
+  stop The Viewing Hill | Ascalonian Catacombs Waypoint [&BIYBAAA=] | Nevermore/4 | 2550:34 | Red Iris Flower
+  stop Battle in the Vault | Temperus Point Waypoint [&BIMBAAA=] | Nevermore/4 | 2550:57 | 
 trip Auric Basin
-  stop Mossheart Walk | Chak Hollow Waypoint [&BEkIAAA=] | Astralaria/3 | 2433:20 | 
-  stop Exalted Mastery Vendor | Forgotten City Waypoint [&BMYHAAA=] | Astralaria/3 | 2433:sheet-of-aurillium | 
+  stop Tarir, the Forgotten City | Forgotten City Waypoint [&BMYHAAA=] | Astralaria/1 | 2571:5 2571:6 | 
+  stop Sage Salim | Forgotten City Waypoint [&BMYHAAA=] | Nevermore/4 | 2550:41 | Ancient Cultists Texts (buy)
+trip Caledon Forest
+  stop Spekks's Laboratory | Gleaner's Cove Waypoint [&BDcBAAA=] | Bolt/3, The Dreamer/1 | 2480:18 2481:8 | Capacitive Bottle
+  stop Use repellant to protect the sylvan hounds from spiders | Sleive's Waypoint [&BP4FAAA=] | Nevermore/4 | 2550:46 | 
+  stop Packmaster Danador | Sleive's Waypoint [&BP4FAAA=] | Nevermore/4 | 2550:47 | 
+  stop Locate and kill the transformed krait witch | Sperrins Waypoint [&BDkBAAA=] | Kraitkin/3 | 2296:13 | 
+  stop Stormwreck Deeps | Titan's Staircase Waypoint [&BD0BAAA=] | Kraitkin/3 | 2296:7 | Krait Focusing Crystal
+trip Malchor's Leap
+  stop Arcadian Deeps | Lights Waypoint [&BLICAAA=] | Kraitkin/3 | 2296:8 | Krait Focusing Crystal
+  stop Sculptor's End | Tempest Waypoint [&BLACAAA=] | The Dreamer/1 | 2481:13 | 
+  stop Bashing Bauxite Alchemicals | Versoconjouring Waypoint [&BLECAAA=] | Meteorlogicus/3, Twilight/1 | 2449:6 2420:11 | 
+  stop EVAC-U-ATOR 9000 | Versoconjouring Waypoint [&BLECAAA=] | The Predator/1 | 2534:10 | 
+  stop Pyrite Peninsula | Waste Hollows Waypoint [&BKgCAAA=] | Bolt/3 | 2480:25 | Charged Quartz Crystal (craft)
+trip Fireheart Rise
+  stop Orma | Havoc Waypoint [&BBsCAAA=] | Meteorlogicus/3 | 2449:13 | 
+  stop Ice Drake Broodmother | Rustbowl Waypoint [&BB4CAAA=] | The Moot/1 | 2177:7 | 
+trip Mount Maelstrom
+  stop Sik'klak | Bard's Waypoint [&BMwCAAA=] | The Predator/1 | 2534:15 | 
+  stop Restless Deeps | Irwin Isle Waypoint [&BNICAAA=] | Kraitkin/3 | 2296:16 | 
+  stop Maelstrom's Bile | Maelstrom's Waypoint [&BM0CAAA=] | Bolt/3 | 2480:26 | Charged Quartz Crystal (craft)
+trip Gendarran Fields
+  stop Aetherblade Striker | Broadhollow Waypoint [&BOEAAAA=] | Bolt/3 | 2480:12 | Capacitive Bottle
+  stop Not So Secret | Broadhollow Waypoint [&BOEAAAA=] | Bolt/3, The Predator/1 | 2480:24 2534:1 | Charged Quartz Crystal (craft)
+trip Divinity's Reach
+  stop Chamber of Ministers | Ministers Waypoint [&BP4EAAA=] | Astralaria/1, Quip/1 | 2571:2 2389:15 | Piece of Candy Corn (at least 5)
+trip Southsun Cove
+  stop Shark (Southsun Cove) | Camp Karka Waypoint [&BNcGAAA=] | Kamohoali'i Kotaki/1 | 2642:2 | 
+  stop Lionguard Liella | Kiel's Outpost Waypoint [&BNwGAAA=] | Chuka and Champawat/1 | 2920:5 2920:6 | Hunter's Journal: Entry 4
+trip Hoelbrak
+  stop Raven Lodge | Raven Waypoint [&BIgDAAA=] | Nevermore/4 | 2550:60 | 
+trip Sparkfly Fen
+  stop The Tower of Modius | Ocean's Gullet Waypoint [&BMkBAAA=] | Chuka and Champawat/1 | 2920:7 | Hunter's Journal: Entry 6
+trip Metrica Province
+  stop Fisher's Beach Bend | Michotl Grounds Waypoint [&BLEEAAA=] | Kraitkin/3 | 2296:10 | Krait Focusing Crystal
+trip Lion's Arch
+  stop Crow's Nest Tavern | Sanctum Harbor Waypoint [&BC8EAAA=] | Quip/1 | 2389:14 | Piece of Candy Corn (at least 5)
+  stop Marcello DiGiacomo | Trader's Forum Waypoint [&BBAEAAA=] | Quip/1 | 2389:7 | 
+trip Bloodtide Coast
+  stop Tropical Shark Tooth | Archen Foreland Waypoint [&BKMBAAA=] | Kamohoali'i Kotaki/1 | 2642:0 | 
+  stop Flooded Castavall | Castavall Waypoint [&BK4BAAA=] | Kraitkin/3 | 2296:11 | Krait Focusing Crystal
+  stop Professor Portmatt's Lab | Sorrowful Waypoint [&BKQBAAA=] | Meteorlogicus/3, The Predator/1 | 2449:5 2534:16 | 
+trip Timberline Falls
+  stop Kill the krait witch | Coil Waypoint [&BEcCAAA=] | Kraitkin/3 | 2296:14 | 
+  stop Sipedon Deeps | Nonmoa Waypoint [&BEkCAAA=] | Kraitkin/3 | 2296:5 | Krait Focusing Crystal
+trip Straits of Devastation
+  stop Champion Risen Megalodon | Underbelly Waypoint [&BFkGAAA=] | Kamohoali'i Kotaki/1 | 2642:5 | 
+  stop Champion Risen Drake Broodmother | Underbelly Waypoint [&BFkGAAA=] | The Moot/1 | 2177:10 | 
+  stop Stygian Deeps | Vesper Bell Waypoint [&BPICAAA=] | Kraitkin/3 | 2296:2 | Krait Focusing Crystal
+trip Lornar's Pass
+  finish The Moot/2 | 2291:0 2291:1 2291:2 2291:3 2291:4 2291:6 2291:7 2291:8 2291:9 2291:10 2291:11 2291:12 2291:13 | Craft: Basic Mithril Mace Requisition, The Art of Forging: Mace Head Edition, Weighted Mace Head, The Art of Woodworking: Mace Haft Edition, Balanced Mace Haft · Get: Desert Magics: Mace Edition (Requires 1000 Bandit Crests), Jungle Magics: Mace Edition (Requires 400 Geodes), Old World Magics: Mace Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Mace Edition (Requires 100 Karka Shells), Herbal Magics: Mace Edition (Requires 25 Passion Flowers), Stabilizing Magics: Mace Edition (Requires 25 Stabilizing Matrices) · Buy: The Moot Vol. 2 · Craft, then salvage: The Energizer Experiment
+  stop Pirate Vintner | Demon's Maw Waypoint [&BOYAAAA=] | The Dreamer/1 | 2481:9 | 
+  stop Demon's Maw | Demon's Maw Waypoint [&BOYAAAA=] | Chuka and Champawat/1 | 2920:8 | Hunter's Journal: Entry 7
+  stop Ogden Stonehealer | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/1, Nevermore/4 | 2571:18 2550:39 | Ancient Dwarven Texts
+  stop The Durmand Priory | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/1, The Moot/3 | 2571:1 2374:18 | 
+  stop Leopardshadow Shrine | Icedevil's Waypoint [&BFEGAAA=] | The Moot/3 | 2374:30 | Fireworks (buy)
+  stop Ravenbeak Shrine | Mistriven Waypoint [&BJkBAAA=] | Nevermore/4, The Moot/3 | 2550:2 2374:29 | Raven Egg, Fireworks (buy)
+  stop Bearstone Shrine | Stonescatter Waypoint [&BJcBAAA=] | The Moot/3 | 2374:28 | Fireworks (buy)
+  stop Wolfpaw Shrine | Vanjir's Stead Waypoint [&BOUAAAA=] | The Moot/3 | 2374:31 | Fireworks (buy)
+  stop Free Venpa and help her reach safety | Demon's Maw Waypoint [&BOYAAAA=] | Chuka and Champawat/1 | 2920:9 | Hunter's Journal: Entry 8
+trip Hoelbrak
+  stop Lost Spirits' Hallow | Legends Waypoint [&BIwDAAA=] | The Moot/3 | 2374:17 | Draught of Hunter's Ale (buy)
+trip Frostgorge Sound
+  stop Clear the Quaggan Games competition grounds of hostile creatures | Dimotiki Waypoint [&BH8CAAA=] | Kamohoali'i Kotaki/1 | 2642:3 | 
+  stop Jormag | Highpeaks Waypoint [&BIICAAA=] | The Moot/3 | 2374:32 | 
+trip Sparkfly Fen
+  stop Admiral Clarinda Demard | Forvar's Waypoint [&BMoBAAA=] | Kamohoali'i Kotaki/3 | 2535:11 | 
+  stop Sink the Ash Horizon! | Mire Waypoint [&BLQDAAA=] | Kamohoali'i Kotaki/3, Twilight/1 | 2535:10 2420:10 | 
+trip Malchor's Leap
+  stop Champion Captain Cork | Lights Waypoint [&BLICAAA=] | Kamohoali'i Kotaki/3 | 2535:20 | 
+  stop Whisper Bay | Murmur Waypoint [&BK8CAAA=] | Kamohoali'i Kotaki/3 | 2535:18 | 
+  stop Cathedral of Zephyrs | Tempest Waypoint [&BLACAAA=] | Quip/1, The Moot/3, Twilight/1 | 2389:12 2374:20 2420:1 | Piece of Candy Corn (at least 5)
+  stop Veteran Armored Fish | Versoconjouring Waypoint [&BLECAAA=] | Frenzy/1, Kamohoali'i Kotaki/3 | 2637:1 2535:21 | 
+  stop Jinx Isle | Versoconjouring Waypoint [&BLECAAA=] | Kamohoali'i Kotaki/3 | 2535:19 | 
+  stop Upsilon Test Facility | Waste Hollows Waypoint [&BKgCAAA=] | Kamohoali'i Kotaki/3 | 2535:17 | 
+trip Cursed Shore
+  stop Reliquary Vault | Jofast's Waypoint [&BB0DAAA=] | Astralaria/1 | 2571:13 | 
+  stop The Wreck of the Golden Vanity | Meddler's Waypoint [&BB4DAAA=] | The Dreamer/1 | 2481:black-pearl 2481:shiny-orb | 
+  stop Temple of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | Meteorlogicus/3, The Moot/3 | 2449:24 2374:22 | 
+  stop Buried Archives | Shipwreck Rock Waypoint [&BOQGAAA=] | Astralaria/1, Kamohoali'i Kotaki/3 | 2571:0 2535:2 | 
+  stop Mausollus Sea | Shipwreck Rock Waypoint [&BOQGAAA=] | Kamohoali'i Kotaki/3 | 2535:23 | 
+  stop Cathedral of Verdance | Verdance Waypoint [&BBsDAAA=] | Kamohoali'i Kotaki/3, Meteorlogicus/3, The Moot/3 | 2535:3 2449:7 2374:24 | 
+trip Bloodtide Coast
+  finish Frenzy/2 | 2232:0 2232:1 2232:2 2232:3 2232:4 2232:5 2232:6 | Craft: Weighted Harpoon, Balanced Harpoon Gun Stock · Get: Desert Magics: Harpoon Gun Edition (Requires 1000 Bandit Crests), Jungle Magics: Harpoon Gun Edition (Requires 400 Geodes), Old World Magics: Harpoon Gun Edition (Requires 100 Obsidian Shards) · Buy: Frenzy Vol. 2 · Craft, then salvage: Rage Experiment
+  finish Astralaria/2 | 2447:0 2447:1 2447:2 2447:3 2447:4 2447:5 2447:6 2447:7 2447:9 2447:10 2447:11 2447:12 2447:13 | Craft: The Art of Forging: Axe Blade Edition Vol. 2, Honed Axe Blade (Craft the recipe unlocked by completing The Art of Forging: Axe Blade Edition Vol. 2), The Art of Woodworking: Axe Haft Edition Vol. 2, Weighted Axe Haft (Craft the recipe unlocked by completing The Art of Woodworking: Axe Haft Edition Vol. 2), Precise Axe Forging Tools, Basic Axe Requisition (Craft 250 Basic Mithril Axe) · Get: Desert Magics: Axe Edition Vol. 2 (Requires 1000 Bandit Crests), Jungle Magics: Axe Edition Vol. 2 (Requires 400 Geodes), Ancient Water Magics: Axe Edition Vol. 2 (Requires 100 Karka Shells), Herbal Magics: Axe Edition Vol. 2 (Requires 25 Passion Flowers), Stabilizing Magics: Axe Edition Vol. 2 (Requires 25 Stabilizing Matrices) · Buy: Astralaria Vol. 2 · Craft, then salvage: The Device
+  stop Sanguine Bay | Barrier Camp Waypoint [&BKkBAAA=] | Kamohoali'i Kotaki/3 | 2535:9 | 
+  stop Defeat the Risen attackers and protect the quaggan guards | Barrier Camp Waypoint [&BKkBAAA=] | Frenzy/3 | 2409:5 | 
+  stop Admiral Taidha Covington | Laughing Gull Waypoint [&BKgBAAA=] | Astralaria/3, Frenzy/3, Quip/1, The Moot/3, Twilight/1 | 2433:29 2409:3 2389:2 2374:0 2420:12 | Jar of Harpy Pheromones
+  stop Bloody Bill's Base | Remanda Waypoint [&BKcBAAA=] | Kamohoali'i Kotaki/3 | 2535:0 | 
+  stop Captain Penzan | Remanda Waypoint [&BKcBAAA=] | Kamohoali'i Kotaki/3 | 2535:8 | 
+  stop Wuaruakoo | Sorrowful Waypoint [&BKQBAAA=] | Frenzy/3 | 2409:4 | 
+trip Straits of Devastation
+  stop Fort Trinity | Fort Trinity Waypoint [&BO4CAAA=] | Kamohoali'i Kotaki/3 | 2535:5 | 
+  stop Cathedral of Glorious Victory | Glorious Victory Waypoint [&BPoCAAA=] | Meteorlogicus/3, The Moot/3 | 2449:25 2374:19 | 
+  stop Strait of Malediction | Royal Forum Waypoint [&BPMCAAA=] | Kamohoali'i Kotaki/3 | 2535:12 2535:13 | 
+  stop Champion Risen Captain | Sentry Waypoint [&BPsCAAA=] | Astralaria/3 | 2433:19 | 
+  stop Agent Alyxx | Thunderhead Waypoint [&BPACAAA=] | Kamohoali'i Kotaki/3 | 2535:15 | 
 trip Verdant Brink
-  make Astralaria/3 | 2433:2 | Craft: Aurillium Capsule
   stop Pact Airship Strut | - - | Astralaria/3 | 2433:24 | Flying Circus: Silver
-  stop Outpost: Noble Crash Site | Faren's Flyer Waypoint [&BO8HAAA=] | Chuka and Champawat/4 | 2943:7 | Tiger cub (pick one up in your Tiger Den)
-  stop Night and the Enemy | Pact Encampment Waypoint [&BAgIAAA=] | Astralaria/3 | 2433:3 | Aurillium Capsule
+  stop Night and the Enemy | Pact Encampment Waypoint [&BAgIAAA=] | Astralaria/3 | 2433:3 | Aurillium Capsule (craft)
+  stop Destroy the Mordrem breachers to cut off enemy reinforcements | Shipwreck Peak Waypoint [&BN4HAAA=] | The Predator/1 | 2534:11 | 
+trip Snowden Drifts
+  stop Guard Lugung | Exile Waypoint [&BLwAAAA=] | Frenzy/3 | 2409:15 | 
+  stop Clear the poisonous urchins from Lashoosh | Isenfall Waypoint [&BLgAAAA=] | Frenzy/3 | 2409:10 | 
+trip Frostgorge Sound
+  stop Qualdup | Dimotiki Waypoint [&BH8CAAA=] | Frenzy/3 | 2409:12 | 
+  stop Help the Moshpoipoi village guards defend against icebrood | Watchful Waypoint [&BH0CAAA=] | Frenzy/3 | 2409:11 | 
+trip Brisban Wildlands
+  stop Skritt King | East End Waypoint [&BGAAAAA=] | The Dreamer/1, The Moot/3 | 2481:5 2374:26 | Shiny Orb
+trip Gendarran Fields
+  stop Not So Secret | Broadhollow Waypoint [&BOEAAAA=] | Astralaria/3 | 2433:14 | 
+  stop Pastkeeper | Northfields Waypoint [&BJABAAA=] | Frenzy/3 | 2409:7 | 
+trip Blazeridge Steppes
+  stop Shelp | Expanse Waypoint [&BP4BAAA=] | The Moot/3 | 2374:15 | 
+  stop Tail of the Star God | Gastor Gullet Waypoint [&BE8DAAA=] | Astralaria/3 | 2433:26 | 
 trip Divinity's Reach
   stop Central Plaza | Palace Waypoint [&BCkDAAA=] | Astralaria/3 | 2433:25 | 
+trip Caledon Forest
+  stop Titan's Plunge | Titan's Staircase Waypoint [&BD0BAAA=] | Kamohoali'i Kotaki/3 | 2535:1 | 
+  stop Fisher Leudap | Titan's Staircase Waypoint [&BD0BAAA=] | Frenzy/3 | 2409:1 | 
+  stop Great Jungle Wurm | Twilight Arbor Waypoint [&BEEFAAA=] | The Moot/3 | 2374:2 | 
+trip Dredgehaunt Cliffs
+  stop Arcanist Vance | Granite Citadel Waypoint [&BO4EAAA=] | The Dreamer/1, The Moot/3 | 2481:stein-of-ancient-deldrimor-ale 2374:12 | 
+  stop Legendary Champawat (Dredgehaunt Cliffs) | Sorrow's Embrace Waypoint [&BD8FAAA=] | Chuka and Champawat/1 | 2920:10 | Hunter's Journal: Entry 9
+  stop Frusenfell Creek | Graupel Waypoint [&BGICAAA=] | Chuka and Champawat/1 | 2920:11 | Hunter's Journal: Entry 10
+trip Diessa Plateau
+  stop Oxnard Bonestrap | Butcher's Block Waypoint [&BF8BAAA=] | The Moot/3 | 2374:16 | 
+  stop Put on a cow disguise and demonstrate techniques to the cows | Charradis Estate Waypoint [&BGABAAA=] | Meteorlogicus/3 | 2449:14 | 
+  stop Anya Fairmind | Nolan Waypoint [&BN4AAAA=] | Chuka and Champawat/1 | 2920:12 | Hunter's Journal: Entry 11
+  stop Legendary Champawat (Diessa Plateau) | Redreave Mill Waypoint [&BMYDAAA=] | Chuka and Champawat/1 | 2920:13 | Hunter's Journal: Entry 12
+trip Kessex Hills
+  stop Krait's Larder | Overlake Haven Waypoint [&BBMAAAA=] | Kraitkin/3 | 2296:3 | Krait Focusing Crystal
+  stop Doolsileep | Viathan Waypoint [&BBAAAAA=] | Frenzy/3 | 2409:6 | 
 trip The Silverwastes
-  make Frostfang/1 | 2478:6 | Buy the recipe and craft: Evergreen Jar
   stop Retrospective Runaround | - - | Astralaria/3 | 2433:21 | 
-  stop Mordrem Vinewrath | Drydock Grotto Waypoint [&BLoHAAA=] | Chuka and Champawat/4, Frostfang/1 | 2943:6 2478:7 | Tiger cub (pick one up in your Tiger Den), Evergreen Jar
-trip Verdant Brink
-  stop The Corpse Grove | Mellaggan's Valor Waypoint [&BNUHAAA=] | Frostfang/1 | 2478:8 | Essence of Mordremoth
-trip Blazeridge Steppes
-  make Frostfang/1 | 2478:9 | Buy the recipe and craft: Crystal Jar
-  stop Tail of the Star God | Gastor Gullet Waypoint [&BE8DAAA=] | Astralaria/3 | 2433:26 | 
-  stop The Shatterer | Lowland Burns Waypoint [&BE4DAAA=] | Bolt/3, Chuka and Champawat/4, Frostfang/1 | 2480:3 2943:4 2478:10 | Capacitive Bottle, Tiger cub (pick one up in your Tiger Den), Crystal Jar
-  stop Defeat the Marmox Packleader and His Pack | Lunk Kraal Waypoint [&BAACAAA=] | Rodgort/3 | 2388:22 | 
+trip Auric Basin
+  stop Mossheart Walk | Chak Hollow Waypoint [&BEkIAAA=] | Astralaria/3 | 2433:20 | 
+trip Plains of Ashford
+  stop Latres Bladebane | Spirit Hunter Camp Waypoint [&BJkDAAA=] | Chuka and Champawat/1 | 2920:14 | Hunter's Journal: Entry 13
+  stop Loreclaw Expanse | Loreclaw Waypoint [&BMcDAAA=] | Chuka and Champawat/1 | 2920:15 | Hunter's Journal: Entry 14
+trip Metrica Province
+  stop C.L.E.A.N. Researcher Borpp | Survivor's Encampment Waypoint [&BEYAAAA=] | Astralaria/3 | 2433:4 | 
+  stop Fire Elemental | Muridian Waypoint [&BEcAAAA=] | Astralaria/3, The Moot/3 | 2433:5 2374:1 | Thaumanova Flames Siphon
+trip Tangled Depths
+  stop Legendary Chak Gerent | Ogre Camp Waypoint [&BMwHAAA=] | Astralaria/3 | 2433:27 | 
+trip Mount Maelstrom
+  stop Benthic Kelp Beds | Judgment Waypoint [&BNUCAAA=] | Kamohoali'i Kotaki/3 | 2535:25 | 
+  stop Sunken Droknah | Old Sledge Site Waypoint [&BNQCAAA=] | Kamohoali'i Kotaki/3 | 2535:24 | 
+trip Fields of Ruin
+  stop Stronghold of Ebonhawke | Hawkgates Waypoint [&BNMAAAA=] | The Dreamer/1 | 2481:3 | Red Iris Flower
+  stop Traveling Priestess | Tenaebron Waypoint [&BNcAAAA=] | Chuka and Champawat/1 | 2920:16 | Hunter's Journal: Entry 15
+  stop Captain Carbins | Rosko's Campsite Waypoint [&BNgAAAA=] | Chuka and Champawat/1 | 2920:17 | Hunter's Journal: Entry 16
+  stop Legendary Champawat (Fields of Ruin) | Rosko's Campsite Waypoint [&BNgAAAA=] | Chuka and Champawat/1 | 2920:18 | Hunter's Journal: Entry 17
+trip Snowden Drifts
+  stop Bagred the Hunter | Snowdrift Haven Waypoint [&BLkAAAA=] | Chuka and Champawat/1 | 2920:0 2920:19 2990:0 2990:2 | Crude Leather Book (craft), Completed Hunter's Journal, Hunter's Journal: Entry 18
+trip Metrica Province
+  stop Researcher Hrappa | Rana Landing Complex Waypoint [&BEMAAAA=] | Chuka and Champawat/1 | 2920:1 | Hunter's Journal
+  stop Akk Wilds | Desider Atum Waypoint [&BEgAAAA=] | Chuka and Champawat/1 | 2920:2 | Hunter's Journal: Entry 1
+trip Harathi Hinterlands
+  stop Modniir Ulgoth | Cloven Hoof Waypoint [&BLEAAAA=] | Quip/1, The Moot/3, Twilight/1 | 2389:1 2374:3 2420:14 | Jar of Harpy Pheromones
+trip Malchor's Leap
+  stop Drive the Risen krait out of Kahloipoi | Murmur Waypoint [&BK8CAAA=] | Frenzy/3 | 2409:8 | 
 trip Fireheart Rise
   make Astralaria/3 | 2433:8 | Craft: Obsidian Magma Container
   stop Champion Flame Legion Effigy | Simurgh Waypoint [&BCUCAAA=] | Astralaria/3 | 2433:9 | Obsidian Magma Container
-  stop Defeat Vexa and her golem | Vidius Castrum Waypoint [&BBwCAAA=] | Bolt/3 | 2480:8 | Capacitive Bottle
-  stop Vexa's Lab | Vidius Castrum Waypoint [&BBwCAAA=] | Astralaria/3 | 2433:18 | 
+trip Caledon Forest
+  stop Atzintli | Sperrins Waypoint [&BDkBAAA=] | Chuka and Champawat/1 | 2920:3 | Hunter's Journal: Entry 2
+trip Snowden Drifts
+  stop Bagred the Hunter (return) | Snowdrift Haven Waypoint [&BLkAAAA=] | Chuka and Champawat/1 | 2990:1 | Hunter's Journal: Entry 1, Hunter's Journal: Entry 2, Hunter's Journal: Entry 3, Hunter's Journal: Entry 4, Hunter's Journal: Entry 5, Hunter's Journal: Entry 6, Hunter's Journal: Entry 7, Hunter's Journal: Entry 8, Hunter's Journal: Entry 9, Hunter's Journal: Entry 10, Hunter's Journal: Entry 11, Hunter's Journal: Entry 12, Hunter's Journal: Entry 13, Hunter's Journal: Entry 14, Hunter's Journal: Entry 15, Hunter's Journal: Entry 16, Hunter's Journal: Entry 17, Hunter's Journal: Entry 18, Hunter's Journal: Entry 19
+trip Snowden Drifts
+  finish Chuka and Champawat/2 | 2921:0 2921:1 2921:2 2921:3 2921:4 2921:6 2921:8 2921:9 2921:10 2921:11 2921:12 2921:13 2921:14 2921:15 | Craft: Basic Short-Bow Requisition, The Art of Woodworking: Short-Bow Stave Edition Vol. 2, Elder Short Bow Stave Requisition, Runed Short-Bow Stave, The Art of Tanning: Short-Bow String Edition Vol. 2, Imbued Short-Bow String · Get: Desert Magics: Short-Bow Edition Vol. 2 (Requires 1000 Bandit Crests), Jungle Magics: Short-Bow Edition Vol. 2 (Requires 200 Geodes), Old World Magics: Short-Bow Edition Vol. 2 (Requires 100 Obsidian Shards), Ancient Water Magics: Short-Bow Edition Vol. 2 (Requires 100 Karka Shells), Herbal Magics: Short-Bow Edition Vol. 2 (Requires 25 Passion Flowers), Stabilizing Magics: Short-Bow Edition Vol. 2 (Requires 25 Stabilizing Matrices) · Buy: Chuka and Champawat Vol. 2 · Craft, then salvage: The Hunt
+  stop Defeat the champion icebrood goliath | Snowhawk Landing Waypoint [&BL8AAAA=] | Chuka and Champawat/3 | 2951:9 | 
+trip Instances and other places
+  stop Legendary Archdiviner | - - | Chuka and Champawat/3 | 2951:14 | 
+  stop Old Tom | - - | Chuka and Champawat/3 | 2951:15 | 
+  stop Captain Ashym | - - | Chuka and Champawat/3 | 2951:17 | 
+trip Divinity's Reach
+  stop Shadow | Palace Waypoint [&BCkDAAA=] | Chuka and Champawat/3 | 2951:13 | Slab of Poultry Meat
+trip Brisban Wildlands
+  stop The Wendon Steps | Wendon Waypoint [&BF0AAAA=] | Chuka and Champawat/3 | 2951:6 | 
+trip Frostgorge Sound
+  stop Champion Ice Drake Broodmother | Skyheight Steading Waypoint [&BIECAAA=] | Chuka and Champawat/3 | 2951:7 | 
 trip Fractals of the Mists
   make Astralaria/3 | 2433:10 | Craft: Mists Imbued Jar
-  stop Thaumanova Reactor Fractal | - - | Bolt/3 | 2480:1 2480:14 | Capacitive Bottle
-  stop Captain Mai Trin Boss Fractal | - - | Bolt/3, The Minstrel/3, Twilight/1 | 2480:16 2242:10 2420:7 | Capacitive Bottle, The Minstrel's Song, Learn the Minstrel's Song
-  stop Molten Boss Fractal | - - | Astralaria/3 | 2433:13 | 
-  stop Uncategorized Fractal | - - | Astralaria/3, Bolt/3 | 2433:17 2480:13 | Capacitive Bottle
-  stop Volcanic Fractal | - - | Astralaria/3, Quip/1, Sunrise/1 | 2433:11 2389:6 2253:2 | Mists Imbued Jar, Jar of Harpy Pheromones
-trip Bloodtide Coast
-  stop Admiral Taidha Covington | Laughing Gull Waypoint [&BKgBAAA=] | Astralaria/3, Chuka and Champawat/4, Quip/1, Twilight/1 | 2433:29 2943:2 2389:2 2420:12 | Tiger cub (pick one up in your Tiger Den), Jar of Harpy Pheromones
-trip Caledon Forest
-  stop Ruins of the Unseen | Caledon Haven Waypoint [&BDwBAAA=] | The Minstrel/3 | 2242:13 | Learn the Minstrel's Song
-  stop Spekks's Laboratory | Gleaner's Cove Waypoint [&BDcBAAA=] | Bolt/3 | 2480:18 | Capacitive Bottle
-trip Sparkfly Fen
-  stop Saltflood Mire | Saltflood Waypoint [&BMcBAAA=] | Bolt/3 | 2480:22 | Charged Quartz Crystal (craft)
-trip Straits of Devastation
-  stop Champion Risen Captain | Sentry Waypoint [&BPsCAAA=] | Astralaria/3 | 2433:19 | 
-trip Dry Top
-  stop Bottle of Zephyrite Lightning | Dry Top Entry Waypoint [&BIAHAAA=] | Bolt/3 | 2480:6 | Capacitive Bottle
-  stop Scarlet Briar | Prosperity Waypoint [&BHoHAAA=] | Astralaria/3, The Predator/1 | 2433:22 2534:2 | Salvaged Compass, Damaged Airship Compass, Ancient Orrian Compass, Elder Dragons and Star Navigation Theories Vol. III
-trip Metrica Province
-  stop C.L.E.A.N. Researcher Borpp | Survivor's Encampment Waypoint [&BEYAAAA=] | Astralaria/3 | 2433:4 | 
-  stop Fire Elemental | Muridian Waypoint [&BEcAAAA=] | Astralaria/3 | 2433:5 | Thaumanova Flames Siphon
-trip Gendarran Fields
-  stop Second Aetherblade Site | Broadhollow Waypoint [&BOEAAAA=] | Astralaria/3, Bolt/3 | 2433:14 2480:24 | Charged Quartz Crystal (craft)
-trip Mount Maelstrom
-  make Astralaria/3 | 2433:6 | Craft: Quartz Vial
-  stop Megadestroyer | Maelstrom's Waypoint [&BM0CAAA=] | Astralaria/3, Frostfang/1 | 2433:7 2478:1 | Quartz Vial, Destroyer Jar (craft)
-trip Iron Marches
-  stop Ironhead Lake | Dewclaw Waypoint [&BOIBAAA=] | Astralaria/3 | 2433:1 | Wyvern's Liquid Fire, Elemental Flames, Destroyer's Heat, Flame Effigy Embers, Fire Imbued Heart
-trip Lornar's Pass
-  make Astralaria/3 | 2433:15 2433:0 | Get: Steam Cogs · Buy the recipe and craft: Meteorite Ingot
-  stop The Durmand Priory | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/3 | 2433:12 2433:30 | Stabilizing Gyroscope, Aetherblade Gearbox Mechanism, Steam Cogs, Charr Helicopter Gearbox, Mists Enchanted Mechanism, Ancient Runed Tablet, Meteorite Ingot
-trip Auric Basin
-  finish Astralaria/3 | 2433:23 2433:28 2433:31 2433:32 | Buy the recipe and craft: Rune Enchanted Rings, Runed Sphere Casing · Buy: Astralaria Vol. 3 · Craft, then salvage: The Apparatus
-  stop Sage Salim | Forgotten City Waypoint [&BMYHAAA=] | Astralaria/4 | 2268:51 | 
-  stop Balthazar's Rest | Southwatch Waypoint [&BAIIAAA=] | Astralaria/4 | 2268:24 | Celestial Cartographer's Gear
-trip Dragon's Stand
-  stop Serenity's Cove | Dragon's Domain Northern Waypoint [&BK4IAAA=] | Astralaria/4 | 2268:46 | 
-  stop Mordremoth | Dragon's Domain Southern Waypoint [&BFcIAAA=] | Astralaria/4 | 2268:41 | 
-trip Tangled Depths
-  stop Ley-Line Hub Energy | - - | Astralaria/4 | 2268:43 | 
-  stop Ley-Line Confluence | Ley-Line Confluence Waypoint [&BPUHAAA=] | Astralaria/4 | 2268:44 | 
-trip Southsun Cove
-  stop Legendary Karka Queen | Camp Karka Waypoint [&BNcGAAA=] | Astralaria/4 | 2268:13 | 
-trip Instances and other places
-  stop Deranged Spirit | - - | Astralaria/4 | 2268:50 | 
-trip Blazeridge Steppes
-  stop The Shatterer | Lowland Burns Waypoint [&BE4DAAA=] | Astralaria/4 | 2268:40 | 
-  stop Steeleye Span | Steeleye Waypoint [&BPoBAAA=] | Astralaria/4 | 2268:29 | Celestial Cartographer's Gear
-trip Lornar's Pass
-  stop Ogden Stonehealer | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/4 | 2268:17 | 
-  stop Griffonrook Run | False Lake Waypoint [&BOgAAAA=] | Astralaria/4 | 2268:33 | Celestial Cartographer's Gear
-trip Malchor's Leap
-  stop Cathedral of Zephyrs | Tempest Waypoint [&BLACAAA=] | Quip/1, The Minstrel/3 | 2389:12 2242:5 | Piece of Candy Corn (at least 5)
-  stop Statue of Dwayna | Tempest Waypoint [&BLACAAA=] | Astralaria/4, Twilight/1 | 2268:10 2420:1 | 
-trip Divinity's Reach
+  stop Captain Mai Trin Boss Fractal | - - | Chuka and Champawat/3, Quip/1, The Predator/1, Twilight/1 | 2951:16 2389:3 2534:12 2420:7 | Jar of Harpy Pheromones
+  stop Volcanic Fractal | - - | Astralaria/3, Nevermore/4 | 2433:11 2550:38 | Mists Imbued Jar
+  stop Molten Boss Fractal | - - | Astralaria/3, Quip/1 | 2433:13 2389:4 2389:5 | Jar of Harpy Pheromones
+trip Brisban Wildlands
   finish Quip/1 | 2389:10 | Get: Mystic Soup
+  finish Quip/2 | 2498:2 2498:5 2498:7 | Craft: Balanced Pistol Frame · Get: Desert Magics: Pistol Edition (Requires 1000 Bandit Crests), Old World Magics: Pistol Edition (Requires 100 Obsidian Shards)
   make Quip/3 | 2524:13 | Buy the recipe and craft: Confetti Pouch
-  stop Queen Jennah | Palace Waypoint [&BCkDAAA=] | Quip/3 | 2524:14 | Confetti Pouch
+  stop Skritt King | East End Waypoint [&BGAAAAA=] | Quip/3 | 2524:19 | Confetti Pouch
+trip Divinity's Reach
+  stop Queen Jennah | Palace Waypoint [&BCkDAAA=] | Quip/3, The Moot/3 | 2524:14 2374:25 | Confetti Pouch
+trip Black Citadel
+  stop Smodur the Unflinching | Imperator's Waypoint [&BK0DAAA=] | Quip/3 | 2524:15 | Confetti Pouch
+trip Bloodtide Coast
+  make Quip/3 | 2524:0 | Buy the recipe and craft: Trickster's Cream Pie
+  stop Amber Great Jungle Wurm | Bogside Camp Waypoint [&BKwBAAA=] | Quip/3 | 2524:4 | Trickster's Cream Pie
+  stop Cobalt Great Jungle Wurm | Jelako Waypoint [&BK8BAAA=] | Quip/3 | 2524:5 | Trickster's Cream Pie
+  stop Crimson Great Jungle Wurm | Mournful Waypoint [&BK0BAAA=] | Quip/3 | 2524:3 | Trickster's Cream Pie
+trip Timberline Falls
+  stop Champion Fleshreaver | Concordia Waypoint [&BFUCAAA=] | Quip/3 | 2524:30 | 
+  stop Scholar Tholin | Krongar Waypoint [&BFICAAA=] | The Moot/3 | 2374:14 | 
+  stop The Great Oouo | Ogduk Waypoint [&BE0CAAA=] | Quip/3 | 2524:24 | Superior Sigil of Mischief
+  stop Serpent Stones | Serpent Waypoint [&BEUCAAA=] | Chuka and Champawat/3 | 2951:8 | 
+trip The Grove
+  stop Avatar of the Tree | Upper Commons Waypoint [&BLoEAAA=] | Quip/3 | 2524:17 | Confetti Pouch
 trip Hoelbrak
   stop Knut Whitebear | Great Lodge Waypoint [&BNUDAAA=] | Quip/3 | 2524:16 | Confetti Pouch
 trip Lion's Arch
+  stop Peneloopee | Claw Island Portage Waypoint [&BA8EAAA=] | The Dreamer/1 | 2481:11 | Black Pearl
   stop Commodore Lawson Marriner | Sanctum Harbor Waypoint [&BC8EAAA=] | Quip/3 | 2524:23 | Confetti Pouch
-trip The Grove
-  stop Avatar of the Tree | Upper Commons Waypoint [&BLoEAAA=] | Quip/3 | 2524:17 | Confetti Pouch
+  stop Evon Gnashblade | Trader's Forum Waypoint [&BBAEAAA=] | Quip/3, The Moot/3 | 2524:21 2374:21 | Confetti Pouch
+trip Iron Marches
+  stop Chaos Crystal Cavern | Old Piken Ruins Waypoint [&BOQBAAA=] | Quip/3 | 2524:28 | 
 trip The Silverwastes
-  finish Twilight/2 | 2184:0 2184:1 2184:3 2184:4 2184:5 2184:6 2184:7 2184:8 2184:9 2184:10 2184:11 2184:12 2184:15 | Craft: Basic Mithril Nightsword Requisition, The Art of Forging: Nightsword Blade Edition, Weighted Nightsword Blade, The Art of Forging: Nightsword Hilt Edition, Mithril Nightsword Hilt Requisition, Balanced Nightsword Hilt, Superior Nightsword Forging Tools · Get: Desert Magics: Nightsword Edition (Requires 1000 Bandit Crests), Jungle Magics: Nightsword Edition (Requires 400 Geodes), Old World Magics: Nightsword Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Nightsword Edition (Requires 100 Karka Shells), Herbal Magics: Nightsword Edition (Requires 25 Passion Flowers) · Craft, then salvage: Dusk Experiment
-  make Twilight/3 | 2183:0 | Craft: Gloominator
-  stop Mordrem Vinewrath | Drydock Grotto Waypoint [&BLoHAAA=] | Twilight/3 | 2183:15 | Gloominator
-  stop The Breach | Hidden Depths Waypoint [&BKwHAAA=] | Twilight/3 | 2183:19 2183:23 2183:24 2183:25 | Gloominator
-trip Brisban Wildlands
-  stop Skritt King | East End Waypoint [&BGAAAAA=] | Quip/3 | 2524:19 | Confetti Pouch
-trip Queensdale
-  stop Shadow Behemoth | Swamplost Haven Waypoint [&BPcAAAA=] | Sunrise/1, Twilight/3 | 2253:12 2183:21 | Gloominator
-trip Fractals of the Mists
-  make Quip/3 | 2524:0 | Buy the recipe and craft: Trickster's Cream Pie
-  stop Urban Battleground Fractal | - - | Astralaria/4 | 2268:27 | Celestial Cartographer's Gear
-  stop Solid Ocean Fractal | - - | Astralaria/4, Bolt/3, Kraitkin/1, Quip/3 | 2268:48 2480:15 2483:4 2524:12 | Capacitive Bottle, Trickster's Cream Pie
-  stop Aetherblade Fractal | - - | Astralaria/4, Bolt/3 | 2268:19 2480:9 | Capacitive Bottle
-  stop Swampland Fractal | - - | The Dreamer/3, Twilight/3 | 2428:5 2183:2 | Gloominator
-  stop Aquatic Ruins Fractal | - - | Twilight/3 | 2183:1 | Gloominator
-  stop Solid Ocean Fractal | - - | Twilight/3 | 2183:4 | Gloominator
-trip Timberline Falls
-  finish Kraitkin/1 | 2483:3 | Get: Wind Rider Tentacle
-  finish Kraitkin/2 | 2522:0 2522:1 2522:2 2522:3 2522:4 2522:5 2522:6 2522:7 2522:8 | Craft: Weighted Trident Head, Balanced Trident Shaft · Get: Desert Magics: Trident Edition, Jungle Magics: Trident Edition, Old World Magics: Trident Edition, Ancient Water Magics: Trident Edition, Stabilizing Magics: Trident Edition · Buy: Kraitkin Vol. 2 · Craft, then salvage: Venom Experiment
-  stop Sipedon Deeps | Nonmoa Waypoint [&BEkCAAA=] | Kraitkin/3 | 2296:5 | Krait Focusing Crystal (craft)
-  stop The Great Oouo | Ogduk Waypoint [&BE0CAAA=] | Quip/3 | 2524:24 | Superior Sigil of Mischief
-  stop Barracuda | Okarinoo Waypoint [&BEYCAAA=] | Twilight/3 | 2183:14 | Gloominator
-trip Caledon Forest
-  stop Tears of Itlaocol | Falias Thorp Waypoint [&BD4BAAA=] | Kudzu/1, Twilight/3 | 2193:11 2183:10 | Gloominator
-  stop Stormwreck Deeps | Titan's Staircase Waypoint [&BD0BAAA=] | Kraitkin/3 | 2296:7 | Krait Focusing Crystal (craft)
-  stop The Verdence | Wardenhurst Waypoint [&BEIBAAA=] | Twilight/3 | 2183:9 | Gloominator
-trip Sparkfly Fen
-  finish Kudzu/1 | 2193:7 | Get: Lotus Flower
-  finish Kudzu/2 | 2311:1 2311:2 2311:4 2311:6 2311:8 2311:11 2311:13 2311:15 | Craft: The Art of Woodworking: Longbow Stave Edition, Elder Longbow Stave Requisition, The Art of Tanning: Longbow String Edition, Reinforced Longbow String · Get: Desert Magics: Longbow Edition (Requires 1000 Bandit Crests), Ancient Water Magics: Longbow Edition (Requires 100 Karka Shells), Stabilizing Magics: Longbow Edition (Requires 25 Stabilizing Matrices) · Craft, then salvage: Kudzu Experiment
-  make Frostfang/1 | 2478:12 | Buy the recipe and craft: Vile Jar
-  stop Splintered Coast | Brooloonu Waypoint [&BNEBAAA=] | Kraitkin/3 | 2296:9 2296:18 | Krait Focusing Crystal (craft)
-  stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | Astralaria/4, Frostfang/1, Kudzu/3, Sunrise/1, Twilight/3 | 2268:38 2478:13 2383:17 2253:1 2183:13 | Vile Jar, Gloominator
-trip Cursed Shore
-  stop Risen High Wizard | Arah Waypoint [&BCADAAA=] | Astralaria/4, Kudzu/3 | 2268:11 2383:19 | 
-  stop Gates of Arah | Arah Waypoint [&BCADAAA=] | Frostfang/1 | 2478:14 | Essence of Zhaitan
-  stop Veteran Risen Giant | Caer Shadowfain Waypoint [&BCEDAAA=] | Kudzu/3 | 2383:21 | 
-  stop Champion Risen King | Jofast's Waypoint [&BB0DAAA=] | Kudzu/3 | 2383:20 | 
-  stop Priest of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | The Dreamer/3, Twilight/3 | 2428:24 2183:11 | Gloominator
-trip Snowden Drifts
-  finish Frostfang/1 | 2478:3 | Buy the recipe and craft: Corrupted Jar
-  make Frostfang/3 | 2393:0 | Craft: Glacial Imbued Jar
-  stop Darkhoof Heights | Scholar's Cleft Waypoint [&BLcAAAA=] | Frostfang/3 | 2393:16 | Glacial Imbued Jar
-trip Lornar's Pass
-  make Astralaria/4 | 2268:12 | Buy the recipe and craft: Finely Tuned Watchwork Mechanism
-  stop Icebound Plunge | Afgar's Waypoint [&BFMGAAA=] | Frostfang/3 | 2393:14 | Glacial Imbued Jar
-  stop Pirate Vintner | Demon's Maw Waypoint [&BOYAAAA=] | Kudzu/3 | 2383:12 | 
-  stop The Durmand Priory | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/4 | 2268:1 2268:2 | Counterweighting Mechanism (craft), Dredge Cogs, Magnification Lens, Hollow Saurian Bone, Ancient Charting Device, Ancient Planetarium Slide, Finely Tuned Watchwork Mechanism, Flawless Ancient Karka Husk
-  stop Frostgate Falls | Pinnacle Enclave Waypoint [&BJgBAAA=] | Frostfang/3 | 2393:15 | Glacial Imbued Jar
-  stop Ice Elemental (Lornar's Pass) | Thunderhorns Waypoint [&BOsAAAA=] | Frostfang/3 | 2393:27 | 
-trip Frostgorge Sound
-  stop Ice Elemental (Frostgorge Sound) | Earthshake Waypoint [&BHoCAAA=] | Frostfang/3 | 2393:29 | 
-  stop The Barrowstead | Highpeaks Waypoint [&BIICAAA=] | Frostfang/3 | 2393:18 | Glacial Imbued Jar
-  stop Shattered Ice Ruins | Ice Floe Waypoint [&BH4CAAA=] | Astralaria/4, The Minstrel/3 | 2268:35 2242:7 | Celestial Cartographer's Gear
-  stop Blue Ice Station | Skyheight Steading Waypoint [&BIECAAA=] | Frostfang/3 | 2393:19 | Glacial Imbued Jar
-  stop Claw of Jormag | Watchful Waypoint [&BH0CAAA=] | Astralaria/4, Quip/3 | 2268:39 2524:2 | Trickster's Cream Pie
-trip Gendarran Fields
-  stop Milton Book | Cornucopian Fields Waypoint [&BOMAAAA=] | Kudzu/3 | 2383:22 2383:23 2383:24 2383:25 2383:26 | 
-  stop Ice Elemental (Gendarran Fields) | Icegate Waypoint [&BJMBAAA=] | Frostfang/3 | 2393:31 | 
-  stop Hermit Guilland | Provern Shore Waypoint [&BOQAAAA=] | Twilight/3 | 2183:16 | Gloominator
-  stop Stonebore Vaults | Traveler's Dale Waypoint [&BN8AAAA=] | Frostfang/3 | 2393:5 | Glacial Imbued Jar
-trip Dredgehaunt Cliffs
-  stop Talecrafting Steading | Graupel Waypoint [&BGICAAA=] | Frostfang/3 | 2393:20 | Glacial Imbued Jar
-  stop Help Gerrvid search the ruins for treasure | Nottowr Fault Waypoint [&BGACAAA=] | Twilight/3 | 2183:7 | Gloominator
-  stop Tribulation Caverns | Sorrow's Embrace Waypoint [&BD8FAAA=] | Twilight/3 | 2183:26 | Gloominator
-trip Fireheart Rise
-  stop Red Ooze | - - | Twilight/3 | 2183:12 | Gloominator
-  stop Sloven Pitch | Simurgh Waypoint [&BCUCAAA=] | Frostfang/3 | 2393:6 | Glacial Imbued Jar
-  stop Ice Elemental (Fireheart Rise) | Snow Ridge Camp Waypoint [&BCECAAA=] | Frostfang/3 | 2393:30 | 
-  stop Destroy Vexa's corrupted test subjects | Vidius Castrum Waypoint [&BBwCAAA=] | Twilight/3 | 2183:22 | Gloominator
-trip Wayfarer Foothills
-  stop Ice Elemental | Crossroads Haven Waypoint [&BHkBAAA=] | Frostfang/3 | 2393:25 | 
-  stop Champion Svanir Shaman Chief | Vendrake's Homestead Waypoint [&BH4BAAA=] | Frostfang/3, Meteorlogicus/1 | 2393:17 2441:9 | Glacial Imbued Jar
-trip Sparkfly Fen
-  stop Orvar's Glen | Orvar's Glen Waypoint [&BMQBAAA=] | Frostfang/3 | 2393:7 | Glacial Imbued Jar
-trip Kessex Hills
-  stop The Collapsed Observatory | Cereboth Waypoint [&BBIAAAA=] | Astralaria/4 | 2268:3 | 
-  stop Cereboth Canyon | Cereboth Waypoint [&BBIAAAA=] | Frostfang/3, Twilight/3 | 2393:11 2183:20 | Glacial Imbued Jar, Gloominator
-  stop Slay Gravekeeper Hammon and the fleshreavers | Delanian Waypoint [&BAgAAAA=] | Quip/3 | 2524:32 | 
-trip Dry Top
-  stop Town of Prosperity | Prosperity Waypoint [&BHoHAAA=] | Twilight/3 | 2183:18 | Gloominator
-  stop Legendary Sand Giant | Vine Bridge Waypoint [&BIYHAAA=] | Quip/3 | 2524:9 | Trickster's Cream Pie
-  stop Uplands Oasis | Vine Bridge Waypoint [&BIYHAAA=] | Frostfang/3 | 2393:1 | Glacial Imbued Jar
-trip Timberline Falls
-  stop Sector Zuhl | Foundation 86 Waypoint [&BE4CAAA=] | Frostfang/3 | 2393:22 | Glacial Imbued Jar
+  stop Skritt Burglar | - - | Quip/3 | 2524:31 | 
 trip Straits of Devastation
   stop Elysium Beach | Dire Shoal Waypoint [&BOUGAAA=] | Quip/3 | 2524:26 | Superior Sigil of Mischief
-  stop Champion Risen Megalodon | Underbelly Waypoint [&BFkGAAA=] | Kudzu/3 | 2383:18 | Megalodon Bone Meal
-trip Mount Maelstrom
-  stop Hidden Garden | Crucible of Eternity Waypoint [&BEIFAAA=] | Astralaria/4, Frostfang/3, Kudzu/3 | 2268:23 2393:2 2383:0 2383:1 2383:2 2383:3 2383:4 2383:5 2383:6 2383:8 2383:9 2383:11 2383:13 2383:14 2383:15 2383:16 | Celestial Cartographer's Gear, Glacial Imbued Jar, Fish Carcass, Compost, Noxious Seed Pouch
-  stop Infinite Coil Reactor | Crucible of Eternity Waypoint [&BEIFAAA=] | Frostfang/3 | 2393:3 | Glacial Imbued Jar
-  stop Restless Deeps | Irwin Isle Waypoint [&BNICAAA=] | Kraitkin/3 | 2296:4 | Krait Focusing Crystal (craft)
-trip Iron Marches
-  stop Champion Drakin Cinderspire | Gladefall Waypoint [&BO4BAAA=] | Meteorlogicus/1, Quip/3 | 2441:11 2524:8 | Trickster's Cream Pie
-  stop Fellmyst Falls | Gladefall Waypoint [&BO4BAAA=] | Frostfang/3 | 2393:13 | Glacial Imbued Jar
-  stop Chaos Crystal Cavern | Old Piken Ruins Waypoint [&BOQBAAA=] | Meteorlogicus/1, Quip/3 | 2441:6 2524:28 | 
-trip Rata Sum
-  finish Meteorlogicus/2 | 2391:0 2391:1 2391:2 2391:3 2391:4 2391:5 2391:6 2391:7 2391:8 2391:9 2391:10 | Craft: The Art of Woodworking: Scepter Core Edition, Polished Scepter Core, The Art of Woodworking: Scepter Rod Edition, Balanced Scepter Rod · Get: Desert Magics: Scepter Edition (Requires 1000 Bandit Crests), Jungle Magics: Scepter Edition (Requires 400 Geodes), Old World Magics: Scepter Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Scepter Edition (Requires 100 Karka Shells), Stabilizing Magics: Scepter Edition (Requires 25 Stabilizing Matrices) · Buy: Meteorlogicus Vol. 2 · Craft, then salvage: Storm Experiment
-  stop Intrusion Incarceration | - - | Meteorlogicus/3 | 2449:1 | 
-trip Fireheart Rise
-  stop Atrox Castrum | Apostate Waypoint [&BB0CAAA=] | Meteorlogicus/3 | 2449:21 | 
-  stop Orma | Havoc Waypoint [&BBsCAAA=] | Meteorlogicus/3 | 2449:13 | 
-  stop Vexa | Vidius Castrum Waypoint [&BBwCAAA=] | Meteorlogicus/3 | 2449:0 | 
-trip Blazeridge Steppes
-  stop Behem Gauntlet | Behem Waypoint [&BP0BAAA=] | Twilight/3 | 2183:5 | Gloominator
-  stop InGenium Research Facility | Brandview Waypoint [&BAQCAAA=] | Meteorlogicus/3 | 2449:3 | 
-  stop Wark | Brokentooth Maw Waypoint [&BAICAAA=] | Meteorlogicus/3 | 2449:26 | 
-trip Fractals of the Mists
-  stop Aquatic Ruins Fractal | - - | Kraitkin/3, The Dreamer/3 | 2296:12 2428:17 | Krait Focusing Crystal (craft)
-  stop Snowblind Fractal | - - | Frostfang/3, Rodgort/3, Twilight/3 | 2393:24 2388:20 2183:3 | Glacial Imbued Jar, Gloominator
-  stop Volcanic Fractal | - - | Meteorlogicus/3 | 2449:8 | 
-  stop Cliffside Fractal | - - | Meteorlogicus/3 | 2449:9 | 
-  stop Molten Furnace Fractal | - - | Meteorlogicus/3, The Predator/1 | 2449:15 2534:7 | 
-trip Caledon Forest
-  stop Ogham Wilds | Caer Astorea Waypoint [&BDYBAAA=] | Frostfang/3 | 2393:4 | Glacial Imbued Jar
-  stop Locate and kill the transformed krait witch | Sperrins Waypoint [&BDkBAAA=] | Kraitkin/3, Meteorlogicus/3 | 2296:13 2449:22 | 
-trip Bloodtide Coast
-  stop Cobalt Great Jungle Wurm | Jelako Waypoint [&BK8BAAA=] | Quip/3 | 2524:5 | Trickster's Cream Pie
-  stop Professor Portmatt's Lab | Sorrowful Waypoint [&BKQBAAA=] | Meteorlogicus/3, The Predator/1 | 2449:5 2534:16 | 
+  stop Harley | Fort Trinity Waypoint [&BO4CAAA=] | Chuka and Champawat/3 | 2951:12 | Slab of Poultry Meat
 trip Fields of Ruin
-  finish The Predator/2 | 2503:0 2503:1 2503:3 2503:5 2503:6 2503:7 2503:8 2503:9 2503:10 2503:12 2503:13 | Craft: Basic Mithril Rifle Requisition, The Art of Forging: Rifle Barrel Edition, The Art of Woodworking: Rifle Stock Edition, Superior Rifle Forging Tools · Get: Desert Magics: Rifle Edition (Requires 1000 Bandit Crests), Jungle Magics: Rifle Edition (Requires 400 Geodes), Old World Magics: Rifle Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Rifle Edition (Requires 100 Karka Shells), Herbal Magics: Rifle Edition (Requires 25 Passion Flowers) · Buy: The Predator Vol. 2 · Craft, then salvage: The Hunter Experiment
-  stop Chief Otyugh | Ogre Road Waypoint [&BE8BAAA=] | Quip/3, The Predator/3 | 2524:7 2280:8 | Trickster's Cream Pie
-  stop Champion Stravig the Defender | Wreckage of Bloodgorge Watch Waypoint [&BE4BAAA=] | The Predator/3 | 2280:9 | 
+  stop Cymbel | Deathblade's Watch Waypoint [&BNQAAAA=] | Chuka and Champawat/3 | 2951:1 | Crude Leather Book (craft)
+  stop Chief Otyugh | Ogre Road Waypoint [&BE8BAAA=] | Quip/3, The Dreamer/1 | 2524:7 2481:10 | Trickster's Cream Pie
+trip Verdant Brink
+  stop Fumerol Caves | Jaka Itzel Waypoint [&BOAHAAA=] | Chuka and Champawat/3 | 2946:5 | Naturalist's Journal
+  stop Outpost: The Ordnance Corps | Mellaggan's Valor Waypoint [&BNUHAAA=] | Chuka and Champawat/3 | 2951:3 | 
+trip Southsun Cove
+  stop Legendary Karka Queen | Camp Karka Waypoint [&BNcGAAA=] | Nevermore/4, Quip/3, The Moot/3 | 2550:8 2524:6 2374:4 | Raven Egg, Trickster's Cream Pie
+  stop Skipping Stones | Lion Point Waypoint [&BNAGAAA=] | Chuka and Champawat/3 | 2946:8 | Naturalist's Journal
+  stop Champion Reef Rider | Lion Point Waypoint [&BNAGAAA=] | Chuka and Champawat/3 | 2946:9 | Naturalist's Journal, Naturalist's Journal: Entry 8
+trip Tangled Depths
+  stop SCAR Bivouac | SCAR Camp Waypoint [&BAAIAAA=] | Astralaria/3, Chuka and Champawat/3 | 2433:16 2946:3 | Naturalist's Journal
 trip Dredgehaunt Cliffs
-  stop Forsaken Halls | Nottowr Fault Waypoint [&BGACAAA=] | Bolt/3, Meteorlogicus/3 | 2480:27 2449:10 | Charged Quartz Crystal (craft)
-  stop Champion Dredge Commissar | Sorrow's Embrace Waypoint [&BD8FAAA=] | The Predator/3 | 2280:18 | 
-trip Kessex Hills
-  stop Tillee | Darkwound Waypoint [&BBEAAAA=] | Meteorlogicus/3 | 2449:4 | 
-  stop Free the Black Lion merchants before they reach Draithor's Demesnes | Delanian Waypoint [&BAgAAAA=] | The Predator/3 | 2280:12 | 
-  stop The Blood Witch | Ireko Tradecamp Waypoint [&BAoAAAA=] | The Predator/3 | 2280:21 | 
+  stop Theign Spiritwalk | Kenning Testing Ground Waypoint [&BF4CAAA=] | Chuka and Champawat/3 | 2951:10 | 
+trip Malchor's Leap
+  stop Blighted Arch | Union Waypoint [&BKsCAAA=] | Quip/3 | 2524:27 | Superior Sigil of Mischief
+trip Fireheart Rise
+  stop Apostate Wastes | Apostate Waypoint [&BB0CAAA=] | Nevermore/4 | 2550:37 | Ancient Grawl Relic
+trip Lornar's Pass
+  stop Twoheaded Meadows | Demon's Maw Waypoint [&BOYAAAA=] | Chuka and Champawat/3 | 2946:11 | Naturalist's Journal
+  stop Ogden Stonehealer | Durmand Priory Waypoint [&BOkAAAA=] | The Dreamer/1 | 2481:2 | Stein of Ancient Deldrimor Ale
+trip The Grove
+  finish The Dreamer/2 | 2610:0 2610:3 2610:6 2610:7 2610:9 2610:11 2610:12 2610:15 | Craft: Basic Elder Short Bow Requisition, Balanced Short Bow Stave, Reinforced Short Bow String, Superior Short Bow Woodworking Tools · Get: Jungle Magics: Short Bow Edition (Requires 400 Geodes), Ancient Water Magics: Short Bow Edition (Requires 100 Karka Shells), Herbal Magics: Short Bow Edition (Requires 25 Passion Flowers) · Craft, then salvage: The Lover Experiment
+  stop Omphalos Chamber | Upper Commons Waypoint [&BLoEAAA=] | The Dreamer/3 | 2428:2 | Superior Sigil of Dreams
+trip Lion's Arch
+  stop Wreckage of the Breachmaker | Claw Island Portage Waypoint [&BA8EAAA=] | The Dreamer/3, Twilight/1 | 2428:27 2420:4 | Superior Sigil of Dreams
+  stop Captain Ellen Kiel | Commodore's Quarter Waypoint [&BAwEAAA=] | Quip/3, The Dreamer/3 | 2524:20 2428:1 | Confetti Pouch
+  stop Evon Gnashblade | Trader's Forum Waypoint [&BBAEAAA=] | The Dreamer/3 | 2428:0 | 
+trip Lion's Arch
+  finish Twilight/2 | 2184:1 2184:4 2184:7 2184:8 2184:9 2184:10 2184:11 2184:12 2184:13 | Craft: The Art of Forging: Nightsword Blade Edition, The Art of Forging: Nightsword Hilt Edition, Superior Nightsword Forging Tools · Get: Desert Magics: Nightsword Edition (Requires 1000 Bandit Crests), Jungle Magics: Nightsword Edition (Requires 400 Geodes), Old World Magics: Nightsword Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Nightsword Edition (Requires 100 Karka Shells), Herbal Magics: Nightsword Edition (Requires 25 Passion Flowers), Stabilizing Magics: Nightsword Edition (Requires 25 Stabilizing Matrices)
+  make Twilight/3 | 2183:0 | Craft: Gloominator
+  stop Sharkmaw Caverns | Farshore Waypoint [&BDMEAAA=] | Twilight/3 | 2183:6 | Gloominator
+trip Cursed Shore
+  stop Veteran Risen Giant | Caer Shadowfain Waypoint [&BCEDAAA=] | Quip/3 | 2524:10 | Trickster's Cream Pie
+  stop Reliquary Vault | Jofast's Waypoint [&BB0DAAA=] | The Dreamer/3 | 2428:18 | Superior Sigil of Dreams
+  stop Temple of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | The Dreamer/3, Twilight/3 | 2428:24 2183:11 | Gloominator
+  stop Cathedral of Verdance | Verdance Waypoint [&BBsDAAA=] | The Dreamer/3 | 2428:22 | 
 trip Caledon Forest
-  stop Warden Spy Alarin | Spiral Waypoint [&BDUBAAA=] | The Predator/3 | 2280:6 | 
+  stop Nightmare Courtier | - - | The Dreamer/3 | 2428:9 | 
+  stop Tears of Itlaocol | Falias Thorp Waypoint [&BD4BAAA=] | Twilight/3 | 2183:10 | Gloominator
+  stop Dreamdark Enclave | Spiral Waypoint [&BDUBAAA=] | Chuka and Champawat/3 | 2946:7 | Naturalist's Journal
+  stop The Verdence | Wardenhurst Waypoint [&BEIBAAA=] | Twilight/3 | 2183:9 | Gloominator
+trip Fireheart Rise
+  stop Red Ooze | - - | Twilight/3 | 2183:12 | Gloominator
+  stop Vexa's Lab | Vidius Castrum Waypoint [&BBwCAAA=] | Astralaria/3, Bolt/3, Twilight/3 | 2433:18 2480:8 2183:22 | Capacitive Bottle, Gloominator
+trip Southsun Cove
+  stop Legendary Karka Queen | Camp Karka Waypoint [&BNcGAAA=] | The Dreamer/3 | 2428:13 | 
+  stop Owain | Owain's Refuge Waypoint [&BNgGAAA=] | The Dreamer/3 | 2428:3 | 
+trip Fractals of the Mists
+  stop Uncategorized Fractal | - - | Astralaria/3, Bolt/3, Quip/3 | 2433:17 2480:13 2524:11 | Capacitive Bottle, Trickster's Cream Pie
+  stop Solid Ocean Fractal | - - | Bolt/3, Twilight/3 | 2480:15 2183:4 | Capacitive Bottle, Gloominator
+  stop Snowblind Fractal | - - | Nevermore/4, Twilight/3 | 2550:36 2183:3 | Gloominator
+  stop Aquatic Ruins Fractal | - - | The Dreamer/3, Twilight/3 | 2428:17 2183:1 | Gloominator
+  stop Underground Facility Fractal | - - | Twilight/3 | 2183:27 | Gloominator
+trip The Silverwastes
+  stop The Breach | Hidden Depths Waypoint [&BKwHAAA=] | Twilight/3 | 2183:19 2183:24 2183:25 | Gloominator
+trip Dry Top
+  stop Town of Prosperity | Prosperity Waypoint [&BHoHAAA=] | Twilight/3 | 2183:18 | Gloominator
 trip Diessa Plateau
-  stop Put on a cow disguise and demonstrate techniques to the cows | Charradis Estate Waypoint [&BGABAAA=] | Meteorlogicus/3 | 2449:14 | 
+  stop Flame Legion Battles | Bloodcliff Waypoint [&BMQDAAA=] | Twilight/3 | 2183:17 | Gloominator
+  stop Font of Rhand | Font of Rhand Waypoint [&BNwAAAA=] | The Dreamer/3 | 2428:15 | 
+  stop Crimson Plateau | Redreave Mill Waypoint [&BMYDAAA=] | Chuka and Champawat/3 | 2946:12 | Naturalist's Journal
+trip Plains of Ashford
+  stop Badazar's Champion | Martyr's Waypoint [&BIIBAAA=] | The Dreamer/3 | 2428:26 | 
+trip Wayfarer Foothills
+  stop Defend Ulfred while he creates the ice sculpture | Grawlenfjord Waypoint [&BMMDAAA=] | Quip/3 | 2524:29 | 
+  stop Wurmhowl Spikes | Halvaunt Waypoint [&BHgBAAA=] | Nevermore/4 | 2550:35 | Ancient Svanir Relic
+trip Fields of Ruin
+  stop Cymbel (return) | Deathblade's Watch Waypoint [&BNQAAAA=] | Chuka and Champawat/3 | 2946:15 2951:2 | Naturalist's Journal, Naturalist's Journal: Entry 1, Naturalist's Journal: Entry 2, Naturalist's Journal: Entry 3, Naturalist's Journal: Entry 4, Naturalist's Journal: Entry 5, Naturalist's Journal: Entry 6, Naturalist's Journal: Entry 7, Naturalist's Journal: Entry 8, Naturalist's Journal: Entry 9, Naturalist's Journal: Entry 10, Naturalist's Journal: Entry 11, Naturalist's Journal: Entry 12, Naturalist's Journal: Entry 13, Naturalist's Journal: Entry 14
+  stop Legionnaire Crunchbone | Summit Waypoint [&BNUAAAA=] | The Dreamer/3, The Predator/1 | 2428:16 2534:8 | 
+trip Dry Top
+  finish The Predator/2 | 2503:0 2503:1 2503:2 2503:3 2503:5 2503:6 2503:7 2503:8 2503:9 2503:10 2503:11 2503:12 2503:13 | Craft: Basic Mithril Rifle Requisition, The Art of Forging: Rifle Barrel Edition, Weighted Rifle Barrel, The Art of Woodworking: Rifle Stock Edition, Superior Rifle Forging Tools · Get: Desert Magics: Rifle Edition (Requires 1000 Bandit Crests), Jungle Magics: Rifle Edition (Requires 400 Geodes), Old World Magics: Rifle Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Rifle Edition (Requires 100 Karka Shells), Herbal Magics: Rifle Edition (Requires 25 Passion Flowers), Stabilizing Magics: Rifle Edition (Requires 25 Stabilizing Matrices) · Buy: The Predator Vol. 2 · Craft, then salvage: The Hunter Experiment
+  stop Queen Chrii'kkt IV | Restoration Refuge Waypoint [&BIgHAAA=] | The Predator/3 | 2280:20 | 
+trip Plains of Ashford
+  stop Kyra Sharptracker | Guardpoint Decimus Waypoint [&BJgDAAA=] | The Predator/3 | 2280:2 | 
+trip Kessex Hills
+  stop Dominion Killing Zone | Cereboth Waypoint [&BBIAAAA=] | The Dreamer/3 | 2428:11 | 
+  stop Slay Gravekeeper Hammon and the fleshreavers | Delanian Waypoint [&BAgAAAA=] | Quip/3 | 2524:32 | 
+  stop Help Aria Venom slay Draithor the Drill | Delanian Waypoint [&BAgAAAA=] | The Predator/3 | 2280:12 | 
+  stop The Blood Witch | Ireko Tradecamp Waypoint [&BAoAAAA=] | Kraitkin/3, The Predator/3 | 2296:15 2280:21 | 
+trip Malchor's Leap
+  stop Cathedral of Eternal Radiance | Lyssa Waypoint [&BK0CAAA=] | The Dreamer/3, The Moot/3 | 2428:23 2374:23 | 
+  stop Defeat the undead hylek petmaster and his pet | Union Waypoint [&BKsCAAA=] | The Predator/3 | 2280:3 | 
+trip Fields of Ruin
+  stop Chief Otyugh | Ogre Road Waypoint [&BE8BAAA=] | The Predator/3 | 2280:8 | 
+  stop Champion Stravig the Defender | Wreckage of Bloodgorge Watch Waypoint [&BE4BAAA=] | The Predator/3 | 2280:9 | 
+trip Instances and other places
+  stop Son of Svanir | - - | The Dreamer/3 | 2428:8 | 
+  stop Obsidian Sanctum | - - | The Predator/3, Twilight/3 | 2280:1 2183:8 | Gloominator
+trip Diessa Plateau
   stop Disguise yourself as a Flame Legion soldier and attack the Separatist camp | Nageling Waypoint [&BN0AAAA=] | Meteorlogicus/3, The Predator/3 | 2449:20 2280:5 | 
   stop Disguise yourself as a Separatist and attack the Flame Legion hideout | Nolan Waypoint [&BN4AAAA=] | The Predator/3 | 2280:4 | 
-trip Timberline Falls
-  stop Champion Frainn | Ogduk Waypoint [&BE0CAAA=] | Meteorlogicus/3, The Predator/3 | 2449:11 2280:19 | 
-trip Instances and other places
-  stop Obsidian Sanctum | - - | The Predator/3, Twilight/3 | 2280:1 2183:8 | Gloominator
-trip Wayfarer Foothills
-  stop Defend Ulfred while he creates the ice sculpture | Grawlenfjord Waypoint [&BMMDAAA=] | Meteorlogicus/3 | 2449:12 | 
-  stop Champion Svanir Shaman Chief | Vendrake's Homestead Waypoint [&BH4BAAA=] | The Predator/3 | 2280:17 | 
-trip Bloodtide Coast
-  stop Admiral Taidha Covington | Laughing Gull Waypoint [&BKgBAAA=] | The Predator/3 | 2280:7 | 
-trip Blazeridge Steppes
-  stop Fina Duskmaker | Terra Carorunda Waypoint [&BAECAAA=] | The Predator/3 | 2280:0 | 
-trip Iron Marches
-  stop Champion Drakin Cinderspire | Gladefall Waypoint [&BO4BAAA=] | The Predator/3 | 2280:10 | 
-  stop Defeat Bria to rescue the captured cubs | Hellion Waypoint [&BOYBAAA=] | Meteorlogicus/3 | 2449:18 | 
-  stop Champion Victurus the Shattered | Viper's Run Waypoint [&BOoBAAA=] | The Predator/3 | 2280:11 | 
-trip Malchor's Leap
-  stop Arcadian Deeps | Lights Waypoint [&BLICAAA=] | Kraitkin/3 | 2296:8 | Krait Focusing Crystal (craft)
-  stop Cathedral of Eternal Radiance | Lyssa Waypoint [&BK0CAAA=] | Meteorlogicus/3, Quip/3 | 2449:17 2524:25 | Superior Sigil of Mischief
-  stop Cathedral of Zephyrs | Tempest Waypoint [&BLACAAA=] | Meteorlogicus/3 | 2449:23 | 
-  stop Blighted Arch | Union Waypoint [&BKsCAAA=] | Quip/3 | 2524:27 | Superior Sigil of Mischief
-  stop Defeat the undead hylek petmaster and his pet | Union Waypoint [&BKsCAAA=] | The Predator/3 | 2280:3 | 
-  stop Bauxite Alchemicals | Versoconjouring Waypoint [&BLECAAA=] | Meteorlogicus/3 | 2449:6 | 
-trip Dry Top
-  stop Rescue the captive Zephyrites | Dry Top Entry Waypoint [&BIAHAAA=] | Meteorlogicus/3, Sunrise/1 | 2449:2 2253:7 | 
-  stop Queen Chrii'kkt IV | Restoration Refuge Waypoint [&BIgHAAA=] | The Predator/3 | 2280:20 | 
-trip Harathi Hinterlands
-  finish Sunrise/2 | 2278:0 2278:2 2278:3 2278:4 2278:5 2278:6 2278:7 2278:8 2278:9 2278:10 2278:11 2278:12 2278:13 2278:14 2278:15 | Craft: Basic Mithril Daysword Requisition, Mithril Daysword Blade Requisition, Weighted Daysword Blade, The Art of Forging: Daysword Hilt Edition, Mithril Daysword Hilt Requisition, Balanced Daysword Hilt, Superior Daysword Forging Tools · Get: Desert Magics: Daysword Edition (Requires 1000 Bandit Crests), Jungle Magics: Daysword Edition (Requires 400 Geodes), Old World Magics: Daysword Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Daysword Edition (Requires 100 Karka Shells), Herbal Magics: Daysword Edition (Requires 25 Passion Flowers), Stabilizing Magics: Daysword Edition (Requires 25 Stabilizing Matrices) · Buy: Sunrise Vol. 2 · Craft, then salvage: Dawn Experiment
-  stop Modniir Ulgoth | Cloven Hoof Waypoint [&BLEAAAA=] | The Predator/3 | 2280:14 | 
-  stop Ruins of Holy Demetra | Demetra Waypoint [&BKsAAAA=] | Sunrise/3 | 2630:21 | Illuminator (craft)
-trip Fractals of the Mists
-  stop Underground Facility Fractal | - - | Sunrise/3, The Minstrel/3, Twilight/3 | 2630:8 2242:24 2183:27 | Illuminator (craft), Gloominator
-  stop Aetherblade Fractal | - - | Sunrise/3 | 2630:32 | Illuminator (craft)
-trip Iron Marches
-  stop Chaos Crystal Cavern | Old Piken Ruins Waypoint [&BOQBAAA=] | Sunrise/3 | 2630:11 | Illuminator (craft)
-trip Gendarran Fields
-  stop Captain Wiley | Almuten Waypoint [&BJQBAAA=] | The Predator/3 | 2280:13 | 
-  stop Janusian Caves | Junction Haven Waypoint [&BO0AAAA=] | Sunrise/3 | 2630:31 | Illuminator (craft)
-trip Southsun Cove
-  stop Skipping Stones | Lion Point Waypoint [&BNAGAAA=] | Sunrise/3 | 2630:20 | Illuminator (craft)
-trip Cursed Shore
-  stop The Wreck of the Golden Vanity | Meddler's Waypoint [&BB4DAAA=] | Sunrise/3 | 2630:5 | Illuminator (craft)
-  stop Temple of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | Meteorlogicus/3 | 2449:24 | 
-  stop Temple of Melandru | Verdance Waypoint [&BBsDAAA=] | Meteorlogicus/3, The Minstrel/3 | 2449:7 2242:4 | 
-trip Frostgorge Sound
-  stop Krok's Ruin | Groznev Waypoint [&BHkCAAA=] | Sunrise/3 | 2630:22 | Illuminator (craft)
-trip Malchor's Leap
-  stop Statue of Dwayna | Tempest Waypoint [&BLACAAA=] | Sunrise/3 | 2630:18 | Illuminator (craft)
-  stop Pyrite Peninsula | Waste Hollows Waypoint [&BKgCAAA=] | Bolt/3, Sunrise/3 | 2480:25 2630:4 | Charged Quartz Crystal (craft), Illuminator (craft)
 trip Mount Maelstrom
   stop Champion Infinity Coil Commander | - - | The Predator/3 | 2280:16 | 
-  stop Unguent Den | Gauntlet Waypoint [&BNMCAAA=] | Sunrise/3 | 2630:26 | Illuminator (craft)
   stop Champion Terror-Seven Krewe Leader | Judgment Waypoint [&BNUCAAA=] | The Predator/3 | 2280:15 | 
-trip Brisban Wildlands
-  stop Aurora's Remains | Triforge Point Waypoint [&BGQAAAA=] | Sunrise/3 | 2630:29 | Illuminator (craft)
-trip Plains of Ashford
-  stop Loreclaw Expanse | Loreclaw Waypoint [&BMcDAAA=] | Sunrise/3 | 2630:23 | Illuminator (craft)
+  stop Elena's Kitty | Oxbow Isle Waypoint [&BNECAAA=] | Chuka and Champawat/3 | 2951:11 | Slab of Poultry Meat
+trip Caledon Forest
+  stop Warden Spy Alarin | Spiral Waypoint [&BDUBAAA=] | The Predator/3 | 2280:6 | 
+trip Blazeridge Steppes
+  stop Behem Gauntlet | Behem Waypoint [&BP0BAAA=] | Twilight/3 | 2183:5 | Gloominator
+  stop Fina Duskmaker | Terra Carorunda Waypoint [&BAECAAA=] | The Predator/3 | 2280:0 | 
+trip Timberline Falls
+  stop Champion Frainn | Ogduk Waypoint [&BE0CAAA=] | Meteorlogicus/3, The Predator/3 | 2449:11 2280:19 | 
+  stop Barracuda | Okarinoo Waypoint [&BEYCAAA=] | Twilight/3 | 2183:14 | Gloominator
+trip Iron Marches
+  stop Champion Drakin Cinderspire | Gladefall Waypoint [&BO4BAAA=] | Quip/3, The Predator/3 | 2524:8 2280:10 | Trickster's Cream Pie
+trip Gendarran Fields
+  stop Captain Wiley | Almuten Waypoint [&BJQBAAA=] | The Predator/3 | 2280:13 | 
+  stop Provernic Crypt | Provern Shore Waypoint [&BOQAAAA=] | The Dreamer/3, Twilight/3 | 2428:14 2183:16 | Gloominator
+trip Dredgehaunt Cliffs
+  stop Forsaken Halls | Nottowr Fault Waypoint [&BGACAAA=] | Twilight/3 | 2183:7 | Gloominator
+trip Wayfarer Foothills
+  stop Champion Svanir Shaman Chief | Vendrake's Homestead Waypoint [&BH4BAAA=] | The Predator/3 | 2280:17 | 
+trip Lornar's Pass
+  stop Protect Suwash from the pirate onslaught | False Lake Waypoint [&BOgAAAA=] | Frenzy/3, The Dreamer/3 | 2409:9 2428:20 | 
+  stop Lake of Lamentation | Lamentation Waypoint [&BOoAAAA=] | The Dreamer/3 | 2428:4 | 
 trip Straits of Devastation
-  stop Temple of Balthazar | - - | Meteorlogicus/3 | 2449:25 | 
-  stop Lightfoot Passage | Fort Trinity Waypoint [&BO4CAAA=] | Sunrise/3 | 2630:25 | Illuminator (craft)
+  stop Cathedral of Glorious Victory | Glorious Victory Waypoint [&BPoCAAA=] | The Dreamer/3 | 2428:25 | 
 trip Queensdale
-  stop Demongrub Pits | Godslost Waypoint [&BPwAAAA=] | Sunrise/3 | 2630:12 | Illuminator (craft)
+  stop Shadow Behemoth | Swamplost Haven Waypoint [&BPcAAAA=] | Nevermore/4, Twilight/3 | 2550:4 2550:44 2183:21 | Raven Egg, Gloominator
+trip Mount Maelstrom
+  make Nevermore/4 | 2550:9 | Buy the recipe and craft: Incubation Box
+  stop Megadestroyer | Maelstrom's Waypoint [&BM0CAAA=] | Astralaria/3, Nevermore/4 | 2433:7 2550:12 | Quartz Vial (craft), Incubation Box, Spider Silk Insulation, Warming Stone (craft), Raven Egg
+trip Queensdale
+  stop Fisherman Will | Beetletun Waypoint [&BPoAAAA=] | Nevermore/4 | 2550:25 | Salmon Roe (buy)
+  stop Fisher Travis | Fields Waypoint [&BPAAAAA=] | Nevermore/4 | 2550:13 | Herring (buy), Raven Chick
+  stop Luminescent Grub | Vale Waypoint [&BPQAAAA=] | Nevermore/4 | 2550:16 | Luminescent Grub Meat, Raven Chick
+trip Caledon Forest
+  stop Termite Larva | Astorea Waypoint [&BDQBAAA=] | Nevermore/4 | 2550:28 | Raven Chick
+trip Southsun Cove
+  stop Feed Passion to Your Raven Chick | - - | Nevermore/4 | 2550:27 | Passion Fruit, Raven Chick
+trip Iron Marches
+  stop Ironhead Lake | Dewclaw Waypoint [&BOIBAAA=] | Astralaria/3 | 2433:1 | Wyvern's Liquid Fire, Elemental Flames, Destroyer's Heat, Flame Effigy Embers, Fire Imbued Heart
+trip Instances and other places
+  stop Plains Wurm | - - | Nevermore/4 | 2550:15 | Plains Wurm Meat, Raven Chick
+trip Tangled Depths
+  stop Arboreal Overlook | Ogre Camp Waypoint [&BMwHAAA=] | Nevermore/4 | 2550:22 | Raven Chick
+trip Lornar's Pass
+  make Astralaria/3 | 2433:15 2433:0 | Get: Steam Cogs · Buy the recipe and craft: Meteorite Ingot
+  stop The Durmand Priory | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/3 | 2433:12 2433:30 | Stabilizing Gyroscope, Aetherblade Gearbox Mechanism, Steam Cogs, Charr Helicopter Gearbox, Mists Enchanted Mechanism, Ancient Runed Tablet, Meteorite Ingot
+  stop Grenth's Door | False River Waypoint [&BDEHAAA=] | Nevermore/4 | 2550:43 | Phantom Residue
+trip Dragon's Stand
+  finish Astralaria/3 | 2433:28 | Buy the recipe and craft: Runed Sphere Casing
+  stop Mordremoth | Dragon's Domain Southern Waypoint [&BFcIAAA=] | Astralaria/4, Chuka and Champawat/3, Nevermore/4 | 2268:41 2951:5 2550:23 | Raven Chick
+trip Timberline Falls
+  finish Chuka and Champawat/3 | 2951:18 2951:19 | Buy: Chuka and Champawat Vol. 3 · Craft, then salvage: The Ambush
+  unlock Chuka and Champawat/4
+  stop Champion Ram | Krongar Waypoint [&BFICAAA=] | Chuka and Champawat/4 | 2943:5 | Tiger cub (pick one up in your Tiger Den)
+  stop Coddler's Cove | Okarinoo Waypoint [&BEYCAAA=] | Chuka and Champawat/4 | 2943:10 | Tiger cub (pick one up in your Tiger Den)
+trip Fireheart Rise
+  stop Rebel's Seclusion | Breaktooth's Waypoint [&BBoCAAA=] | Chuka and Champawat/4 | 2933:2 | 
+trip The Silverwastes
+  stop Mordrem Vinewrath | Drydock Grotto Waypoint [&BLoHAAA=] | Chuka and Champawat/4 | 2943:6 | Tiger cub (pick one up in your Tiger Den)
+trip Gendarran Fields
+  stop Tholaun | Almuten Waypoint [&BJQBAAA=] | Chuka and Champawat/4 | 2943:12 | Recipe: Small Flute, Small Flute (craft), Tiger cub (pick one up in your Tiger Den)
+  stop Protect the Lupikids as they search for treasure | Applenook Hamlet Waypoint [&BJEBAAA=] | Chuka and Champawat/4 | 2943:13 | Tiger cub (pick one up in your Tiger Den)
+trip Harathi Hinterlands
+  stop Modniir Ulgoth | Cloven Hoof Waypoint [&BLEAAAA=] | Chuka and Champawat/4, The Predator/3 | 2943:3 2280:14 | Tiger cub (pick one up in your Tiger Den)
+  stop Defeat the bandits' pet broodmother | Demetra Waypoint [&BKsAAAA=] | Chuka and Champawat/4 | 2943:9 | Tiger cub (pick one up in your Tiger Den)
+  stop Protect Fen as he makes his way into the Bonerattler Caverns | Demetra Waypoint [&BKsAAAA=] | Chuka and Champawat/4 | 2943:11 | Tiger cub (pick one up in your Tiger Den)
+  stop Fawcett's Bounty | Seraph's Landing Waypoint [&BKcAAAA=] | Chuka and Champawat/4 | 2933:6 | 
+trip Malchor's Leap
+  stop Cathedral of Zephyrs | Tempest Waypoint [&BLACAAA=] | Astralaria/4, The Dreamer/3 | 2268:10 2428:21 | 
+trip Blazeridge Steppes
+  stop The Shatterer | Lowland Burns Waypoint [&BE4DAAA=] | Chuka and Champawat/4 | 2943:4 | Tiger cub (pick one up in your Tiger Den)
+  stop Craze's Folly | Terra Carorunda Waypoint [&BAECAAA=] | Chuka and Champawat/4 | 2933:4 | 
 trip Sparkfly Fen
-  stop Veteran Captain Ferrine | Fort Cadence Waypoint [&BMUBAAA=] | Sunrise/3 | 2630:24 | Illuminator (craft)
-trip Dry Top
-  stop Cavern of the Shining Lights | Repair Station Waypoint [&BJcHAAA=] | Sunrise/3 | 2630:16 | Illuminator (craft)
-trip Metrica Province
-  stop Veteran Crazy Inquest Researcher | Jeztar Falls Waypoint [&BEEAAAA=] | Sunrise/3 | 2630:27 | Illuminator (craft)
-  stop Fisher's Beach Bend | Michotl Grounds Waypoint [&BLEEAAA=] | Kraitkin/3 | 2296:10 | Krait Focusing Crystal (craft)
-  stop Thaumanova Reactor | Muridian Waypoint [&BEcAAAA=] | Sunrise/3 | 2630:30 | Illuminator (craft), Matrix Cube Key
-end Astralaria/4 | 2268:14 2268:26 2268:31 2268:20 2268:37 2268:36 2268:52 | Get: Krait Oil, Charr Constellation Chapter, Norn Constellation Chapter, Magic of the Elder Dragons · Buy the recipe and craft: Tyrian Constellation Almanac · Craft: Cosmic Power · Buy: Astralaria Vol. 4
+  stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | Astralaria/4, Frenzy/3, Quip/3, Twilight/3 | 2268:38 2409:0 2524:1 2183:13 | Trickster's Cream Pie, Gloominator
+trip Bloodtide Coast
+  stop Admiral Taidha Covington | Laughing Gull Waypoint [&BKgBAAA=] | Chuka and Champawat/4, The Predator/3 | 2943:2 2280:7 | Tiger cub (pick one up in your Tiger Den)
+trip Kessex Hills
+  stop The Collapsed Observatory | Cereboth Waypoint [&BBIAAAA=] | Chuka and Champawat/4 | 2933:3 | 
+trip Tangled Depths
+  stop The Ley-Line Run | Ogre Camp Waypoint [&BMwHAAA=] | Astralaria/4, Nevermore/4 | 2268:43 2550:59 | 
+trip Cursed Shore
+  stop Risen Gorilla | Murdered Dreams Waypoint [&BCIDAAA=] | Chuka and Champawat/4 | 2943:8 | Tiger cub (pick one up in your Tiger Den)
+trip Fields of Ruin
+  stop Cymbel | Deathblade's Watch Waypoint [&BNQAAAA=] | Chuka and Champawat/4 | 2913:1 2913:5 2913:9 2913:10 2913:12 2933:9 2943:0 2974:1 2974:2 2974:3 2974:4 2974:5 2974:6 | Tiger Nesting Materials (craft), Infused Tiger Milk (craft), Tough Leather Ball (craft), Tiger Scratching Post (craft), Tiger Gym (craft), Crude Leather Book (craft)
+trip Auric Basin
+  stop Hollow Saurian Bone | - - | Astralaria/4 | 2268:9 | 
+  stop Highest Gear | Southwatch Waypoint [&BAIIAAA=] | Nevermore/4 | 2550:20 | Raven Chick
+trip Hoelbrak
+  make Nevermore/4 | 2550:17 2550:18 2550:19 2550:24 2550:26 | Get: Feed Prickly Pear to Your Raven Chick, Feed Fish Steak to Your Raven Chick, Feed Mushroom Caps to Your Raven Chick · Buy the recipe and craft: Bird House, Nesting Materials
+  stop Moda the Quick | Raven Waypoint [&BIgDAAA=] | Nevermore/4 | 2550:29 | Raven Chick
+trip Dredgehaunt Cliffs
+  stop Champion Dredge Commissar | Sorrow's Embrace Waypoint [&BD8FAAA=] | Astralaria/4, The Predator/3 | 2268:7 2280:18 | 
+  stop Tribulation Caverns | Sorrow's Embrace Waypoint [&BD8FAAA=] | Nevermore/4 | 2550:30 | Raven Chick
+trip Wayfarer Foothills
+  stop Heart of the Raven (return) | Hero's Moot Waypoint [&BHMBAAA=] | Nevermore/4 | 2550:33 | Primed Raven, Bring the Red Iris Flower to Rest, Bring the Ancient Svanir Relic to Rest, Bring the Ancient Grawl Relic to Rest, Bring the Ancient Dwarven Texts to Rest, Bring the Ancient Cultists Texts to Rest, Bring the Phantom Residue to Rest, Friend of the Lake, Friend of the Hounds, Friend of the Pups, Friend of Rabbits, Friend of the Moa Ranch, Friend of Raven, Friend of the Owls, Friend of the Owl Spirit, Friend of the Drakes, Friend of Bear, Friend of the Moas, Power over the Siegemaster, Power over Barradin, Power over the Demagogue, Embody Ley-Line Energy, Bow to Raven
+  stop Shaman Sigarr | Outcast's Waypoint [&BHIBAAA=] | Chuka and Champawat/4 | 2913:14 | Lesser Vision Crystal (craft)
+trip Fractals of the Mists
+  stop Swampland Fractal | - - | Astralaria/4, The Dreamer/3, Twilight/3 | 2268:15 2428:5 2183:2 | Gloominator
+  stop Aetherblade Fractal | - - | Astralaria/4 | 2268:19 | 
+trip Straits of Devastation
+  stop Lightfoot Passage | Fort Trinity Waypoint [&BO4CAAA=] | Chuka and Champawat/4 | 2933:7 | 
+  stop Scholar Fryxx | Thunderhead Waypoint [&BPACAAA=] | Astralaria/4, Kamohoali'i Kotaki/3 | 2268:18 2535:16 | 
+trip Mount Maelstrom
+  stop Inquest Golem Mark II | Old Sledge Site Waypoint [&BNQCAAA=] | Chuka and Champawat/4, Frenzy/3 | 2943:1 2409:2 | Tiger cub (pick one up in your Tiger Den)
+trip Frostgorge Sound
+  stop Claw of Jormag | Watchful Waypoint [&BH0CAAA=] | Astralaria/4, Quip/3 | 2268:39 2524:2 | Trickster's Cream Pie
+trip Verdant Brink
+  stop Outpost: Noble Crash Site | Faren's Flyer Waypoint [&BO8HAAA=] | Chuka and Champawat/4 | 2943:7 | Tiger cub (pick one up in your Tiger Den)
+trip Lornar's Pass
+  stop Windy Cave | Mistriven Waypoint [&BJkBAAA=] | Astralaria/4 | 2268:16 | 
+trip Lornar's Pass
+  make Astralaria/4 | 2268:14 2268:4 | Get: Krait Oil · Buy the recipe and craft: Star Charter's Bag
+  stop The Durmand Priory | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/4 | 2268:0 2268:1 2268:2 | Incomplete Star Charts, Star Charter's Bag, Ogden's Notes, Counterweighting Mechanism (craft), Dredge Cogs, Magnification Lens, Hollow Saurian Bone, Ancient Charting Device, Ancient Planetarium Slide, Finely Tuned Watchwork Mechanism (craft), Flawless Ancient Karka Husk
+trip Straits of Devastation
+  stop Vizier's Tower | Lone Post Waypoint [&BPcCAAA=] | Astralaria/4, Kamohoali'i Kotaki/3 | 2268:22 2535:6 | Celestial Cartographer's Gear
+trip Verdant Brink
+  stop Night and the Enemy | Pact Encampment Waypoint [&BAgIAAA=] | Astralaria/4 | 2268:30 | Celestial Cartographer's Gear
+trip Auric Basin
+  stop Balthazar's Rest | Southwatch Waypoint [&BAIIAAA=] | Astralaria/4 | 2268:24 | Celestial Cartographer's Gear
+trip Frostgorge Sound
+  stop Shattered Ice Ruins | Ice Floe Waypoint [&BH4CAAA=] | Astralaria/4, Kamohoali'i Kotaki/3 | 2268:35 2535:7 | Celestial Cartographer's Gear
+trip Mount Maelstrom
+  stop Hidden Garden | Crucible of Eternity Waypoint [&BEIFAAA=] | Astralaria/4 | 2268:23 | Celestial Cartographer's Gear
+trip Lornar's Pass
+  stop Griffonrook Run | False Lake Waypoint [&BOgAAAA=] | Astralaria/4 | 2268:33 | Celestial Cartographer's Gear
+trip Fractals of the Mists
+  stop Urban Battleground Fractal | - - | Astralaria/4, The Dreamer/3 | 2268:27 2428:6 | Celestial Cartographer's Gear
+trip Diessa Plateau
+  stop Wall Breach Blitz | Breached Wall Waypoint [&BGEBAAA=] | Astralaria/4 | 2268:28 | Celestial Cartographer's Gear
+end Astralaria/4 | 2268:21 2268:20 2268:37 2268:42 2268:53 | Get: Human Constellation Chapter, Magic of the Elder Dragons · Buy the recipe and craft: Tyrian Constellation Almanac · Craft: Power of the Ley Lines, The Mechanism
 end Bolt/3 | 2480:28 2480:29 | Craft: Bolt Vol. 3 · Craft, then salvage: Perfected Sword
-end Chuka and Champawat/4 | 2974:7 | Get: Mini Tiger Spirit
-end Frostfang/3 | 2393:32 2393:33 | Craft: Frostfang Vol. 3 · Craft, then salvage: Perfected Axe
-end Incinerator/1 | 2564:1 2564:2 2564:3 2564:5 2564:8 2564:9 | Get: Bauxite Ore, Zinc Ore · Buy the recipe and craft: Jar of Lye, Lump of Aluminum, Lump of Invar, Lump of Mizin
-end Incinerator/2 | 2458:0 2458:1 2458:3 2458:4 2458:5 2458:6 2458:7 2458:8 2458:9 2458:10 2458:11 2458:12 2458:13 2458:14 | Craft: Basic Mithril Dagger Requisition, The Art of Forging: Dagger Blade Edition, Weighted Dagger Blade, The Art of Forging: Dagger Hilt Edition, Mithril Dagger Hilt Requisition, Balanced Dagger Hilt, Superior Dagger Forging Tools · Get: Desert Magics: Dagger Edition (Requires 1000 Bandit Crests), Jungle Magics: Dagger Edition (Requires 400 Geodes), Old World Magics: Dagger Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Dagger Edition (Requires 100 Karka Shells), Stabilizing Magics: Dagger Edition (Requires 25 Stabilizing Matrices) · Buy: Incinerator Vol. 2 · Craft, then salvage: Spark Experiment
-end Kraitkin/3 | 2296:20 | Craft, then salvage: Perfected Trident
-end Kudzu/3 | 2383:27 2383:28 | Buy: Kudzu Vol. 3 · Craft, then salvage: Perfected Longbow
-end Meteorlogicus/3 | 2449:27 2449:28 | Buy: Meteorlogicus Vol. 3 · Craft, then salvage: Perfected Scepter
-end Quip/3 | 2524:33 | Buy: Quip Vol. 3
-end Rodgort/3 | 2388:30 | Craft, then salvage: Perfected Torch
-end Sunrise/3 | 2630:34 | Craft, then salvage: Perfected Daysword
-end The Bifrost/2 | 2500:0 2500:1 2500:2 2500:3 2500:4 2500:5 2500:6 2500:7 2500:8 2500:10 2500:11 2500:13 | Craft: Basic Elder Staff Requisition, The Art of Woodworking: Staff Head Edition, Weighted Staff Head, The Art of Woodworking: Staff Shaft Edition, Balanced Staff Shaft, Superior Staff Woodworking Tools · Get: Desert Magics: Staff Edition (Requires 1000 Bandit Crests), Jungle Magics: Staff Edition (Requires 400 Geodes), Old World Magics: Staff Edition (Requires 100 Obsidian Shards), Herbal Magics: Staff Edition (Requires 25 Passion Flowers), Stabilizing Magics: Staff Edition (Requires 25 Stabilizing Matrices) · Craft, then salvage: The Legend Experiment
-end The Dreamer/3 | 2428:19 2428:29 | Get: Dream of the Titans · Craft, then salvage: Perfected Short Bow
-end The Minstrel/3 | 2242:26 2242:31 2242:32 | Get: Weather the Storm · Buy: The Minstrel Vol. 3 · Craft, then salvage: Perfected Focus
-end The Predator/3 | 2280:22 2280:23 | Buy: The Predator Vol. 3 · Craft, then salvage: Perfected Rifle
-end Twilight/3 | 2183:28 2183:29 | Craft: Twilight Vol. 3 · Craft, then salvage: Perfected Nightsword
+end Chuka and Champawat/4 | 2974:0 2974:7 2974:8 | Craft: Tigris · Get: Mini Tiger Spirit · Buy: Chuka and Champawat Vol. 4
+end Frenzy/3 | 2409:16 2409:17 | Buy: Frenzy Vol. 3 · Craft, then salvage: Perfected Harpoon Gun
+end Kamohoali'i Kotaki/3 | 2535:26 | Buy: Kamohoali'i Kotaki Vol. 3
+end Kraitkin/3 | 2296:17 2296:19 2296:20 | Get: Risen Krait Talisman · Craft: Kraitkin Vol. 3 · Craft, then salvage: Perfected Trident
+end Meteorlogicus/3 | 2449:28 | Craft, then salvage: Perfected Scepter
+end Nevermore/4 | 2550:61 2550:62 | Buy: Nevermore Vol. 4 · Craft: The Raven Staff
+end Quip/3 | 2524:33 2524:34 | Buy: Quip Vol. 3 · Craft, then salvage: Perfected Pistol
+end The Dreamer/3 | 2428:7 2428:19 2428:28 2428:29 | Get: Dream of the Ascalonians, Dream of the Titans · Buy: The Dreamer Vol. 3 · Craft, then salvage: Perfected Short Bow
+end The Moot/3 | 2374:5 2374:6 2374:7 2374:8 2374:10 2374:13 2374:33 2374:34 | Get: Crunchy Grasshopper, Honeypot Ant, Bottle of Ancient Orrian Wine · Buy the recipe and craft: Indigo Mushroom Milkshake, Mashed Purple Potatoes, Piece of Orrian Sea Urchin Roe Sushi · Buy: The Moot Vol. 3 · Craft, then salvage: Perfected Mace
+end The Predator/3 | 2280:22 | Buy: The Predator Vol. 3
+end Twilight/3 | 2183:29 | Craft, then salvage: Perfected Nightsword

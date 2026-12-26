@@ -149,7 +149,7 @@ loaded modules locked. Picked weapons and ticks are kept in
    with its own version to tell players about it.
 
    ```powershell
-   gh release create v0.1.2 "src\LegendaryPlanner\bin\Release\net472\LegendaryPlanner.bhm" --title "0.1.2" --notes "What changed"
+   gh release create v0.1.3 "src\LegendaryPlanner\bin\Release\net472\LegendaryPlanner.bhm" --title "0.1.3" --notes "What changed"
    ```
 
 ## Tests
@@ -191,7 +191,11 @@ somewhere too early, add a rule there; a rule that no longer fits the data stops
 
 `tools/more-places.mjs` does the same for where steps are done. The website treats steps with the same
 boss or event name as one stop, which is wrong when that name is found on several maps. If a stop
-lists something from another map, correct it there.
+lists something from another map, correct it there. It also joins places the website has under two names
+(a boss and its event), so they are one stop.
+
+`tools/more-stops.mjs` adds the stops to fetch something that is handed in on another map, like the
+Black Pearl for Peneloopee.
 
 ## Layout
 

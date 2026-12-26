@@ -4,7 +4,7 @@ trip Bloodtide Coast
   unlock Twilight/1
   stop Admiral Taidha Covington | Laughing Gull Waypoint [&BKgBAAA=] | Twilight/1 | 2420:12 | 
 trip Malchor's Leap
-  stop Statue of Dwayna | Tempest Waypoint [&BLACAAA=] | Twilight/1 | 2420:1 | 
+  stop Cathedral of Zephyrs | Tempest Waypoint [&BLACAAA=] | Twilight/1 | 2420:1 | 
   stop Bashing Bauxite Alchemicals | Versoconjouring Waypoint [&BLECAAA=] | Twilight/1 | 2420:11 | 
 trip Harathi Hinterlands
   stop Modniir Ulgoth | Cloven Hoof Waypoint [&BLEAAAA=] | Twilight/1 | 2420:14 | 
@@ -52,21 +52,21 @@ trip Sparkfly Fen
 trip Diessa Plateau
   stop Flame Legion Battles | Bloodcliff Waypoint [&BMQDAAA=] | Twilight/3 | 2183:17 | Gloominator
 trip Gendarran Fields
-  stop Hermit Guilland | Provern Shore Waypoint [&BOQAAAA=] | Twilight/3 | 2183:16 | Gloominator
+  stop Provernic Crypt | Provern Shore Waypoint [&BOQAAAA=] | Twilight/3 | 2183:16 | Gloominator
 trip Dry Top
   stop Town of Prosperity | Prosperity Waypoint [&BHoHAAA=] | Twilight/3 | 2183:18 | Gloominator
 trip Fireheart Rise
   stop Red Ooze | - - | Twilight/3 | 2183:12 | Gloominator
-  stop Destroy Vexa's corrupted test subjects | Vidius Castrum Waypoint [&BBwCAAA=] | Twilight/3 | 2183:22 | Gloominator
+  stop Vexa's Lab | Vidius Castrum Waypoint [&BBwCAAA=] | Twilight/3 | 2183:22 | Gloominator
 trip Kessex Hills
   stop Cereboth Canyon | Cereboth Waypoint [&BBIAAAA=] | Twilight/3 | 2183:20 | Gloominator
 trip Lion's Arch
   stop Sharkmaw Caverns | Farshore Waypoint [&BDMEAAA=] | Twilight/3 | 2183:6 | Gloominator
 trip Cursed Shore
-  stop Priest of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | Twilight/3 | 2183:11 | Gloominator
+  stop Temple of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | Twilight/3 | 2183:11 | Gloominator
 trip Queensdale
   stop Shadow Behemoth | Swamplost Haven Waypoint [&BPcAAAA=] | Twilight/3 | 2183:21 | Gloominator
 trip Dredgehaunt Cliffs
-  stop Help Gerrvid search the ruins for treasure | Nottowr Fault Waypoint [&BGACAAA=] | Twilight/3 | 2183:7 | Gloominator
+  stop Forsaken Halls | Nottowr Fault Waypoint [&BGACAAA=] | Twilight/3 | 2183:7 | Gloominator
   stop Tribulation Caverns | Sorrow's Embrace Waypoint [&BD8FAAA=] | Twilight/3 | 2183:26 | Gloominator
 end Twilight/3 | 2183:28 2183:29 | Craft: Twilight Vol. 3 · Craft, then salvage: Perfected Nightsword

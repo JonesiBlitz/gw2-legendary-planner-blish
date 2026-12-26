@@ -22,7 +22,7 @@ trip Iron Marches
   stop Champion Drakin Cinderspire | Gladefall Waypoint [&BO4BAAA=] | Meteorlogicus/1 | 2441:11 | 
   stop Chaos Crystal Cavern | Old Piken Ruins Waypoint [&BOQBAAA=] | Meteorlogicus/1 | 2441:6 | 
 trip Cursed Shore
-  stop Temple of Melandru | Verdance Waypoint [&BBsDAAA=] | Meteorlogicus/1 | 2441:14 | 
+  stop Cathedral of Verdance | Verdance Waypoint [&BBsDAAA=] | Meteorlogicus/1 | 2441:14 | 
 trip Fractals of the Mists
   stop Snowblind Fractal | - - | Meteorlogicus/1 | 2441:0 | 
 trip Rata Sum
@@ -31,12 +31,12 @@ trip Rata Sum
   stop Intrusion Incarceration | - - | Meteorlogicus/3 | 2449:1 | 
 trip Blazeridge Steppes
   stop InGenium Research Facility | Brandview Waypoint [&BAQCAAA=] | Meteorlogicus/3 | 2449:3 | 
-  stop Wark | Brokentooth Maw Waypoint [&BAICAAA=] | Meteorlogicus/3 | 2449:26 | 
+  stop Rescue Wark from the infatuated harpy matriarch | Brokentooth Maw Waypoint [&BAICAAA=] | Meteorlogicus/3 | 2449:26 | 
 trip Dry Top
   stop Rescue the captive Zephyrites | Dry Top Entry Waypoint [&BIAHAAA=] | Meteorlogicus/3 | 2449:2 | 
 trip Cursed Shore
   stop Temple of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | Meteorlogicus/3 | 2449:24 | 
-  stop Temple of Melandru | Verdance Waypoint [&BBsDAAA=] | Meteorlogicus/3 | 2449:7 | 
+  stop Cathedral of Verdance | Verdance Waypoint [&BBsDAAA=] | Meteorlogicus/3 | 2449:7 | 
 trip Caledon Forest
   stop Locate and kill the transformed krait witch | Sperrins Waypoint [&BDkBAAA=] | Meteorlogicus/3 | 2449:22 | 
 trip Sparkfly Fen
@@ -53,7 +53,7 @@ trip Kessex Hills
   stop Tillee | Darkwound Waypoint [&BBEAAAA=] | Meteorlogicus/3 | 2449:4 | 
   stop Moogooloo | Viathan Waypoint [&BBAAAAA=] | Meteorlogicus/3 | 2449:16 | 
 trip Straits of Devastation
-  stop Temple of Balthazar | - - | Meteorlogicus/3 | 2449:25 | 
+  stop Cathedral of Glorious Victory | Glorious Victory Waypoint [&BPoCAAA=] | Meteorlogicus/3 | 2449:25 | 
 trip Dredgehaunt Cliffs
   stop Forsaken Halls | Nottowr Fault Waypoint [&BGACAAA=] | Meteorlogicus/3 | 2449:10 | 
 trip Diessa Plateau
@@ -62,11 +62,11 @@ trip Diessa Plateau
 trip Fireheart Rise
   stop Atrox Castrum | Apostate Waypoint [&BB0CAAA=] | Meteorlogicus/3 | 2449:21 | 
   stop Orma | Havoc Waypoint [&BBsCAAA=] | Meteorlogicus/3 | 2449:13 | 
-  stop Vexa | Vidius Castrum Waypoint [&BBwCAAA=] | Meteorlogicus/3 | 2449:0 | 
+  stop Vexa's Lab | Vidius Castrum Waypoint [&BBwCAAA=] | Meteorlogicus/3 | 2449:0 | 
 trip Malchor's Leap
   stop Cathedral of Eternal Radiance | Lyssa Waypoint [&BK0CAAA=] | Meteorlogicus/3 | 2449:17 | 
   stop Cathedral of Zephyrs | Tempest Waypoint [&BLACAAA=] | Meteorlogicus/3 | 2449:23 | 
-  stop Bauxite Alchemicals | Versoconjouring Waypoint [&BLECAAA=] | Meteorlogicus/3 | 2449:6 | 
+  stop Bashing Bauxite Alchemicals | Versoconjouring Waypoint [&BLECAAA=] | Meteorlogicus/3 | 2449:6 | 
 trip Wayfarer Foothills
   stop Defend Ulfred while he creates the ice sculpture | Grawlenfjord Waypoint [&BMMDAAA=] | Meteorlogicus/3 | 2449:12 | 
 trip Bloodtide Coast

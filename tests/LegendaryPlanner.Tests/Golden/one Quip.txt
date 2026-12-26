@@ -1,23 +1,22 @@
 {"weapons":["Quip"],"progress":[],"ticks":[],"runs":60}
-summary weapons=1 stops=45/45 minimum=45 trips=33/33
+summary weapons=1 stops=45/45 minimum=45 trips=32/32
 trip Blazeridge Steppes
   unlock Quip/1
   stop Rescue Wark from the infatuated harpy matriarch | Brokentooth Maw Waypoint [&BAICAAA=] | Quip/1 | 2389:0 | 
   stop Help the weak ogres of Degun Shun tame new pets | Expanse Waypoint [&BP4BAAA=] | Quip/1 | 2389:8 | 
 trip Harathi Hinterlands
   stop Modniir Ulgoth | Cloven Hoof Waypoint [&BLEAAAA=] | Quip/1 | 2389:1 | Jar of Harpy Pheromones
-trip Instances and other places
-  stop Captain Mai Trin | - - | Quip/1 | 2389:3 | Jar of Harpy Pheromones
-trip Kessex Hills
-  stop Clear ettins from Gort's Pit for Gort | Darkwound Waypoint [&BBEAAAA=] | Quip/1 | 2389:9 | 
-trip Fractals of the Mists
-  stop Cliffside Fractal | - - | Quip/1 | 2389:11 | Piece of Candy Corn (at least 5)
-  stop Molten Boss Fractal | - - | Quip/1 | 2389:4 2389:5 | Jar of Harpy Pheromones
-  stop Volcanic Fractal | - - | Quip/1 | 2389:6 | Jar of Harpy Pheromones
-trip Divinity's Reach
-  stop Chamber of Ministers | Ministers Waypoint [&BP4EAAA=] | Quip/1 | 2389:15 | Piece of Candy Corn (at least 5)
 trip Sparkfly Fen
   stop Astrozintli Forelands | Zintl Holy Grounds Waypoint [&BMgBAAA=] | Quip/1 | 2389:13 | Piece of Candy Corn (at least 5)
+trip Fractals of the Mists
+  stop Cliffside Fractal | - - | Quip/1 | 2389:11 | Piece of Candy Corn (at least 5)
+  stop Captain Mai Trin Boss Fractal | - - | Quip/1 | 2389:3 | Jar of Harpy Pheromones
+  stop Molten Boss Fractal | - - | Quip/1 | 2389:4 2389:5 | Jar of Harpy Pheromones
+  stop Volcanic Fractal | - - | Quip/1 | 2389:6 | Jar of Harpy Pheromones
+trip Kessex Hills
+  stop Gort | Darkwound Waypoint [&BBEAAAA=] | Quip/1 | 2389:9 | 
+trip Divinity's Reach
+  stop Chamber of Ministers | Ministers Waypoint [&BP4EAAA=] | Quip/1 | 2389:15 | Piece of Candy Corn (at least 5)
 trip Lion's Arch
   stop Crow's Nest Tavern | Sanctum Harbor Waypoint [&BC8EAAA=] | Quip/1 | 2389:14 | Piece of Candy Corn (at least 5)
   stop Marcello DiGiacomo | Trader's Forum Waypoint [&BBAEAAA=] | Quip/1 | 2389:7 | 
@@ -25,63 +24,63 @@ trip Malchor's Leap
   stop Cathedral of Zephyrs | Tempest Waypoint [&BLACAAA=] | Quip/1 | 2389:12 | Piece of Candy Corn (at least 5)
 trip Bloodtide Coast
   stop Admiral Taidha Covington | Laughing Gull Waypoint [&BKgBAAA=] | Quip/1 | 2389:2 | Jar of Harpy Pheromones
-trip Kessex Hills
+trip Fractals of the Mists
   finish Quip/1 | 2389:10 | Get: Mystic Soup
   finish Quip/2 | 2498:0 2498:1 2498:2 2498:3 2498:4 2498:5 2498:6 2498:7 2498:8 2498:9 2498:10 2498:11 2498:12 | Craft: Basic Mithril Pistol Requisition, The Art of Woodworking: Pistol Frame Edition, Balanced Pistol Frame, The Art of Forging: Pistol Barrel Edition, Weighted Pistol Barrel · Get: Desert Magics: Pistol Edition (Requires 1000 Bandit Crests), Jungle Magics: Pistol Edition (Requires 400 Geodes), Old World Magics: Pistol Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Pistol Edition (Requires 100 Karka Shells), Herbal Magics: Pistol Edition (Requires 25 Passion Flowers), Stabilizing Magics: Pistol Edition (Requires 25 Stabilizing Matrices) · Buy: Quip Vol. 2 · Craft, then salvage: Chaos Gun Experiment
   unlock Quip/3
-  stop Slay Gravekeeper Hammon and the fleshreavers | Delanian Waypoint [&BAgAAAA=] | Quip/3 | 2524:32 | 
-trip Brisban Wildlands
-  make Quip/3 | 2524:13 | Buy the recipe and craft: Confetti Pouch
-  stop Skritt King | East End Waypoint [&BGAAAAA=] | Quip/3 | 2524:19 | Confetti Pouch
-trip Black Citadel
-  stop Smodur the Unflinching | Imperator's Waypoint [&BK0DAAA=] | Quip/3 | 2524:15 | Confetti Pouch
-trip Rata Sum
-  stop Arcane Council | Accountancy Waypoint [&BLYEAAA=] | Quip/3 | 2524:18 | Confetti Pouch
-trip Bloodtide Coast
   make Quip/3 | 2524:0 | Buy the recipe and craft: Trickster's Cream Pie
-  stop Amber Great Jungle Wurm | Bogside Camp Waypoint [&BKwBAAA=] | Quip/3 | 2524:4 | Trickster's Cream Pie
-  stop Cobalt Great Jungle Wurm | Jelako Waypoint [&BK8BAAA=] | Quip/3 | 2524:5 | Trickster's Cream Pie
-  stop Crimson Great Jungle Wurm | Mournful Waypoint [&BK0BAAA=] | Quip/3 | 2524:3 | Trickster's Cream Pie
-trip Wayfarer Foothills
-  stop Defend Ulfred while he creates the ice sculpture | Grawlenfjord Waypoint [&BMMDAAA=] | Quip/3 | 2524:29 | 
-trip Lion's Arch
-  stop Captain Ellen Kiel | Commodore's Quarter Waypoint [&BAwEAAA=] | Quip/3 | 2524:20 | Confetti Pouch
-  stop Commodore Lawson Marriner | Sanctum Harbor Waypoint [&BC8EAAA=] | Quip/3 | 2524:23 | Confetti Pouch
-  stop Evon Gnashblade | Trader's Forum Waypoint [&BBAEAAA=] | Quip/3 | 2524:21 | Confetti Pouch
-trip Dry Top
-  stop Legendary Sand Giant | Vine Bridge Waypoint [&BIYHAAA=] | Quip/3 | 2524:9 | Trickster's Cream Pie
-trip Frostgorge Sound
-  stop Claw of Jormag | Watchful Waypoint [&BH0CAAA=] | Quip/3 | 2524:2 | Trickster's Cream Pie
-trip Fractals of the Mists
   stop Uncategorized Fractal | - - | Quip/3 | 2524:11 | Trickster's Cream Pie
   stop Solid Ocean Fractal | - - | Quip/3 | 2524:12 | Trickster's Cream Pie
+trip Divinity's Reach
+  make Quip/3 | 2524:13 | Buy the recipe and craft: Confetti Pouch
+  stop Queen Jennah | Palace Waypoint [&BCkDAAA=] | Quip/3 | 2524:14 | Confetti Pouch
+trip The Silverwastes
+  stop Skritt Burglar | - - | Quip/3 | 2524:31 | 
+trip Fields of Ruin
+  stop Chief Otyugh | Ogre Road Waypoint [&BE8BAAA=] | Quip/3 | 2524:7 | Trickster's Cream Pie
+trip Brisban Wildlands
+  stop Skritt King | East End Waypoint [&BGAAAAA=] | Quip/3 | 2524:19 | Confetti Pouch
+trip Southsun Cove
+  stop Legendary Karka Queen | Camp Karka Waypoint [&BNcGAAA=] | Quip/3 | 2524:6 | Trickster's Cream Pie
+trip Hoelbrak
+  stop Knut Whitebear | Great Lodge Waypoint [&BNUDAAA=] | Quip/3 | 2524:16 | Confetti Pouch
+trip Wayfarer Foothills
+  stop Defend Ulfred while he creates the ice sculpture | Grawlenfjord Waypoint [&BMMDAAA=] | Quip/3 | 2524:29 | 
 trip Snowden Drifts
   stop The Voice of Koda | Exile Waypoint [&BLwAAAA=] | Quip/3 | 2524:22 | Confetti Pouch
 trip Malchor's Leap
   stop Cathedral of Eternal Radiance | Lyssa Waypoint [&BK0CAAA=] | Quip/3 | 2524:25 | Superior Sigil of Mischief
   stop Blighted Arch | Union Waypoint [&BKsCAAA=] | Quip/3 | 2524:27 | Superior Sigil of Mischief
+trip Sparkfly Fen
+  stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | Quip/3 | 2524:1 | Trickster's Cream Pie
+trip Kessex Hills
+  stop Slay Gravekeeper Hammon and the fleshreavers | Delanian Waypoint [&BAgAAAA=] | Quip/3 | 2524:32 | 
 trip The Grove
   stop Avatar of the Tree | Upper Commons Waypoint [&BLoEAAA=] | Quip/3 | 2524:17 | Confetti Pouch
-trip Straits of Devastation
-  stop Elysium Beach | Dire Shoal Waypoint [&BOUGAAA=] | Quip/3 | 2524:26 | Superior Sigil of Mischief
-trip Divinity's Reach
-  stop Queen Jennah | Palace Waypoint [&BCkDAAA=] | Quip/3 | 2524:14 | Confetti Pouch
+trip Black Citadel
+  stop Smodur the Unflinching | Imperator's Waypoint [&BK0DAAA=] | Quip/3 | 2524:15 | Confetti Pouch
 trip Timberline Falls
   stop Champion Fleshreaver | Concordia Waypoint [&BFUCAAA=] | Quip/3 | 2524:30 | 
   stop The Great Oouo | Ogduk Waypoint [&BE0CAAA=] | Quip/3 | 2524:24 | Superior Sigil of Mischief
-trip The Silverwastes
-  stop Skritt Burglar | - - | Quip/3 | 2524:31 | 
+trip Rata Sum
+  stop Arcane Council | Accountancy Waypoint [&BLYEAAA=] | Quip/3 | 2524:18 | Confetti Pouch
+trip Frostgorge Sound
+  stop Claw of Jormag | Watchful Waypoint [&BH0CAAA=] | Quip/3 | 2524:2 | Trickster's Cream Pie
+trip Bloodtide Coast
+  stop Amber Great Jungle Wurm | Bogside Camp Waypoint [&BKwBAAA=] | Quip/3 | 2524:4 | Trickster's Cream Pie
+  stop Cobalt Great Jungle Wurm | Jelako Waypoint [&BK8BAAA=] | Quip/3 | 2524:5 | Trickster's Cream Pie
+  stop Crimson Great Jungle Wurm | Mournful Waypoint [&BK0BAAA=] | Quip/3 | 2524:3 | Trickster's Cream Pie
 trip Cursed Shore
   stop Veteran Risen Giant | Caer Shadowfain Waypoint [&BCEDAAA=] | Quip/3 | 2524:10 | Trickster's Cream Pie
+trip Lion's Arch
+  stop Captain Ellen Kiel | Commodore's Quarter Waypoint [&BAwEAAA=] | Quip/3 | 2524:20 | Confetti Pouch
+  stop Commodore Lawson Marriner | Sanctum Harbor Waypoint [&BC8EAAA=] | Quip/3 | 2524:23 | Confetti Pouch
+  stop Evon Gnashblade | Trader's Forum Waypoint [&BBAEAAA=] | Quip/3 | 2524:21 | Confetti Pouch
 trip Iron Marches
   stop Champion Drakin Cinderspire | Gladefall Waypoint [&BO4BAAA=] | Quip/3 | 2524:8 | Trickster's Cream Pie
   stop Chaos Crystal Cavern | Old Piken Ruins Waypoint [&BOQBAAA=] | Quip/3 | 2524:28 | 
-trip Fields of Ruin
-  stop Chief Otyugh | Ogre Road Waypoint [&BE8BAAA=] | Quip/3 | 2524:7 | Trickster's Cream Pie
-trip Hoelbrak
-  stop Knut Whitebear | Great Lodge Waypoint [&BNUDAAA=] | Quip/3 | 2524:16 | Confetti Pouch
-trip Sparkfly Fen
-  stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | Quip/3 | 2524:1 | Trickster's Cream Pie
-trip Southsun Cove
-  stop Legendary Karka Queen | Camp Karka Waypoint [&BNcGAAA=] | Quip/3 | 2524:6 | Trickster's Cream Pie
+trip Dry Top
+  stop Legendary Sand Giant | Vine Bridge Waypoint [&BIYHAAA=] | Quip/3 | 2524:9 | Trickster's Cream Pie
+trip Straits of Devastation
+  stop Elysium Beach | Dire Shoal Waypoint [&BOUGAAA=] | Quip/3 | 2524:26 | Superior Sigil of Mischief
 end Quip/3 | 2524:33 2524:34 | Buy: Quip Vol. 3 · Craft, then salvage: Perfected Pistol

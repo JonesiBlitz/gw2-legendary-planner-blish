@@ -1,5 +1,5 @@
 {"weapons":["The Juggernaut"],"progress":[],"ticks":[],"runs":60}
-summary weapons=1 stops=57/57 minimum=57 trips=39/35
+summary weapons=1 stops=57/57 minimum=56 trips=39/35
 trip Divinity's Reach
   unlock The Juggernaut/1
   stop Ossan Quarter | Ossan Waypoint [&BC0DAAA=] | The Juggernaut/1 | 2438:15 | 
@@ -11,7 +11,7 @@ trip Plains of Ashford
   stop Victory Cenotaph | Temperus Point Waypoint [&BIMBAAA=] | The Juggernaut/1 | 2438:18 | 
 trip Harathi Hinterlands
   stop Champion Kol Skullsmasher | Barricade Camp Waypoint [&BK0AAAA=] | The Juggernaut/1 | 2438:26 | 
-  stop Fen | Demetra Waypoint [&BKsAAAA=] | The Juggernaut/1 | 2438:29 | 
+  stop Protect Fen as he makes his way into the Bonerattler Caverns | Demetra Waypoint [&BKsAAAA=] | The Juggernaut/1 | 2438:29 | 
 trip Straits of Devastation
   stop Cathedral of Glorious Victory | Glorious Victory Waypoint [&BPoCAAA=] | The Juggernaut/1 | 2438:20 | 
 trip Diessa Plateau
@@ -38,7 +38,7 @@ trip Kessex Hills
 trip Fields of Ruin
   stop Stronghold of Ebonhawke | Hawkgates Waypoint [&BNMAAAA=] | The Juggernaut/1 | 2438:19 | 
 trip Dry Top
-  stop Defeat the legendary giant before the sandstorm dissipates | Vine Bridge Waypoint [&BIYHAAA=] | The Juggernaut/1 | 2438:27 | 
+  stop Legendary Sand Giant | Vine Bridge Waypoint [&BIYHAAA=] | The Juggernaut/1 | 2438:27 | 
 trip Fireheart Rise
   stop Wupwup Chief | Apostate Waypoint [&BB0CAAA=] | The Juggernaut/1 | 2438:1 | 
 trip Caledon Forest
@@ -52,8 +52,8 @@ trip Fractals of the Mists
 trip Blazeridge Steppes
   stop Ponder Serenity Temple | Refuge Sanctum Waypoint [&BAUCAAA=] | The Juggernaut/1 | 2438:5 | 
 trip Cursed Shore
-  stop Keeper Jonez Deadrun | Murdered Dreams Waypoint [&BCIDAAA=] | The Juggernaut/1 | 2438:24 | 
-  stop Defend the Pact interrupter device while it charges to cleanse the temple | Verdance Waypoint [&BBsDAAA=] | The Juggernaut/1 | 2438:23 | 
+  stop Temple of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | The Juggernaut/1 | 2438:24 | 
+  stop Cathedral of Verdance | Verdance Waypoint [&BBsDAAA=] | The Juggernaut/1 | 2438:23 | 
 trip Fireheart Rise
   finish The Juggernaut/2 | 2241:0 2241:1 2241:2 2241:3 2241:4 2241:5 2241:6 2241:7 2241:8 2241:9 2241:10 2241:11 2241:12 2241:13 2241:14 2241:15 | Craft: Basic Mithril Hammer Requisition, The Art of Forging: Hammer Head Edition, Mithril Hammer Head Requisition, Weighted Hammer Head, The Art of Woodworking: Hammer Haft Edition, Elder Hammer Haft Requisition, Balanced Hammer Haft, Superior Hammer Forging Tools · Get: Desert Magics: Hammer Edition, Jungle Magics: Hammer Edition, Old World Magics: Hammer Edition, Ancient Water Magics: Hammer Edition, Herbal Magics: Hammer Edition, Stabilizing Magics: Hammer Edition · Buy: The Juggernaut Vol. 2 · Craft, then salvage: The Colossus Experiment
   unlock The Juggernaut/3
@@ -99,7 +99,7 @@ trip Instances and other places
 trip Bloodtide Coast
   stop Crimson Great Jungle Wurm | Mournful Waypoint [&BK0BAAA=] | The Juggernaut/3 | 2468:23 | Mystic Chromatic Ooze
 trip Cursed Shore
-  stop Risen Priest of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | The Juggernaut/3 | 2468:27 | Mystic Chromatic Ooze
+  stop Temple of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | The Juggernaut/3 | 2468:27 | Mystic Chromatic Ooze
 trip Sparkfly Fen
   stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | The Juggernaut/3 | 2468:26 | Mystic Chromatic Ooze
 end The Juggernaut/3 | 2468:28 2468:30 2468:31 | Get: Aerated Ooze · Buy: The Juggernaut Vol. 3 · Craft, then salvage: Perfected Hammer

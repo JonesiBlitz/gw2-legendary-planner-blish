@@ -38,7 +38,7 @@ trip Timberline Falls
 trip Malchor's Leap
   stop Cathedral of Zephyrs | Tempest Waypoint [&BLACAAA=] | Bolt/1 | 2355:1 | 
 trip Mount Maelstrom
-  stop Dierdre | Crucible of Eternity Waypoint [&BEIFAAA=] | Bolt/1 | 2355:9 | 
+  stop Hidden Garden | Crucible of Eternity Waypoint [&BEIFAAA=] | Bolt/1 | 2355:9 | 
 trip Malchor's Leap
   finish Bolt/2 | 2356:0 2356:1 2356:2 2356:3 2356:4 2356:5 2356:6 2356:7 2356:8 2356:9 2356:10 2356:11 2356:12 | Craft: Basic Mithril Sword Requisition, The Art of Forging: Sword Blade Edition, Weighted Sword Blade, The Art of Forging: Sword Hilt Edition, Balanced Sword Hilt, Superior Sword Forging Tools · Get: Desert Magics: Sword Edition (Requires 1000 Bandit Crests), Jungle Magics: Sword Edition (Requires 400 Geodes), Old World Magics: Sword Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Sword Edition (Requires 100 Karka Shells), Stabilizing Magics: Sword Edition (Requires 25 Stabilizing Matrices) · Buy: Bolt Vol. 2 · Craft, then salvage: Zap Experiment
   unlock Bolt/3
@@ -56,7 +56,7 @@ trip Fractals of the Mists
   stop Captain Mai Trin Boss Fractal | - - | Bolt/3 | 2480:16 | Capacitive Bottle
 trip Gendarran Fields
   stop Aetherblade Striker | Broadhollow Waypoint [&BOEAAAA=] | Bolt/3 | 2480:12 | Capacitive Bottle
-  stop Second Aetherblade Site | Broadhollow Waypoint [&BOEAAAA=] | Bolt/3 | 2480:24 | Charged Quartz Crystal (craft)
+  stop Not So Secret | Broadhollow Waypoint [&BOEAAAA=] | Bolt/3 | 2480:24 | Charged Quartz Crystal (craft)
 trip Mount Maelstrom
   stop Maelstrom's Bile | Maelstrom's Waypoint [&BM0CAAA=] | Bolt/3 | 2480:26 | Charged Quartz Crystal (craft)
   stop Inquest Golem Mark II | Old Sledge Site Waypoint [&BNQCAAA=] | Bolt/3 | 2480:11 | Capacitive Bottle
@@ -72,7 +72,7 @@ trip Instances and other places
   stop Inquest Technician | - - | Bolt/3 | 2480:4 | Capacitive Bottle
   stop Veteran Air Elemental | - - | Bolt/3 | 2480:5 | Capacitive Bottle
 trip Fireheart Rise
-  stop Defeat Vexa and her golem | Vidius Castrum Waypoint [&BBwCAAA=] | Bolt/3 | 2480:8 | Capacitive Bottle
+  stop Vexa's Lab | Vidius Castrum Waypoint [&BBwCAAA=] | Bolt/3 | 2480:8 | Capacitive Bottle
 trip Lion's Arch
   stop Wreckage of the Breachmaker | Claw Island Portage Waypoint [&BA8EAAA=] | Bolt/3 | 2480:20 | Charged Quartz Crystal (craft)
 trip Sparkfly Fen

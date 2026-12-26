@@ -5,98 +5,99 @@ trip Sparkfly Fen
   stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | Nevermore/1 | 2528:5 | 
 trip Bloodtide Coast
   stop Cesseilia | Bogside Camp Waypoint [&BKwBAAA=] | Nevermore/1 | 2528:8 | 
-trip Iron Marches
-  stop Stop Mordrem from spreading corrupted tendrils in the Iron Marches | Village of Scalecatch Waypoint [&BOcBAAA=] | Nevermore/1 | 2528:3 | 
 trip Brisban Wildlands
   stop Recover the Revered Terebinth from the Nightmare Court | Watchful Source Waypoint [&BFwAAAA=] | Nevermore/1 | 2528:2 | 
-trip Mount Maelstrom
-  stop Hidden Garden | Crucible of Eternity Waypoint [&BEIFAAA=] | Nevermore/1 | 2528:0 | 
+trip Iron Marches
+  stop Stop Mordrem from spreading corrupted tendrils in the Iron Marches | Village of Scalecatch Waypoint [&BOcBAAA=] | Nevermore/1 | 2528:3 | 
 trip Dragon's Stand
   stop Advancing on the Blighting Towers | Dragon's Domain Central Waypoint [&BJcIAAA=] | Nevermore/1 | 2528:13 | 
+trip Metrica Province
+  stop Fire Elemental | Muridian Waypoint [&BEcAAAA=] | Nevermore/1 | 2528:4 | 
 trip Caledon Forest
   stop Arias | Astorea Waypoint [&BDQBAAA=] | Nevermore/1 | 2528:7 | 
   stop Great Jungle Wurm | Twilight Arbor Waypoint [&BEEFAAA=] | Nevermore/1 | 2528:9 | 
-trip Metrica Province
-  stop Fire Elemental | Muridian Waypoint [&BEcAAAA=] | Nevermore/1 | 2528:4 | 
 trip Verdant Brink
   stop Plant bombs to destroy the Blighting Tree | Mellaggan's Valor Waypoint [&BNUHAAA=] | Nevermore/1 | 2528:12 | 
+trip Mount Maelstrom
+  stop Hidden Garden | Crucible of Eternity Waypoint [&BEIFAAA=] | Nevermore/1 | 2528:0 | 
 trip Tangled Depths
   stop Join the ogres in defeating the Mordrem | Ogre Camp Waypoint [&BMwHAAA=] | Nevermore/1 | 2528:10 | 
-trip Fractals of the Mists
-  stop Swampland Fractal | - - | Nevermore/1 | 2528:1 | 
-trip Queensdale
-  stop Veteran Oakheart | Phinney Waypoint [&BPMAAAA=] | Nevermore/1 | 2528:6 | 
 trip Auric Basin
   stop Legendary Vinetooth Prime | Eastwatch Waypoint [&BGwIAAA=] | Nevermore/1 | 2528:11 | 
-trip Gendarran Fields
+trip Queensdale
+  stop Veteran Oakheart | Phinney Waypoint [&BPMAAAA=] | Nevermore/1 | 2528:6 | 
+trip Fractals of the Mists
+  stop Swampland Fractal | - - | Nevermore/1 | 2528:1 | 
+trip Diessa Plateau
   finish Nevermore/2 | 2288:0 2288:1 2288:2 2288:3 2288:4 2288:5 2288:6 2288:7 2288:8 2288:9 2288:10 2288:11 2288:12 2288:13 | Craft: Basic Staff Requisition, The Art of Woodworking: Staff Head Edition Vol. 2, Imbued Staff Head, The Art of Woodworking: Staff Shaft Edition Vol. 2, Runed Staff Shaft, Precise Staff Woodworking Tools · Get: Desert Magics: Staff Edition Vol. 2 (Requires 1000 Bandit Crests), Jungle Magics: Staff Edition Vol. 2 (Requires 400 Geodes), Old World Magics: Staff Edition Vol. 2 (Requires 100 Obsidian Shards), Ancient Water Magics: Staff Edition Vol. 2 (Requires 100 Karka Shells), Herbal Magics: Staff Edition Vol. 2 (Requires 25 Passion Flowers), Stabilizing Magics: Staff Edition Vol. 2 (Requires 25 Stabilizing Matrices) · Buy: Nevermore Vol. 2 · Craft, then salvage: Ravenswood Branch
   unlock Nevermore/3
   make Nevermore/3 | 2336:0 2336:1 | Buy the recipe and craft: Subtle Spyglass, Spirit Containment Unit
-  stop Ascalon Settlement | Ascalon Settlement Waypoint [&BI8BAAA=] | Nevermore/3 | 2336:11 | Subtle Spyglass, Spirit Containment Unit
-trip Blazeridge Steppes
-  stop Wreckage of Serenity | Kinar Fort Waypoint [&BFADAAA=] | Nevermore/3 | 2336:22 | Subtle Spyglass, Spirit Containment Unit
-trip The Silverwastes
-  stop Mordrem Vinewrath | Drydock Grotto Waypoint [&BLoHAAA=] | Nevermore/3 | 2336:30 | Subtle Spyglass, Spirit Containment Unit
-trip Diessa Plateau
   stop Grendich Ruins | Blasted Moors Waypoint [&BNoAAAA=] | Nevermore/3 | 2336:20 | Subtle Spyglass, Spirit Containment Unit
   stop Old Grendich Aqueduct | Blasted Moors Waypoint [&BNoAAAA=] | Nevermore/3 | 2336:21 | Subtle Spyglass, Spirit Containment Unit
   stop The Breached Wall | Breached Wall Waypoint [&BGEBAAA=] | Nevermore/3 | 2336:19 | Subtle Spyglass, Spirit Containment Unit
   stop Old Holtimm Abbey | Sanctum Waypoint [&BMUDAAA=] | Nevermore/3 | 2336:15 | Subtle Spyglass, Spirit Containment Unit
 trip Iron Marches
-  stop Bria | Hellion Waypoint [&BOYBAAA=] | Nevermore/3 | 2336:6 | Subtle Spyglass, Spirit Containment Unit
+  stop Defeat Bria to rescue the captured cubs | Hellion Waypoint [&BOYBAAA=] | Nevermore/3 | 2336:6 | Subtle Spyglass, Spirit Containment Unit
+trip The Silverwastes
+  stop Mordrem Vinewrath | Drydock Grotto Waypoint [&BLoHAAA=] | Nevermore/3 | 2336:30 | Subtle Spyglass, Spirit Containment Unit
 trip Lion's Arch
   stop Field of the Fallen | Western Ward Waypoint [&BC4EAAA=] | Nevermore/3 | 2336:24 | Subtle Spyglass, Spirit Containment Unit
+trip Gendarran Fields
+  stop Ascalon Settlement | Ascalon Settlement Waypoint [&BI8BAAA=] | Nevermore/3 | 2336:11 | Subtle Spyglass, Spirit Containment Unit
+trip Blazeridge Steppes
+  stop Wreckage of Serenity | Kinar Fort Waypoint [&BFADAAA=] | Nevermore/3 | 2336:22 | Subtle Spyglass, Spirit Containment Unit
+trip Metrica Province
+  stop Fire Elemental | Muridian Waypoint [&BEcAAAA=] | Nevermore/3 | 2336:14 | Subtle Spyglass, Spirit Containment Unit
 trip Auric Basin
   stop Champion Avatar of Balthazar | Southwatch Waypoint [&BAIIAAA=] | Nevermore/3 | 2336:25 | Subtle Spyglass, Spirit Containment Unit
   stop Morwood Wilds | Southwatch Waypoint [&BAIIAAA=] | Nevermore/3 | 2336:28 | Subtle Spyglass, Spirit Containment Unit
   stop Masks of the Fallen | Westwatch Waypoint [&BAYIAAA=] | Nevermore/3 | 2336:27 | Subtle Spyglass, Spirit Containment Unit
-trip Fireheart Rise
-  stop Rebel's Seclusion | Breaktooth's Waypoint [&BBoCAAA=] | Nevermore/3 | 2336:4 | Subtle Spyglass, Spirit Containment Unit
+trip Mount Maelstrom
+  stop Valley of Gwaun | Bard's Waypoint [&BMwCAAA=] | Nevermore/3 | 2336:12 | Subtle Spyglass, Spirit Containment Unit
 trip Plains of Ashford
   stop Foefire's Heart | Ascalon City Waypoint [&BIcBAAA=] | Nevermore/3 | 2336:17 | Subtle Spyglass, Spirit Containment Unit
   stop Decimus Stones | Guardpoint Decimus Waypoint [&BJgDAAA=] | Nevermore/3 | 2336:16 | Subtle Spyglass, Spirit Containment Unit
   stop Alfa | Spirit Hunter Camp Waypoint [&BJkDAAA=] | Nevermore/3 | 2336:5 | Subtle Spyglass, Spirit Containment Unit
   stop Human's Lament | Watchcrag Tower Waypoint [&BIgBAAA=] | Nevermore/3 | 2336:18 | Subtle Spyglass, Spirit Containment Unit
-trip Metrica Province
-  stop Fire Elemental | Muridian Waypoint [&BEcAAAA=] | Nevermore/3 | 2336:14 | Subtle Spyglass, Spirit Containment Unit
+trip Verdant Brink
+  stop Creeping Crevasse | Shipwreck Peak Waypoint [&BN4HAAA=] | Nevermore/3 | 2336:29 | Subtle Spyglass, Spirit Containment Unit
 trip Fractals of the Mists
   stop Urban Battleground Fractal | - - | Nevermore/3 | 2336:7 | Subtle Spyglass, Spirit Containment Unit
   stop Cliffside Fractal | - - | Nevermore/3 | 2336:8 | Subtle Spyglass, Spirit Containment Unit
   stop Solid Ocean Fractal | - - | Nevermore/3 | 2336:9 | Subtle Spyglass, Spirit Containment Unit
-trip Verdant Brink
-  stop Creeping Crevasse | Shipwreck Peak Waypoint [&BN4HAAA=] | Nevermore/3 | 2336:29 | Subtle Spyglass, Spirit Containment Unit
+trip Snowden Drifts
+  stop Owl Lodge | Owl Waypoint [&BMEAAAA=] | Nevermore/3 | 2336:23 | Subtle Spyglass, Spirit Containment Unit
+trip Fireheart Rise
+  stop Rebel's Seclusion | Breaktooth's Waypoint [&BBoCAAA=] | Nevermore/3 | 2336:4 | Subtle Spyglass, Spirit Containment Unit
 trip Lornar's Pass
   stop Grenth's Door | False River Waypoint [&BDEHAAA=] | Nevermore/3 | 2336:10 | Subtle Spyglass, Spirit Containment Unit
   stop Ravenbeak Shrine | Mistriven Waypoint [&BJkBAAA=] | Nevermore/3 | 2336:31 | Subtle Spyglass, Spirit Containment Unit
-trip Mount Maelstrom
-  stop Valley of Gwaun | Bard's Waypoint [&BMwCAAA=] | Nevermore/3 | 2336:12 | Subtle Spyglass, Spirit Containment Unit
 trip Tangled Depths
   stop Ley-Line Confluence | Ley-Line Confluence Waypoint [&BPUHAAA=] | Nevermore/3 | 2336:26 | Subtle Spyglass, Spirit Containment Unit
-trip Snowden Drifts
-  stop Owl Lodge | Owl Waypoint [&BMEAAAA=] | Nevermore/3 | 2336:23 | Subtle Spyglass, Spirit Containment Unit
 trip Caledon Forest
   stop Tears of Itlaocol | Falias Thorp Waypoint [&BD4BAAA=] | Nevermore/3 | 2336:3 | Subtle Spyglass, Spirit Containment Unit
-trip Wayfarer Foothills
-  stop Raven | Zelechor Hot Springs Waypoint [&BHcBAAA=] | Nevermore/3 | 2336:2 | Subtle Spyglass, Spirit Containment Unit
 trip Queensdale
   stop Shadow Behemoth | Swamplost Haven Waypoint [&BPcAAAA=] | Nevermore/3 | 2336:13 | Subtle Spyglass, Spirit Containment Unit
+trip Wayfarer Foothills
+  stop Shaman's Rookery | Zelechor Hot Springs Waypoint [&BHcBAAA=] | Nevermore/3 | 2336:2 | Subtle Spyglass, Spirit Containment Unit
 trip Fractals of the Mists
   finish Nevermore/3 | 2336:32 2336:33 | Buy: Nevermore Vol. 3 · Craft, then salvage: Ravenswood Staff
   unlock Nevermore/4
-  stop Urban Battleground Fractal | - - | Nevermore/4 | 2550:34 | Red Iris Flower
   stop Snowblind Fractal | - - | Nevermore/4 | 2550:36 | 
   stop Volcanic Fractal | - - | Nevermore/4 | 2550:38 | 
   stop Underground Facility Fractal | - - | Nevermore/4 | 2550:40 | 
   stop Cliffside Fractal | - - | Nevermore/4 | 2550:42 | 
-trip Brisban Wildlands
-  stop Draw out and destroy the Demagogue's spirit | Triforge Point Waypoint [&BGQAAAA=] | Nevermore/4 | 2550:58 | 
+  stop Urban Battleground Fractal | - - | Nevermore/4 | 2550:red-iris-flower | 
 trip Fireheart Rise
   stop Apostate Wastes | Apostate Waypoint [&BB0CAAA=] | Nevermore/4 | 2550:37 | Ancient Grawl Relic
-trip Metrica Province
-  stop Blopp | Loch Waypoint [&BK8EAAA=] | Nevermore/4 | 2550:45 | 
 trip Plains of Ashford
   stop Siegemaster Lormar | Ascalon City Waypoint [&BIcBAAA=] | Nevermore/4 | 2550:56 | 
+  stop The Viewing Hill | Ascalonian Catacombs Waypoint [&BIYBAAA=] | Nevermore/4 | 2550:34 | Red Iris Flower
   stop Battle in the Vault | Temperus Point Waypoint [&BIMBAAA=] | Nevermore/4 | 2550:57 | 
+trip Metrica Province
+  stop Blopp | Loch Waypoint [&BK8EAAA=] | Nevermore/4 | 2550:45 | 
+trip Brisban Wildlands
+  stop Champion Demagogue | Triforge Point Waypoint [&BGQAAAA=] | Nevermore/4 | 2550:58 | 
 trip Kessex Hills
   stop Veteran Spider Queen | Darkwound Waypoint [&BBEAAAA=] | Nevermore/4 | 2550:10 | 
 trip Wayfarer Foothills
@@ -108,12 +109,14 @@ trip Wayfarer Foothills
   stop Answer riddles posed by Raven's statues | Hero's Moot Waypoint [&BHMBAAA=] | Nevermore/4 | 2550:50 | 
 trip Cursed Shore
   stop The Artesian Waters | Shelter's Gate Waypoint [&BBwDAAA=] | Nevermore/4 | 2550:5 | Raven Egg
+trip Tangled Depths
+  stop The Ley-Line Run | Ogre Camp Waypoint [&BMwHAAA=] | Nevermore/4 | 2550:59 | 
+  stop Tranquil Refuge | Ogre Camp Waypoint [&BMwHAAA=] | Nevermore/4 | 2550:6 | Raven Egg
 trip Caledon Forest
   stop Use repellant to protect the sylvan hounds from spiders | Sleive's Waypoint [&BP4FAAA=] | Nevermore/4 | 2550:46 | 
   stop Packmaster Danador | Sleive's Waypoint [&BP4FAAA=] | Nevermore/4 | 2550:47 | 
-trip Tangled Depths
-  stop Embody Ley-Line Energy | - - | Nevermore/4 | 2550:59 | 
-  stop Tranquil Refuge | Ogre Camp Waypoint [&BMwHAAA=] | Nevermore/4 | 2550:6 | Raven Egg
+trip Dredgehaunt Cliffs
+  stop Raven's Wing Shrine | Wide Expanse Waypoint [&BF8CAAA=] | Nevermore/4 | 2550:3 | Raven Egg
 trip Queensdale
   stop Herd the pygmy moas into the pen | Krytan Waypoint [&BPgAAAA=] | Nevermore/4 | 2550:55 | 
   stop Cassie | Orchard Waypoint [&BEQDAAA=] | Nevermore/4 | 2550:49 | 
@@ -125,35 +128,32 @@ trip Lornar's Pass
   stop Ravenbeak Shrine | Mistriven Waypoint [&BJkBAAA=] | Nevermore/4 | 2550:2 | Raven Egg
 trip Snowden Drifts
   stop Protect the owl spirits from Jormag's minions | Owl Waypoint [&BMEAAAA=] | Nevermore/4 | 2550:51 2550:52 | 
-  stop Vilnia Shadowsong | Scholar's Cleft Waypoint [&BLcAAAA=] | Nevermore/4 | 2550:32 | 
-trip Southsun Cove
-  stop Legendary Karka Queen | Camp Karka Waypoint [&BNcGAAA=] | Nevermore/4 | 2550:8 | Raven Egg
-trip Dredgehaunt Cliffs
-  stop Raven's Wing Shrine | Wide Expanse Waypoint [&BF8CAAA=] | Nevermore/4 | 2550:3 | Raven Egg
 trip Dragon's Stand
   stop Broken Altar | Northern Forward Camp Waypoint [&BFIIAAA=] | Nevermore/4 | 2550:7 | Raven Egg
+trip Southsun Cove
+  stop Legendary Karka Queen | Camp Karka Waypoint [&BNcGAAA=] | Nevermore/4 | 2550:8 | Raven Egg
 trip Mount Maelstrom
   make Nevermore/4 | 2550:9 2550:11 | Buy the recipe and craft: Incubation Box, Warming Stone
   stop Megadestroyer | Maelstrom's Waypoint [&BM0CAAA=] | Nevermore/4 | 2550:12 | Incubation Box, Spider Silk Insulation, Warming Stone, Raven Egg
-trip Verdant Brink
-  stop Outpost: Pale Reaver Rally | Shrouded Ruins Waypoint [&BAEIAAA=] | Nevermore/4 | 2550:21 | Raven Chick
 trip Tangled Depths
   stop Arboreal Overlook | Ogre Camp Waypoint [&BMwHAAA=] | Nevermore/4 | 2550:22 | Raven Chick
-trip Southsun Cove
-  stop Feed Passion to Your Raven Chick | - - | Nevermore/4 | 2550:27 | Passion Fruit, Raven Chick
 trip Caledon Forest
   stop Termite Larva | Astorea Waypoint [&BDQBAAA=] | Nevermore/4 | 2550:28 | Raven Chick
+trip Instances and other places
+  stop Plains Wurm | - - | Nevermore/4 | 2550:15 | Plains Wurm Meat, Raven Chick
 trip Auric Basin
   stop Sage Salim | Forgotten City Waypoint [&BMYHAAA=] | Nevermore/4 | 2550:41 | Ancient Cultists Texts
   stop Highest Gear | Southwatch Waypoint [&BAIIAAA=] | Nevermore/4 | 2550:20 | Raven Chick
+trip Southsun Cove
+  stop Feed Passion to Your Raven Chick | - - | Nevermore/4 | 2550:27 | Passion Fruit, Raven Chick
 trip Dragon's Stand
   stop Mordremoth | Dragon's Domain Southern Waypoint [&BFcIAAA=] | Nevermore/4 | 2550:23 | Raven Chick
+trip Verdant Brink
+  stop Outpost: Pale Reaver Rally | Shrouded Ruins Waypoint [&BAEIAAA=] | Nevermore/4 | 2550:21 | Raven Chick
 trip Queensdale
   stop Fisherman Will | Beetletun Waypoint [&BPoAAAA=] | Nevermore/4 | 2550:25 | Salmon Roe (buy)
   stop Fisher Travis | Fields Waypoint [&BPAAAAA=] | Nevermore/4 | 2550:13 | Herring (buy), Raven Chick
   stop Luminescent Grub | Vale Waypoint [&BPQAAAA=] | Nevermore/4 | 2550:16 | Luminescent Grub Meat, Raven Chick
-trip Instances and other places
-  stop Plains Wurm | - - | Nevermore/4 | 2550:15 | Plains Wurm Meat, Raven Chick
 trip Hoelbrak
   make Nevermore/4 | 2550:14 2550:17 2550:18 2550:19 2550:24 2550:26 | Get: Feed Clams to Your Raven Chick, Feed Prickly Pear to Your Raven Chick, Feed Fish Steak to Your Raven Chick, Feed Mushroom Caps to Your Raven Chick · Buy the recipe and craft: Bird House, Nesting Materials
   stop Raven Lodge | Raven Waypoint [&BIgDAAA=] | Nevermore/4 | 2550:60 | 
@@ -163,5 +163,5 @@ trip Dredgehaunt Cliffs
 trip Wayfarer Foothills
   stop Heart of the Raven (return) | Hero's Moot Waypoint [&BHMBAAA=] | Nevermore/4 | 2550:33 | Primed Raven, Bring the Red Iris Flower to Rest, Bring the Ancient Svanir Relic to Rest, Bring the Ancient Grawl Relic to Rest, Bring the Ancient Dwarven Texts to Rest, Bring the Ancient Cultists Texts to Rest, Bring the Phantom Residue to Rest, Friend of the Lake, Friend of the Hounds, Friend of the Pups, Friend of Rabbits, Friend of the Moa Ranch, Friend of Raven, Friend of the Owls, Friend of the Owl Spirit, Friend of the Drakes, Friend of Bear, Friend of the Moas, Power over the Siegemaster, Power over Barradin, Power over the Demagogue, Embody Ley-Line Energy, Bow to Raven
 trip Snowden Drifts
-  stop Darkhoof Heights | Scholar's Cleft Waypoint [&BLcAAAA=] | Nevermore/4 | 2550:31 | Vision Crystal (craft), Tamed Spirit, Primed Raven
+  stop Darkhoof Heights | Scholar's Cleft Waypoint [&BLcAAAA=] | Nevermore/4 | 2550:31 2550:32 | Vision Crystal (craft), Tamed Spirit, Primed Raven
 end Nevermore/4 | 2550:61 2550:62 | Buy: Nevermore Vol. 4 · Craft: The Raven Staff

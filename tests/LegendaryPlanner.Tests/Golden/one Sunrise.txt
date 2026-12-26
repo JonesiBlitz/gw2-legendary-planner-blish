@@ -1,10 +1,10 @@
 {"weapons":["Sunrise"],"progress":[],"ticks":[],"runs":60}
-summary weapons=1 stops=48/48 minimum=48 trips=36/35
+summary weapons=1 stops=48/48 minimum=48 trips=35/34
 trip Caledon Forest
   unlock Sunrise/1
   stop Soggorsort | Hamlet of Annwen Waypoint [&BD8BAAA=] | Sunrise/1 | 2253:4 | 
 trip Blazeridge Steppes
-  stop The Steeleye Span | Steeleye Waypoint [&BPoBAAA=] | Sunrise/1 | 2253:10 | 
+  stop Steeleye Span | Steeleye Waypoint [&BPoBAAA=] | Sunrise/1 | 2253:10 | 
 trip Southsun Cove
   stop Legendary Karka Queen | Camp Karka Waypoint [&BNcGAAA=] | Sunrise/1 | 2253:14 | 
 trip Sparkfly Fen
@@ -33,59 +33,58 @@ trip Sparkfly Fen
   finish Sunrise/2 | 2278:0 2278:1 2278:2 2278:3 2278:4 2278:5 2278:6 2278:7 2278:8 2278:9 2278:10 2278:11 2278:12 2278:13 2278:14 2278:15 | Craft: Basic Mithril Daysword Requisition, The Art of Forging: Daysword Blade Edition, Mithril Daysword Blade Requisition, Weighted Daysword Blade, The Art of Forging: Daysword Hilt Edition, Mithril Daysword Hilt Requisition, Balanced Daysword Hilt, Superior Daysword Forging Tools · Get: Desert Magics: Daysword Edition (Requires 1000 Bandit Crests), Jungle Magics: Daysword Edition (Requires 400 Geodes), Old World Magics: Daysword Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Daysword Edition (Requires 100 Karka Shells), Herbal Magics: Daysword Edition (Requires 25 Passion Flowers), Stabilizing Magics: Daysword Edition (Requires 25 Stabilizing Matrices) · Buy: Sunrise Vol. 2 · Craft, then salvage: Dawn Experiment
   unlock Sunrise/3
   stop Cuadinti | Zintl Holy Grounds Waypoint [&BMgBAAA=] | Sunrise/3 | 2630:sun-bead | 
-trip Southsun Cove
+trip Frostgorge Sound
   make Sunrise/3 | 2630:0 | Craft: Illuminator
-  stop Skipping Stones | Lion Point Waypoint [&BNAGAAA=] | Sunrise/3 | 2630:20 | Illuminator
-trip Plains of Ashford
-  stop Loreclaw Expanse | Loreclaw Waypoint [&BMcDAAA=] | Sunrise/3 | 2630:23 | Illuminator
-trip Instances and other places
-  stop Captain Mai Trin | - - | Sunrise/3 | 2630:9 | Illuminator
+  stop Krok's Ruin | Groznev Waypoint [&BHkCAAA=] | Sunrise/3 | 2630:22 | Illuminator
+trip Mount Maelstrom
+  stop Hidden Garden | Crucible of Eternity Waypoint [&BEIFAAA=] | Sunrise/3 | 2630:1 | Illuminator
+  stop Unguent Den | Gauntlet Waypoint [&BNMCAAA=] | Sunrise/3 | 2630:26 | Illuminator
+trip Kessex Hills
+  stop The Collapsed Observatory | Cereboth Waypoint [&BBIAAAA=] | Sunrise/3 | 2630:13 | Illuminator
+trip Straits of Devastation
+  stop Lightfoot Passage | Fort Trinity Waypoint [&BO4CAAA=] | Sunrise/3 | 2630:25 | Illuminator
 trip Brisban Wildlands
   stop Aurora's Remains | Triforge Point Waypoint [&BGQAAAA=] | Sunrise/3 | 2630:29 | Illuminator
 trip Lornar's Pass
   stop Griffonrook Run | False Lake Waypoint [&BOgAAAA=] | Sunrise/3 | 2630:17 | Illuminator
-trip Fields of Ruin
-  stop Branded Mine | Tenaebron Waypoint [&BNcAAAA=] | Sunrise/3 | 2630:10 | Illuminator
-trip Mount Maelstrom
-  stop Hidden Garden | Crucible of Eternity Waypoint [&BEIFAAA=] | Sunrise/3 | 2630:1 | Illuminator
-  stop Unguent Den | Gauntlet Waypoint [&BNMCAAA=] | Sunrise/3 | 2630:26 | Illuminator
-trip Cursed Shore
-  stop The Wreck of the Golden Vanity | Meddler's Waypoint [&BB4DAAA=] | Sunrise/3 | 2630:5 | Illuminator
-trip Straits of Devastation
-  stop Lightfoot Passage | Fort Trinity Waypoint [&BO4CAAA=] | Sunrise/3 | 2630:25 | Illuminator
-trip Kessex Hills
-  stop The Collapsed Observatory | Cereboth Waypoint [&BBIAAAA=] | Sunrise/3 | 2630:13 | Illuminator
-trip Frostgorge Sound
-  stop Krok's Ruin | Groznev Waypoint [&BHkCAAA=] | Sunrise/3 | 2630:22 | Illuminator
-trip Malchor's Leap
-  stop Statue of Dwayna | Tempest Waypoint [&BLACAAA=] | Sunrise/3 | 2630:18 | Illuminator
-  stop Pyrite Peninsula | Waste Hollows Waypoint [&BKgCAAA=] | Sunrise/3 | 2630:4 | Illuminator
+trip Queensdale
+  stop Demongrub Pits | Godslost Waypoint [&BPwAAAA=] | Sunrise/3 | 2630:12 | Illuminator
+trip Southsun Cove
+  stop Skipping Stones | Lion Point Waypoint [&BNAGAAA=] | Sunrise/3 | 2630:20 | Illuminator
 trip Lion's Arch
   stop Phoenix Roost | Claw Island Portage Waypoint [&BA8EAAA=] | Sunrise/3 | 2630:3 | Illuminator
-trip The Grove
-  stop The House of Aife | Ronan's Waypoint [&BLwEAAA=] | Sunrise/3 | 2630:19 | Illuminator
-trip Metrica Province
-  stop Luminates Plant | Hexane Regrade Waypoint [&BEUAAAA=] | Sunrise/3 | 2630:28 | Illuminator
-  stop Veteran Crazy Inquest Researcher | Jeztar Falls Waypoint [&BEEAAAA=] | Sunrise/3 | 2630:27 | Illuminator
-  stop Thaumanova Reactor | Muridian Waypoint [&BEcAAAA=] | Sunrise/3 | 2630:30 | Illuminator, Matrix Cube Key
 trip Fractals of the Mists
   stop Cliffside Fractal | - - | Sunrise/3 | 2630:2 | Illuminator
   stop Aquatic Ruins Fractal | - - | Sunrise/3 | 2630:6 | Illuminator
   stop Thaumanova Reactor Fractal | - - | Sunrise/3 | 2630:7 | Illuminator
   stop Underground Facility Fractal | - - | Sunrise/3 | 2630:8 | Illuminator
+  stop Captain Mai Trin Boss Fractal | - - | Sunrise/3 | 2630:9 | Illuminator
   stop Aetherblade Fractal | - - | Sunrise/3 | 2630:32 | Illuminator
-trip Queensdale
-  stop Demongrub Pits | Godslost Waypoint [&BPwAAAA=] | Sunrise/3 | 2630:12 | Illuminator
+trip Fields of Ruin
+  stop Branded Mine | Tenaebron Waypoint [&BNcAAAA=] | Sunrise/3 | 2630:10 | Illuminator
+trip Sparkfly Fen
+  stop Veteran Captain Ferrine | Fort Cadence Waypoint [&BMUBAAA=] | Sunrise/3 | 2630:24 | Illuminator
 trip Harathi Hinterlands
   stop Ruins of Holy Demetra | Demetra Waypoint [&BKsAAAA=] | Sunrise/3 | 2630:21 | Illuminator
   stop Fawcett's Bounty | Seraph's Landing Waypoint [&BKcAAAA=] | Sunrise/3 | 2630:14 | Illuminator
-trip Gendarran Fields
-  stop Second Aetherblade Site | Broadhollow Waypoint [&BOEAAAA=] | Sunrise/3 | 2630:15 | Illuminator
-  stop Janusian Caves | Junction Haven Waypoint [&BO0AAAA=] | Sunrise/3 | 2630:31 | Illuminator
-trip Iron Marches
-  stop Chaos Crystal Cavern | Old Piken Ruins Waypoint [&BOQBAAA=] | Sunrise/3 | 2630:11 | Illuminator
+trip Cursed Shore
+  stop The Wreck of the Golden Vanity | Meddler's Waypoint [&BB4DAAA=] | Sunrise/3 | 2630:5 | Illuminator
 trip Dry Top
   stop Cavern of the Shining Lights | Repair Station Waypoint [&BJcHAAA=] | Sunrise/3 | 2630:16 | Illuminator
-trip Sparkfly Fen
-  stop Veteran Captain Ferrine | Fort Cadence Waypoint [&BMUBAAA=] | Sunrise/3 | 2630:24 | Illuminator
+trip Plains of Ashford
+  stop Loreclaw Expanse | Loreclaw Waypoint [&BMcDAAA=] | Sunrise/3 | 2630:23 | Illuminator
+trip The Grove
+  stop The House of Aife | Ronan's Waypoint [&BLwEAAA=] | Sunrise/3 | 2630:19 | Illuminator
+trip Metrica Province
+  stop Luminates Plant | Hexane Regrade Waypoint [&BEUAAAA=] | Sunrise/3 | 2630:28 | Illuminator
+  stop Veteran Crazy Inquest Researcher | Jeztar Falls Waypoint [&BEEAAAA=] | Sunrise/3 | 2630:27 | Illuminator
+  stop Fire Elemental | Muridian Waypoint [&BEcAAAA=] | Sunrise/3 | 2630:30 | Illuminator, Matrix Cube Key
+trip Malchor's Leap
+  stop Cathedral of Zephyrs | Tempest Waypoint [&BLACAAA=] | Sunrise/3 | 2630:18 | Illuminator
+  stop Pyrite Peninsula | Waste Hollows Waypoint [&BKgCAAA=] | Sunrise/3 | 2630:4 | Illuminator
+trip Iron Marches
+  stop Chaos Crystal Cavern | Old Piken Ruins Waypoint [&BOQBAAA=] | Sunrise/3 | 2630:11 | Illuminator
+trip Gendarran Fields
+  stop Not So Secret | Broadhollow Waypoint [&BOEAAAA=] | Sunrise/3 | 2630:15 | Illuminator
+  stop Janusian Caves | Junction Haven Waypoint [&BO0AAAA=] | Sunrise/3 | 2630:31 | Illuminator
 end Sunrise/3 | 2630:33 2630:34 | Buy: Sunrise Vol. 3 · Craft, then salvage: Perfected Daysword

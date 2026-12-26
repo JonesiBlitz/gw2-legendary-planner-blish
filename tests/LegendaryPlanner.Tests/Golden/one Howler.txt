@@ -69,7 +69,7 @@ trip Mount Maelstrom
 trip Plains of Ashford
   stop Human's Lament | Watchcrag Tower Waypoint [&BIgBAAA=] | Howler/3 | 2260:12 | 
 trip Malchor's Leap
-  stop Statue of Dwayna | Tempest Waypoint [&BLACAAA=] | Howler/3 | 2260:31 | 
+  stop Cathedral of Zephyrs | Tempest Waypoint [&BLACAAA=] | Howler/3 | 2260:31 | 
 trip Brisban Wildlands
   stop Return the arboreal spirit to its husk, and drive away the hylek | Mirkrise Waypoint [&BHYAAAA=] | Howler/3 | 2260:27 | 
   stop Champion Demagogue | Triforge Point Waypoint [&BGQAAAA=] | Howler/3 | 2260:20 | 
@@ -83,7 +83,7 @@ trip Gendarran Fields
   stop Captain Greywind | Lionbridge Waypoint [&BJsDAAA=] | Howler/3 | 2260:21 | 
   stop Anton | Snowblind Waypoint [&BMwDAAA=] | Howler/3 | 2260:26 | 
 trip Lornar's Pass
-  stop Underworld Essence | False River Waypoint [&BDEHAAA=] | Howler/3 | 2260:19 | 
+  stop Grenth's Door | False River Waypoint [&BDEHAAA=] | Howler/3 | 2260:19 | 
   stop Leopardshadow Shrine | Icedevil's Waypoint [&BFEGAAA=] | Howler/3 | 2260:1 | 
   stop Ravenbeak Shrine | Mistriven Waypoint [&BJkBAAA=] | Howler/3 | 2260:0 | 
   stop Wolfpaw Shrine | Vanjir's Stead Waypoint [&BOUAAAA=] | Howler/3 | 2260:3 | 

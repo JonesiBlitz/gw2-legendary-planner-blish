@@ -31,10 +31,10 @@ trip Timberline Falls
 trip Mount Maelstrom
   finish HOPE/2 | 2354:0 2354:1 2354:2 2354:3 2354:4 2354:5 2354:6 2354:7 2354:8 2354:9 2354:10 2354:11 2354:12 2354:13 | Craft: The Art of Woodworking: Pistol Frame Edition Vol. 2, Mechanical Pistol Frame, The Art of Forging: Pistol Barrel Edition Vol. 2, Precise Pistol Barrel, Precise Pistol Forging Tools, Basic Pistol Requisition · Get: Desert Magics: Pistol Edition Vol. 2 (Requires 1000 Bandit Crests), Jungle Magics: Pistol Edition Vol. 2 (Requires 400 Geodes), Old World Magics: Pistol Edition Vol. 2 (Requires 100 Obsidian Shards), Ancient Water Magics: Pistol Edition Vol. 2 (Requires 100 Karka Shells), Herbal Magics: Pistol Edition Vol. 2 (Requires 25 Passion Flowers), Stabilizing Magics: Pistol Edition Vol. 2 (Requires 25 Stabilizing Matrices) · Buy: HOPE Vol. 2 · Craft, then salvage: Research
   unlock HOPE/3
-  stop Toil for the Coil | - - | HOPE/3 | 2556:8 | 
+  stop Champion Infinity Coil Commander | - - | HOPE/3 | 2556:8 | 
   stop Conundrum Cubed | Govoran Waypoint [&BMgCAAA=] | HOPE/3 | 2556:17 | 
   stop Lightbringer Krentch | Irwin Isle Waypoint [&BNICAAA=] | HOPE/3 | 2556:9 | 
-  stop Defeat the Inquest's golem Mark II | Old Sledge Site Waypoint [&BNQCAAA=] | HOPE/3 | 2556:2 | 
+  stop Inquest Golem Mark II | Old Sledge Site Waypoint [&BNQCAAA=] | HOPE/3 | 2556:2 | 
 trip Fractals of the Mists
   stop Uncategorized Fractal | - - | HOPE/3 | 2556:3 | 
   stop Captain Mai Trin Boss Fractal | - - | HOPE/3 | 2556:5 | 
@@ -54,8 +54,8 @@ trip Sparkfly Fen
   stop Hexfoundry Unhinged | Darkweather Waypoint [&BM0BAAA=] | HOPE/3 | 2556:15 | Empty Branded Crystal
 trip Tangled Depths
   stop Ley-Line Mercuric Compound | - - | HOPE/3 | 2556:21 | 
-  stop Ley-Line Crystal Charge | - - | HOPE/3 | 2556:16 | Empty Branded Crystal
   stop Ley Line Node | Ogre Camp Waypoint [&BMwHAAA=] | HOPE/3 | 2556:13 | Empty Branded Crystal
+  stop The Ley-Line Run | Ogre Camp Waypoint [&BMwHAAA=] | HOPE/3 | 2556:16 | Empty Branded Crystal
 trip Iron Marches
   stop Chaos Crystal Cavern | Old Piken Ruins Waypoint [&BOQBAAA=] | HOPE/3 | 2556:14 | Empty Branded Crystal
 trip Sparkfly Fen
@@ -71,7 +71,7 @@ trip Rata Sum
 trip Mount Maelstrom
   stop Megadestroyer | Maelstrom's Waypoint [&BM0CAAA=] | HOPE/3 | 2556:27 | Synergetic Generator
 trip Metrica Province
-  stop Goemm the Mad | Cuatl Waypoint [&BLIEAAA=] | HOPE/3 | 2556:25 | Synergetic Generator
+  stop Goemm's Lab | Cuatl Waypoint [&BLIEAAA=] | HOPE/3 | 2556:25 | Synergetic Generator
 trip Sparkfly Fen
   stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | HOPE/3 | 2556:24 | Synergetic Generator
 trip Dry Top
@@ -90,13 +90,13 @@ trip Divinity's Reach
 trip Caledon Forest
   stop Spekks's Laboratory | Gleaner's Cove Waypoint [&BDcBAAA=] | HOPE/4 | 2250:18 | 
 trip Dredgehaunt Cliffs
-  stop Veteran Fleshgrazer | Nottowr Fault Waypoint [&BGACAAA=] | HOPE/4 | 2250:4 | Dwarven Spell Trap
+  stop Forsaken Halls | Nottowr Fault Waypoint [&BGACAAA=] | HOPE/4 | 2250:4 | Dwarven Spell Trap
 trip Fractals of the Mists
   stop Urban Battleground Fractal | - - | HOPE/4 | 2250:19 | Crystallized Magic
 trip Southsun Cove
   stop Legendary Karka Queen | Camp Karka Waypoint [&BNcGAAA=] | HOPE/4 | 2250:3 | Dwarven Spell Trap
 trip Blazeridge Steppes
-  stop Wark | Brokentooth Maw Waypoint [&BAICAAA=] | HOPE/4 | 2250:25 | 
+  stop Rescue Wark from the infatuated harpy matriarch | Brokentooth Maw Waypoint [&BAICAAA=] | HOPE/4 | 2250:25 | 
   stop Veteran Branded Spark | Kindling Waypoint [&BAMCAAA=] | HOPE/4 | 2250:11 | Pure Crystalline Phial
 trip Frostgorge Sound
   stop Champion Icebrood Quaggan | Slough of Despond Waypoint [&BHwCAAA=] | HOPE/4 | 2250:12 | Pure Crystalline Phial
@@ -120,7 +120,7 @@ trip Fireheart Rise
   stop Champion Canyon Spider Queen | Keeper's Waypoint [&BCYCAAA=] | HOPE/4 | 2250:39 | Spider Venom Extraction Technique
   stop Veteran Fleshreaver | Switchback Waypoint [&BB8CAAA=] | HOPE/4 | 2250:2 | Dwarven Spell Trap
 trip Snowden Drifts
-  stop Vilnia Shadowsong | Scholar's Cleft Waypoint [&BLcAAAA=] | HOPE/4 | 2250:27 | 
+  stop Darkhoof Heights | Scholar's Cleft Waypoint [&BLcAAAA=] | HOPE/4 | 2250:27 | 
 trip Malchor's Leap
   stop Champion Risen Wraith | - - | HOPE/4 | 2250:13 | Pure Crystalline Phial
   stop Kill the Risen knight that stalks the path through the ruins | Doric's Waypoint [&BKcCAAA=] | HOPE/4 | 2250:8 | Soul Battery Fragment
@@ -133,7 +133,7 @@ trip Iron Marches
 trip Fields of Ruin
   stop Kill the giant wasps in the Ebonhawke Delegation | Summit Waypoint [&BNUAAAA=] | HOPE/4 | 2250:32 | Ichor Extraction Technique
 trip Tangled Depths
-  stop King of the Jungle | Ogre Camp Waypoint [&BMwHAAA=] | HOPE/4 | 2250:34 | Ichor Extraction Technique
+  stop Legendary Chak Gerent | Ogre Camp Waypoint [&BMwHAAA=] | HOPE/4 | 2250:34 | Ichor Extraction Technique
   stop G.O.X. 2.0 | Rata Novus Waypoint [&BAMIAAA=] | HOPE/4 | 2250:50 | 
   stop Rata Novus Lane | Rata Novus Waypoint [&BAMIAAA=] | HOPE/4 | 2250:31 | Ichor Extraction Technique
 trip Dragon's Stand

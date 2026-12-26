@@ -67,7 +67,7 @@ trip Diessa Plateau
 trip Cursed Shore
   stop Maklain the Minstrel | Meddler's Waypoint [&BB4DAAA=] | The Minstrel/3 | 2242:9 | 
   stop Buried Archives | Shipwreck Rock Waypoint [&BOQGAAA=] | The Minstrel/3 | 2242:3 | 
-  stop Temple of Melandru | Verdance Waypoint [&BBsDAAA=] | The Minstrel/3 | 2242:4 | 
+  stop Cathedral of Verdance | Verdance Waypoint [&BBsDAAA=] | The Minstrel/3 | 2242:4 | 
   stop Risen High Wizard | Arah Waypoint [&BCADAAA=] | The Minstrel/3 | 2242:11 | Learn the Minstrel's Song
 trip Snowden Drifts
   stop King Jalis's Refuge | Highpass Haven Waypoint [&BLUAAAA=] | The Minstrel/3 | 2242:15 | The Minstrel's Song, Marriner's Horn (buy), Musical Harp (buy), Musical Lute (buy), Musical Verdarach (buy), Unbreakable Choir Bell, Learn the Minstrel's Song

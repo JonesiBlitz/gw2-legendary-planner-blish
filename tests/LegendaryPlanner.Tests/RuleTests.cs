@@ -137,8 +137,8 @@ namespace LegendaryPlanner.Tests {
 
         // Done on two maps, or the note names a map for another reason.
         private static readonly HashSet<string> OtherMapsToo = new() {
-            "Fertilized with Tequatl's Bone Meal", "Fertilized with Megalodon Bone Meal", "Fertilized with Giant Bone Meal", // then to the garden
-            "Bring the Red Iris Flower to Rest", "Love of Shinies", "True Love of the Dwarves", // fetched on one map, brought to another
+            "Love of Shinies", "True Love of the Dwarves", // fetched on one map, brought to another
+            "Watered with Oasis Water", "Watered with Pure Grove Water", "Watered with Ancient Waters of Hope", "Watered with Mineral Water", // the same: the garden is the last stop
             "Hunter's Journal: Entry 2", "Hunter's Journal: Entry 6", "Hunter's Journal: Entry 11", "Naturalist's Journal: Entry 2", // tracks to the next map
             "Notes on Heat Stone Usage", // its recipe
             "Moa Egg Omelet", "Salamander Drake Broodmother Scale", // on several maps
@@ -155,6 +155,56 @@ namespace LegendaryPlanner.Tests {
                 where named.Count > 0 && !named.Contains(area)
                 select $"{step.Name}: the stop is in {area}, the note says {string.Join(", ", named)}";
             Assert.Empty(wrong);
+        }
+
+        [Theory]
+        [InlineData("The Dreamer", "Black Pearl", "Cursed Shore", "Quaggan Love")]
+        [InlineData("The Dreamer", "Shiny Orb", "Cursed Shore", "Love of Shinies")]
+        [InlineData("The Dreamer", "Stein of Ancient Deldrimor Ale", "Dredgehaunt Cliffs", "True Love of the Dwarves")]
+        [InlineData("The Dreamer", "Red Iris Flower", "Fractals of the Mists", "Love of an Ascalonian Girl")]
+        [InlineData("Nevermore", "Red Iris Flower", "Fractals of the Mists", "Bring the Red Iris Flower to Rest")]
+        [InlineData("Incinerator", "Mordrem Thrasher Gas Bladder", "The Silverwastes", "Unstable Miasma")]
+        [InlineData("Kudzu", "Tequatl's Bone Meal", "Sparkfly Fen", "Fertilized with Tequatl's Bone Meal")]
+        [InlineData("Kudzu", "Water Bucket", "Gendarran Fields", "Bucket of Oasis Water")]
+        [InlineData("Kudzu", "Bucket of Oasis Water", "Dry Top", "Watered with Oasis Water")]
+        public void WhatYouHandInIsFetchedOnAnEarlierStop(string weapon, string item, string map, string step) {
+            var plan = Planner.Run(new Progress().Remaining(TestData.Route.Weapons, new[] { weapon }), TestData.Route, 20);
+            var stops = plan.Trips.SelectMany(t => t.Stops.Select(s => (t.Area, Stop: s))).ToList();
+            // In the same stage: Kudzu has a Red Iris Flower in more than one.
+            var user = TestData.Weapon(weapon).Collections.SelectMany(c => c.Steps).Single(s => s.Name == step);
+            var fetch = TestData.Weapon(weapon).Collections.Single(c => c.Steps.Contains(user)).Steps.Single(s => s.Name == item);
+            int fetched = stops.FindIndex(s => s.Stop.Steps.Any(x => x.Step.Key == fetch.Key)), used = stops.FindIndex(s => s.Stop.Steps.Any(x => x.Step.Key == user.Key));
+            Assert.True(fetched >= 0 && fetched < used, $"{item} is fetched at stop {fetched}, used at {used}");
+            Assert.Equal(map, stops[fetched].Area);
+            Assert.Contains(stops[used].Stop.Bring, b => b.Name == item);
+        }
+
+        [Fact]
+        public void AStopToFetchSomethingGoesWithTheStepItIsFor() {
+            var dreamer = TestData.Weapon("The Dreamer").Collections.Single(c => c.Steps.Any(s => s.Name == "Quaggan Love"));
+            var pearl = dreamer.Steps.Single(s => s.Name == "Black Pearl");
+            var love = dreamer.Steps.Single(s => s.Name == "Quaggan Love");
+            Assert.Contains(pearl, new Progress().StepsLeft(dreamer));
+            Assert.DoesNotContain(pearl, new Progress(ticks: new[] { love.Key }).StepsLeft(dreamer));
+            Assert.DoesNotContain(pearl, new Progress(ticks: new[] { pearl.Key }).StepsLeft(dreamer));
+        }
+
+        [Theory]
+        [InlineData("The Flameseeker Prophecies", "The Breachmaker", "Twilight", "Scarlet's Demise")]
+        [InlineData("The Flameseeker Prophecies", "The Breachmaker", "Bolt", "Ley-Line Overcharged Quartz")]
+        [InlineData("The Predator", "Mai Trin Airship Weapons Manual", "HOPE", "Aetherized Capacitor")]
+        [InlineData("Meteorlogicus", "Underworld Dominance", "The Moot", "Dance for Grenth")]
+        [InlineData("HOPE", "Ley-Line Crystal Charge", "Astralaria", "Ley-Line Hub Energy")]
+        public void OnePlaceIsOneStopWhateverItIsCalled(string weapon, string step, string otherWeapon, string otherStep) {
+            string At(string w, string s) => TestData.Weapon(w).Collections.SelectMany(c => c.Steps).Single(x => x.Name == s).Target;
+            Assert.Equal(At(weapon, step), At(otherWeapon, otherStep));
+        }
+
+        [Fact]
+        public void TheBreachmakerIsExaminedForBothWeaponsAtOnce() {
+            var plan = Planner.Run(new Progress().Remaining(TestData.Route.Weapons, new[] { "The Flameseeker Prophecies", "Twilight" }), TestData.Route, 20);
+            var stop = Assert.Single(plan.Trips.SelectMany(t => t.Stops), s => s.Target.Contains("Breachmaker"));
+            Assert.Equal(new[] { "Scarlet's Demise", "The Breachmaker" }, stop.Steps.Select(x => x.Step.Name).OrderBy(n => n));
         }
 
         [Fact]

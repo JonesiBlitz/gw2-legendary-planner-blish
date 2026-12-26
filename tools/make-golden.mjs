@@ -11,15 +11,18 @@ import { fileURLToPath } from "node:url";
 import { Worker, isMainThread, parentPort, workerData } from "node:worker_threads";
 import { addNeeds, nameCrafts } from "./more-needs.mjs";
 import { movePlaces } from "./more-places.mjs";
+import { addStops } from "./more-stops.mjs";
 import { REPO, importCore, readData, websiteFolder } from "./website.mjs";
 
 const folder = isMainThread ? websiteFolder() : workerData.folder;
 const { plan, byAction } = await importCore(folder);
 const data = readData(folder, "legendary-data.js");
 // The same corrections as the module's data, so both planners get the same.
+const notes = readData(folder, "notes-data.js");
+addStops(data, notes);
 addNeeds(data.weapons);
 movePlaces(data);
-nameCrafts(data.weapons, readData(folder, "notes-data.js"));
+nameCrafts(data.weapons, notes);
 
 // What web/legendary.js does before it calls the planner (stepsLeft and remaining).
 function input({ weapons: names, progress, ticks }) {

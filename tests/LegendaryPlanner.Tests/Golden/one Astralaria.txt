@@ -6,7 +6,7 @@ trip Wayfarer Foothills
 trip Snowden Drifts
   stop King Jalis's Refuge | Highpass Haven Waypoint [&BLUAAAA=] | Astralaria/1 | 2571:17 | 
 trip Dredgehaunt Cliffs
-  stop Help Gerrvid search the ruins for treasure | Nottowr Fault Waypoint [&BGACAAA=] | Astralaria/1 | 2571:7 | 
+  stop Forsaken Halls | Nottowr Fault Waypoint [&BGACAAA=] | Astralaria/1 | 2571:7 | 
   stop Tomb of Blackpowder | Steelbrachen Waypoint [&BFsCAAA=] | Astralaria/1 | 2571:8 | 
   stop Heimdahl's Last Stand | Steelbrachen Waypoint [&BFsCAAA=] | Astralaria/1 | 2571:12 | 
   stop Leaning Grade | Toran Hollow Waypoint [&BFwCAAA=] | Astralaria/1 | 2571:10 | 
@@ -37,7 +37,7 @@ trip Fireheart Rise
   stop Champion Flame Legion Effigy | Simurgh Waypoint [&BCUCAAA=] | Astralaria/3 | 2433:9 | Obsidian Magma Container
   stop Vexa's Lab | Vidius Castrum Waypoint [&BBwCAAA=] | Astralaria/3 | 2433:18 | 
 trip Gendarran Fields
-  stop Second Aetherblade Site | Broadhollow Waypoint [&BOEAAAA=] | Astralaria/3 | 2433:14 | 
+  stop Not So Secret | Broadhollow Waypoint [&BOEAAAA=] | Astralaria/3 | 2433:14 | 
 trip Bloodtide Coast
   stop Admiral Taidha Covington | Laughing Gull Waypoint [&BKgBAAA=] | Astralaria/3 | 2433:29 | 
 trip The Silverwastes
@@ -84,10 +84,10 @@ trip Dragon's Stand
   stop Serenity's Cove | Dragon's Domain Northern Waypoint [&BK4IAAA=] | Astralaria/4 | 2268:46 | 
   stop Mordremoth | Dragon's Domain Southern Waypoint [&BFcIAAA=] | Astralaria/4 | 2268:41 | 
 trip Malchor's Leap
-  stop Statue of Dwayna | Tempest Waypoint [&BLACAAA=] | Astralaria/4 | 2268:10 | 
+  stop Cathedral of Zephyrs | Tempest Waypoint [&BLACAAA=] | Astralaria/4 | 2268:10 | 
 trip Tangled Depths
-  stop Ley-Line Hub Energy | - - | Astralaria/4 | 2268:43 | 
   stop Ley-Line Confluence | Ley-Line Confluence Waypoint [&BPUHAAA=] | Astralaria/4 | 2268:44 | 
+  stop The Ley-Line Run | Ogre Camp Waypoint [&BMwHAAA=] | Astralaria/4 | 2268:43 | 
 trip Sparkfly Fen
   stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | Astralaria/4 | 2268:38 | 
 trip Queensdale
