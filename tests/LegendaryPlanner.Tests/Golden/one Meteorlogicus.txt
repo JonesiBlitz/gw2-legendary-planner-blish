@@ -1,27 +1,28 @@
 {"weapons":["Meteorlogicus"],"progress":[],"ticks":[],"runs":60}
-summary weapons=1 stops=40/40 minimum=39 trips=27/27
-trip Instances and other places
+summary weapons=1 stops=41/41 minimum=40 trips=27/27
+trip Queensdale
   unlock Meteorlogicus/1
-  stop Ember | - - | Meteorlogicus/1 | 2441:10 | 
-  stop Air Elemental | - - | Meteorlogicus/1 | 2441:13 | 
+  stop Lady in White | Garrison Waypoint [&BPEAAAA=] | Meteorlogicus/1 | 2441:4 | 
 trip Southsun Cove
   stop Pearl Islet | Pearl Islet Waypoint [&BNUGAAA=] | Meteorlogicus/1 | 2441:7 | 
-trip The Grove
-  stop The House of Aife | Ronan's Waypoint [&BLwEAAA=] | Meteorlogicus/1 | 2441:8 | 
+trip Instances and other places
+  stop Ember | - - | Meteorlogicus/1 | 2441:10 | 
+  stop Air Elemental | - - | Meteorlogicus/1 | 2441:13 | 
 trip Mount Maelstrom
   stop Hidden Garden | Crucible of Eternity Waypoint [&BEIFAAA=] | Meteorlogicus/1 | 2441:3 2441:5 | 
-trip Verdant Brink
-  stop Sandstorm! | Pact Encampment Waypoint [&BAgIAAA=] | Meteorlogicus/1 | 2441:1 | 
+trip The Grove
+  stop The House of Aife | Ronan's Waypoint [&BLwEAAA=] | Meteorlogicus/1 | 2441:8 | 
+trip Wayfarer Foothills
+  stop Ice Elemental | Crossroads Haven Waypoint [&BHkBAAA=] | Meteorlogicus/1 | 2441:12 | 
+  stop Champion Svanir Shaman Chief | Vendrake's Homestead Waypoint [&BH4BAAA=] | Meteorlogicus/1 | 2441:9 | 
+trip Dry Top
+  stop Sandstorm! | - - | Meteorlogicus/1 | 2441:1 | 
+  stop Dust Mite Twister | Restoration Refuge Waypoint [&BIgHAAA=] | Meteorlogicus/1 | 2441:2 | 
 trip Iron Marches
   stop Champion Drakin Cinderspire | Gladefall Waypoint [&BO4BAAA=] | Meteorlogicus/1 | 2441:11 | 
   stop Chaos Crystal Cavern | Old Piken Ruins Waypoint [&BOQBAAA=] | Meteorlogicus/1 | 2441:6 | 
-trip Wayfarer Foothills
-  stop Ice Elemental | Crossroads Haven Waypoint [&BHkBAAA=] | Meteorlogicus/1 | 2441:9 2441:12 | 
 trip Cursed Shore
-  stop Priest of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | Meteorlogicus/1 | 2441:4 | 
   stop Temple of Melandru | Verdance Waypoint [&BBsDAAA=] | Meteorlogicus/1 | 2441:14 | 
-trip Dry Top
-  stop Dust Mite Twister | Restoration Refuge Waypoint [&BIgHAAA=] | Meteorlogicus/1 | 2441:2 | 
 trip Fractals of the Mists
   stop Snowblind Fractal | - - | Meteorlogicus/1 | 2441:0 | 
 trip Rata Sum

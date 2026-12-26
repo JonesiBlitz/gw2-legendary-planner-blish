@@ -102,6 +102,18 @@ namespace LegendaryPlanner.Tests {
             }
         }
 
+        [Fact]
+        public void TheTigersAreTrackedEntryByEntry() {
+            var plan = Planner.Run(new Progress().Remaining(TestData.Route.Weapons, new[] { "Chuka and Champawat" }), TestData.Route, 20);
+            var stops = plan.Trips.SelectMany(t => t.Stops).Select(s => s.Steps.Select(x => x.Step.Name).ToList()).ToList();
+            int At(string name) => stops.FindIndex(s => s.Contains(name));
+            Assert.True(At("Hunter's Journal") >= 0);
+            Assert.True(At("Hunter's Journal") < At("Hunter's Journal: Entry 1"));
+            for (int i = 2; i <= 19; i++) Assert.True(At($"Hunter's Journal: Entry {i - 1}") <= At($"Hunter's Journal: Entry {i}"), $"entry {i} comes too early");
+            for (int i = 1; i <= 15; i++) Assert.True(At("Naturalist's Journal") < At($"Naturalist's Journal: Entry {i}"), $"entry {i} comes before the book");
+            Assert.True(At("Naturalist's Journal: Entry 8") < At("Naturalist's Journal: Entry 9"));
+        }
+
         [Theory]
         [InlineData("Quip", "Prank Knut", "Confetti Pouch")]
         [InlineData("Quip", "Prank Tequatl", "Trickster's Cream Pie")]
@@ -111,6 +123,39 @@ namespace LegendaryPlanner.Tests {
         [InlineData("The Minstrel", "Ode to Ascalon", "Learn the Minstrel's Song")]
         public void WhatTheWikiOnlyMentionsIsNeededToo(string weapon, string step, string need) =>
             Assert.Contains(TestData.Route.Weapons.Single(w => w.Name == weapon).Collections.SelectMany(c => c.Steps).Single(s => s.Name == step).Needs, n => n.Name == need);
+
+        [Theory]
+        [InlineData("Kamohoali'i Kotaki", "Sawtooth Shark Tooth", "Southsun Cove")]
+        [InlineData("Kamohoali'i Kotaki", "Freshwater Shark Tooth", "Kessex Hills")]
+        [InlineData("Frostfang", "Gendarran Living Ice", "Gendarran Fields")]
+        [InlineData("Chuka and Champawat", "Hunter's Journal: Entry 4", "Caledon Forest")]
+        [InlineData("Chuka and Champawat", "Hunter's Journal: Entry 13", "Diessa Plateau")]
+        [InlineData("Bolt", "Bottle of Oola Energy", "Metrica Province")]
+        [InlineData("Howler", "Chicken Pelt", "Queensdale")]
+        public void AStepIsOnItsOwnMapEvenIfAnotherHasTheSameEnemy(string weapon, string step, string map) =>
+            Assert.Equal(map, TestData.Route.Places[TestData.Weapon(weapon).Collections.SelectMany(c => c.Steps).Single(s => s.Name == step).Target].Area);
+
+        // Done on two maps, or the note names a map for another reason.
+        private static readonly HashSet<string> OtherMapsToo = new() {
+            "Fertilized with Tequatl's Bone Meal", "Fertilized with Megalodon Bone Meal", "Fertilized with Giant Bone Meal", // then to the garden
+            "Bring the Red Iris Flower to Rest", "Love of Shinies", "True Love of the Dwarves", // fetched on one map, brought to another
+            "Hunter's Journal: Entry 2", "Hunter's Journal: Entry 6", "Hunter's Journal: Entry 11", "Naturalist's Journal: Entry 2", // tracks to the next map
+            "Notes on Heat Stone Usage", // its recipe
+            "Moa Egg Omelet", "Salamander Drake Broodmother Scale", // on several maps
+            "Agonized Ooze", // the fractal lobby
+        };
+
+        [Fact]
+        public void NoStopIsOnAnotherMapThanItsNoteSays() {
+            var wrong =
+                from step in TestData.Route.Weapons.SelectMany(w => w.Collections).SelectMany(c => c.Steps)
+                where step.Target != null && !OtherMapsToo.Contains(step.Name)
+                let area = TestData.Route.Places[step.Target].Area
+                let named = TestData.Route.MapIds.Keys.Where(TestData.Notes[step.Key].Text.Contains).ToList()
+                where named.Count > 0 && !named.Contains(area)
+                select $"{step.Name}: the stop is in {area}, the note says {string.Join(", ", named)}";
+            Assert.Empty(wrong);
+        }
 
         [Fact]
         public void ARecipeYouBuyIsStillACraft() {

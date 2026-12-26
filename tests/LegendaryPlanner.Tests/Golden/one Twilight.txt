@@ -1,23 +1,23 @@
 {"weapons":["Twilight"],"progress":[],"ticks":[],"runs":60}
-summary weapons=1 stops=39/39 minimum=39 trips=25/25
+summary weapons=1 stops=39/39 minimum=39 trips=26/26
 trip Bloodtide Coast
   unlock Twilight/1
   stop Admiral Taidha Covington | Laughing Gull Waypoint [&BKgBAAA=] | Twilight/1 | 2420:12 | 
 trip Malchor's Leap
   stop Statue of Dwayna | Tempest Waypoint [&BLACAAA=] | Twilight/1 | 2420:1 | 
   stop Bashing Bauxite Alchemicals | Versoconjouring Waypoint [&BLECAAA=] | Twilight/1 | 2420:11 | 
-trip Kessex Hills
-  stop Champion Toxic Alchemist | Overlake Haven Waypoint [&BBMAAAA=] | Twilight/1 | 2420:9 | 
-  stop Champion Harathi Overlord | Overlord's Waypoint [&BAQAAAA=] | Twilight/1 | 2420:13 | 
-trip Straits of Devastation
-  stop Vizier's Tower | Lone Post Waypoint [&BPcCAAA=] | Twilight/1 | 2420:2 | 
-trip Plains of Ashford
-  stop Shards of War | Spirit Hunter Camp Waypoint [&BJkDAAA=] | Twilight/1 | 2420:3 | 
 trip Harathi Hinterlands
   stop Modniir Ulgoth | Cloven Hoof Waypoint [&BLEAAAA=] | Twilight/1 | 2420:14 | 
   stop Protect Fen as he makes his way into the Bonerattler Caverns | Demetra Waypoint [&BKsAAAA=] | Twilight/1 | 2420:0 | 
 trip Lornar's Pass
   stop Marionette's Landing | False River Waypoint [&BDEHAAA=] | Twilight/1 | 2420:5 | 
+trip Plains of Ashford
+  stop Shards of War | Spirit Hunter Camp Waypoint [&BJkDAAA=] | Twilight/1 | 2420:3 | 
+trip Straits of Devastation
+  stop Vizier's Tower | Lone Post Waypoint [&BPcCAAA=] | Twilight/1 | 2420:2 | 
+trip Kessex Hills
+  stop Champion Toxic Alchemist | Overlake Haven Waypoint [&BBMAAAA=] | Twilight/1 | 2420:9 | 
+  stop Champion Harathi Overlord | Overlord's Waypoint [&BAQAAAA=] | Twilight/1 | 2420:13 | 
 trip Sparkfly Fen
   stop Sink the Ash Horizon! | Mire Waypoint [&BLQDAAA=] | Twilight/1 | 2420:10 | 
 trip Lion's Arch
@@ -31,41 +31,42 @@ trip Blazeridge Steppes
   unlock Twilight/3
   make Twilight/3 | 2183:0 | Craft: Gloominator
   stop Behem Gauntlet | Behem Waypoint [&BP0BAAA=] | Twilight/3 | 2183:5 | Gloominator
-  stop Cave Troll | Expanse Waypoint [&BP4BAAA=] | Twilight/3 | 2183:20 | Gloominator
+trip Instances and other places
+  stop Obsidian Sanctum | - - | Twilight/3 | 2183:8 | Gloominator
 trip Caledon Forest
   stop Tears of Itlaocol | Falias Thorp Waypoint [&BD4BAAA=] | Twilight/3 | 2183:10 | Gloominator
   stop The Verdence | Wardenhurst Waypoint [&BEIBAAA=] | Twilight/3 | 2183:9 | Gloominator
-trip Fireheart Rise
-  stop Red Ooze | - - | Twilight/3 | 2183:12 | Gloominator
-  stop Destroy Vexa's corrupted test subjects | Vidius Castrum Waypoint [&BBwCAAA=] | Twilight/3 | 2183:22 | Gloominator
-trip Dry Top
-  stop Town of Prosperity | Prosperity Waypoint [&BHoHAAA=] | Twilight/3 | 2183:18 | Gloominator
-trip Cursed Shore
-  stop Priest of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | Twilight/3 | 2183:11 | Gloominator
-trip Diessa Plateau
-  stop Flame Legion Battles | Bloodcliff Waypoint [&BMQDAAA=] | Twilight/3 | 2183:17 | Gloominator
+trip The Silverwastes
+  stop Mordrem Vinewrath | Drydock Grotto Waypoint [&BLoHAAA=] | Twilight/3 | 2183:15 | Gloominator
+  stop The Breach | Hidden Depths Waypoint [&BKwHAAA=] | Twilight/3 | 2183:19 2183:23 2183:24 2183:25 | Gloominator
 trip Fractals of the Mists
   stop Aquatic Ruins Fractal | - - | Twilight/3 | 2183:1 | Gloominator
   stop Swampland Fractal | - - | Twilight/3 | 2183:2 | Gloominator
   stop Snowblind Fractal | - - | Twilight/3 | 2183:3 | Gloominator
   stop Solid Ocean Fractal | - - | Twilight/3 | 2183:4 | Gloominator
   stop Underground Facility Fractal | - - | Twilight/3 | 2183:27 | Gloominator
-trip Dredgehaunt Cliffs
-  stop Help Gerrvid search the ruins for treasure | Nottowr Fault Waypoint [&BGACAAA=] | Twilight/3 | 2183:7 | Gloominator
-  stop Tribulation Caverns | Sorrow's Embrace Waypoint [&BD8FAAA=] | Twilight/3 | 2183:26 | Gloominator
-trip The Silverwastes
-  stop Mordrem Vinewrath | Drydock Grotto Waypoint [&BLoHAAA=] | Twilight/3 | 2183:15 | Gloominator
-  stop The Breach | Hidden Depths Waypoint [&BKwHAAA=] | Twilight/3 | 2183:19 2183:23 2183:24 2183:25 | Gloominator
-trip Queensdale
-  stop Shadow Behemoth | Swamplost Haven Waypoint [&BPcAAAA=] | Twilight/3 | 2183:21 | Gloominator
 trip Timberline Falls
   stop Barracuda | Okarinoo Waypoint [&BEYCAAA=] | Twilight/3 | 2183:14 | Gloominator
 trip Sparkfly Fen
   stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | Twilight/3 | 2183:13 | Gloominator
+trip Diessa Plateau
+  stop Flame Legion Battles | Bloodcliff Waypoint [&BMQDAAA=] | Twilight/3 | 2183:17 | Gloominator
 trip Gendarran Fields
   stop Hermit Guilland | Provern Shore Waypoint [&BOQAAAA=] | Twilight/3 | 2183:16 | Gloominator
-trip Instances and other places
-  stop Obsidian Sanctum | - - | Twilight/3 | 2183:8 | Gloominator
+trip Dry Top
+  stop Town of Prosperity | Prosperity Waypoint [&BHoHAAA=] | Twilight/3 | 2183:18 | Gloominator
+trip Fireheart Rise
+  stop Red Ooze | - - | Twilight/3 | 2183:12 | Gloominator
+  stop Destroy Vexa's corrupted test subjects | Vidius Castrum Waypoint [&BBwCAAA=] | Twilight/3 | 2183:22 | Gloominator
+trip Kessex Hills
+  stop Cereboth Canyon | Cereboth Waypoint [&BBIAAAA=] | Twilight/3 | 2183:20 | Gloominator
 trip Lion's Arch
   stop Sharkmaw Caverns | Farshore Waypoint [&BDMEAAA=] | Twilight/3 | 2183:6 | Gloominator
+trip Cursed Shore
+  stop Priest of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | Twilight/3 | 2183:11 | Gloominator
+trip Queensdale
+  stop Shadow Behemoth | Swamplost Haven Waypoint [&BPcAAAA=] | Twilight/3 | 2183:21 | Gloominator
+trip Dredgehaunt Cliffs
+  stop Help Gerrvid search the ruins for treasure | Nottowr Fault Waypoint [&BGACAAA=] | Twilight/3 | 2183:7 | Gloominator
+  stop Tribulation Caverns | Sorrow's Embrace Waypoint [&BD8FAAA=] | Twilight/3 | 2183:26 | Gloominator
 end Twilight/3 | 2183:28 2183:29 | Craft: Twilight Vol. 3 · Craft, then salvage: Perfected Nightsword

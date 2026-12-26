@@ -152,6 +152,7 @@ namespace LegendaryPlanner.Tests {
         [Fact]
         public void WikiLinksAreEscaped() {
             Assert.Equal("https://wiki.guildwars2.com/wiki/Rising_Stars_%28trophy%29", Text.WikiUrl("Rising Stars (trophy)"));
+            Assert.Equal("Ice Elemental", Text.PageOf("Ice Elemental (Snowden Drifts)"));
             Assert.All(TestData.Notes.Values.Where(n => n.Page != null), n => Assert.True(Uri.IsWellFormedUriString(Text.WikiUrl(n.Page), UriKind.Absolute)));
         }
 

@@ -1,16 +1,17 @@
 {"weapons":["Kamohoali'i Kotaki"],"progress":[],"ticks":[],"runs":60}
-summary weapons=1 stops=30/30 minimum=30 trips=13/13
-trip Plains of Ashford
+summary weapons=1 stops=31/31 minimum=31 trips=13/13
+trip Southsun Cove
   unlock Kamohoali'i Kotaki/1
-  stop Shark | - - | Kamohoali'i Kotaki/1 | 2642:1 2642:2 | 
+  stop Shark (Southsun Cove) | Camp Karka Waypoint [&BNcGAAA=] | Kamohoali'i Kotaki/1 | 2642:2 | 
+trip Kessex Hills
+  stop Shark | Overlake Haven Waypoint [&BBMAAAA=] | Kamohoali'i Kotaki/1 | 2642:1 | 
 trip Frostgorge Sound
   stop Clear the Quaggan Games competition grounds of hostile creatures | Dimotiki Waypoint [&BH8CAAA=] | Kamohoali'i Kotaki/1 | 2642:3 | 
-trip Bloodtide Coast
-  stop Tropical Shark Tooth | Archen Foreland Waypoint [&BKMBAAA=] | Kamohoali'i Kotaki/1 | 2642:0 | 
-trip Sparkfly Fen
-  stop Champion Risen Megalodon | Ocean's Gullet Waypoint [&BMkBAAA=] | Kamohoali'i Kotaki/1 | 2642:5 | 
 trip Straits of Devastation
   stop Risen Bull Shark | - - | Kamohoali'i Kotaki/1 | 2642:4 | 
+  stop Champion Risen Megalodon | Underbelly Waypoint [&BFkGAAA=] | Kamohoali'i Kotaki/1 | 2642:5 | 
+trip Bloodtide Coast
+  stop Tropical Shark Tooth | Archen Foreland Waypoint [&BKMBAAA=] | Kamohoali'i Kotaki/1 | 2642:0 | 
 trip Straits of Devastation
   finish Kamohoali'i Kotaki/2 | 2306:0 2306:1 2306:2 2306:3 2306:4 2306:5 2306:6 | Craft: Weighted Spearhead, Balanced Spear Haft · Get: Desert Magics: Spear Edition (Requires 1000 Bandit Crests), Jungle Magics: Spear Edition (Requires 400 Geodes), Old World Magics: Spear Edition (Requires 100 Obsidian Shards) · Buy: Kamohoali'i Kotaki Vol. 2 · Craft, then salvage: Carcharias Experiment
   unlock Kamohoali'i Kotaki/3

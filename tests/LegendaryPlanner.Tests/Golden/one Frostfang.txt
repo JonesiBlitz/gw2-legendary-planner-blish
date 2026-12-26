@@ -1,5 +1,5 @@
 {"weapons":["Frostfang"],"progress":[],"ticks":[],"runs":60}
-summary weapons=1 stops=34/34 minimum=34 trips=28/27
+summary weapons=1 stops=41/41 minimum=41 trips=29/28
 trip Blazeridge Steppes
   unlock Frostfang/1
   make Frostfang/1 | 2478:9 | Buy the recipe and craft: Crystal Jar
@@ -31,44 +31,52 @@ trip Fireheart Rise
   unlock Frostfang/3
   make Frostfang/3 | 2393:0 | Craft: Glacial Imbued Jar
   stop Sloven Pitch | Simurgh Waypoint [&BCUCAAA=] | Frostfang/3 | 2393:6 | Glacial Imbued Jar
-trip Caledon Forest
-  stop Ogham Wilds | Caer Astorea Waypoint [&BDYBAAA=] | Frostfang/3 | 2393:4 | Glacial Imbued Jar
-trip Brisban Wildlands
-  stop Gotala Cascade | Tunnels Waypoint [&BF4AAAA=] | Frostfang/3 | 2393:12 | Glacial Imbued Jar
-trip Kessex Hills
-  stop Cereboth Canyon | Cereboth Waypoint [&BBIAAAA=] | Frostfang/3 | 2393:11 | Glacial Imbued Jar
-trip Wayfarer Foothills
-  stop Ice Elemental | Crossroads Haven Waypoint [&BHkBAAA=] | Frostfang/3 | 2393:17 2393:25 2393:26 2393:27 2393:28 2393:29 2393:30 2393:31 | Glacial Imbued Jar
-trip Gendarran Fields
-  stop Stonebore Vaults | Traveler's Dale Waypoint [&BN8AAAA=] | Frostfang/3 | 2393:5 | Glacial Imbued Jar
-trip Iron Marches
-  stop Fellmyst Falls | Gladefall Waypoint [&BO4BAAA=] | Frostfang/3 | 2393:13 | Glacial Imbued Jar
-trip Malchor's Leap
-  stop Hope Falls | Valley of Lyss Waypoint [&BKoCAAA=] | Frostfang/3 | 2393:9 | Glacial Imbued Jar
-trip Southsun Cove
-  stop Pristine Hot-Spring Water Sample | Camp Karka Waypoint [&BNcGAAA=] | Frostfang/3 | 2393:10 | Glacial Imbued Jar
-trip Sparkfly Fen
-  stop Orvar's Glen | Orvar's Glen Waypoint [&BMQBAAA=] | Frostfang/3 | 2393:7 | Glacial Imbued Jar
-trip Fractals of the Mists
-  stop Underground Facility Fractal | - - | Frostfang/3 | 2393:23 | Glacial Imbued Jar
-  stop Snowblind Fractal | - - | Frostfang/3 | 2393:24 | Glacial Imbued Jar
-trip Frostgorge Sound
-  stop The Barrowstead | Highpeaks Waypoint [&BIICAAA=] | Frostfang/3 | 2393:18 | Glacial Imbued Jar
-  stop Blue Ice Station | Skyheight Steading Waypoint [&BIECAAA=] | Frostfang/3 | 2393:19 | Glacial Imbued Jar
-trip Dredgehaunt Cliffs
-  stop Talecrafting Steading | Graupel Waypoint [&BGICAAA=] | Frostfang/3 | 2393:20 | Glacial Imbued Jar
-  stop Tribulation Caverns | Sorrow's Embrace Waypoint [&BD8FAAA=] | Frostfang/3 | 2393:21 | Glacial Imbued Jar
-  stop Murellow | Sorrow's Embrace Waypoint [&BD8FAAA=] | Frostfang/3 | 2393:22 | Glacial Imbued Jar
-trip Lornar's Pass
-  stop Icebound Plunge | Afgar's Waypoint [&BFMGAAA=] | Frostfang/3 | 2393:14 | Glacial Imbued Jar
-  stop Frostgate Falls | Pinnacle Enclave Waypoint [&BJgBAAA=] | Frostfang/3 | 2393:15 | Glacial Imbued Jar
-trip Straits of Devastation
-  stop Bramble Pass | Plinth Timberland Waypoint [&BFgGAAA=] | Frostfang/3 | 2393:8 | Glacial Imbued Jar
+  stop Ice Elemental (Fireheart Rise) | Snow Ridge Camp Waypoint [&BCECAAA=] | Frostfang/3 | 2393:30 | 
 trip Mount Maelstrom
   stop Hidden Garden | Crucible of Eternity Waypoint [&BEIFAAA=] | Frostfang/3 | 2393:2 | Glacial Imbued Jar
   stop Infinite Coil Reactor | Crucible of Eternity Waypoint [&BEIFAAA=] | Frostfang/3 | 2393:3 | Glacial Imbued Jar
+trip Southsun Cove
+  stop Pristine Hot-Spring Water Sample | Camp Karka Waypoint [&BNcGAAA=] | Frostfang/3 | 2393:10 | Glacial Imbued Jar
+trip Straits of Devastation
+  stop Bramble Pass | Plinth Timberland Waypoint [&BFgGAAA=] | Frostfang/3 | 2393:8 | Glacial Imbued Jar
+trip Brisban Wildlands
+  stop Gotala Cascade | Tunnels Waypoint [&BF4AAAA=] | Frostfang/3 | 2393:12 | Glacial Imbued Jar
+trip Timberline Falls
+  stop Sector Zuhl | Foundation 86 Waypoint [&BE4CAAA=] | Frostfang/3 | 2393:22 | Glacial Imbued Jar
+  stop Ice Elemental (Timberline Falls) | Iron Veil Waypoint [&BFMCAAA=] | Frostfang/3 | 2393:28 | 
+trip Frostgorge Sound
+  stop Ice Elemental (Frostgorge Sound) | Earthshake Waypoint [&BHoCAAA=] | Frostfang/3 | 2393:29 | 
+  stop The Barrowstead | Highpeaks Waypoint [&BIICAAA=] | Frostfang/3 | 2393:18 | Glacial Imbued Jar
+  stop Blue Ice Station | Skyheight Steading Waypoint [&BIECAAA=] | Frostfang/3 | 2393:19 | Glacial Imbued Jar
 trip Snowden Drifts
   stop Darkhoof Heights | Scholar's Cleft Waypoint [&BLcAAAA=] | Frostfang/3 | 2393:16 | Glacial Imbued Jar
+  stop Ice Elemental (Snowden Drifts) | Snowdrift Haven Waypoint [&BLkAAAA=] | Frostfang/3 | 2393:26 | 
+trip Malchor's Leap
+  stop Hope Falls | Valley of Lyss Waypoint [&BKoCAAA=] | Frostfang/3 | 2393:9 | Glacial Imbued Jar
+trip Wayfarer Foothills
+  stop Ice Elemental | Crossroads Haven Waypoint [&BHkBAAA=] | Frostfang/3 | 2393:25 | 
+  stop Champion Svanir Shaman Chief | Vendrake's Homestead Waypoint [&BH4BAAA=] | Frostfang/3 | 2393:17 | Glacial Imbued Jar
+trip Sparkfly Fen
+  stop Orvar's Glen | Orvar's Glen Waypoint [&BMQBAAA=] | Frostfang/3 | 2393:7 | Glacial Imbued Jar
+trip Caledon Forest
+  stop Ogham Wilds | Caer Astorea Waypoint [&BDYBAAA=] | Frostfang/3 | 2393:4 | Glacial Imbued Jar
+trip Lornar's Pass
+  stop Icebound Plunge | Afgar's Waypoint [&BFMGAAA=] | Frostfang/3 | 2393:14 | Glacial Imbued Jar
+  stop Frostgate Falls | Pinnacle Enclave Waypoint [&BJgBAAA=] | Frostfang/3 | 2393:15 | Glacial Imbued Jar
+  stop Ice Elemental (Lornar's Pass) | Thunderhorns Waypoint [&BOsAAAA=] | Frostfang/3 | 2393:27 | 
 trip Dry Top
   stop Uplands Oasis | Vine Bridge Waypoint [&BIYHAAA=] | Frostfang/3 | 2393:1 | Glacial Imbued Jar
+trip Dredgehaunt Cliffs
+  stop Talecrafting Steading | Graupel Waypoint [&BGICAAA=] | Frostfang/3 | 2393:20 | Glacial Imbued Jar
+  stop Tribulation Caverns | Sorrow's Embrace Waypoint [&BD8FAAA=] | Frostfang/3 | 2393:21 | Glacial Imbued Jar
+trip Fractals of the Mists
+  stop Underground Facility Fractal | - - | Frostfang/3 | 2393:23 | Glacial Imbued Jar
+  stop Snowblind Fractal | - - | Frostfang/3 | 2393:24 | Glacial Imbued Jar
+trip Iron Marches
+  stop Fellmyst Falls | Gladefall Waypoint [&BO4BAAA=] | Frostfang/3 | 2393:13 | Glacial Imbued Jar
+trip Gendarran Fields
+  stop Ice Elemental (Gendarran Fields) | Icegate Waypoint [&BJMBAAA=] | Frostfang/3 | 2393:31 | 
+  stop Stonebore Vaults | Traveler's Dale Waypoint [&BN8AAAA=] | Frostfang/3 | 2393:5 | Glacial Imbued Jar
+trip Kessex Hills
+  stop Cereboth Canyon | Cereboth Waypoint [&BBIAAAA=] | Frostfang/3 | 2393:11 | Glacial Imbued Jar
 end Frostfang/3 | 2393:32 2393:33 | Craft: Frostfang Vol. 3 · Craft, then salvage: Perfected Axe

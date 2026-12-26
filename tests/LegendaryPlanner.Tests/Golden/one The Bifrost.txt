@@ -1,5 +1,5 @@
 {"weapons":["The Bifrost"],"progress":[],"ticks":[],"runs":60}
-summary weapons=1 stops=26/26 minimum=26 trips=17/17
+summary weapons=1 stops=26/26 minimum=26 trips=16/16
 trip Timberline Falls
   unlock The Bifrost/1
   stop Thistlereed Grove | Thistlereed Waypoint [&BFECAAA=] | The Bifrost/1 | 2530:5 | 
@@ -21,35 +21,34 @@ trip Fractals of the Mists
   stop Solid Ocean Fractal | - - | The Bifrost/3 | 2187:12 | 
 trip Queensdale
   stop Tirzie the Painter | Godslost Waypoint [&BPwAAAA=] | The Bifrost/3 | 2187:jar-of-paint-base | 
+trip Frostgorge Sound
+  make The Bifrost/3 | 2187:4 | Craft: Jar of Blue Paint
+  stop The Barrowstead | Highpeaks Waypoint [&BIICAAA=] | The Bifrost/3 | 2187:10 | Canvas (craft), Jar of Blue Paint
+trip Tangled Depths
+  stop Chak Zapper | - - | The Bifrost/3 | 2187:17 | Jade Maw's Eye Lens, Quartz Crystal
+trip Metrica Province
+  stop Jeztar Falls | Jeztar Falls Waypoint [&BEEAAAA=] | The Bifrost/3 | 2187:glob-of-red-ooze 2187:glob-of-yellow-ooze | 
+trip Mount Maelstrom
+  make The Bifrost/3 | 2187:0 | Craft: Jar of Red Paint
+  stop Megadestroyer | Maelstrom's Waypoint [&BM0CAAA=] | The Bifrost/3 | 2187:6 | Canvas (craft), Paint Brush (craft), Jar of Red Paint
+trip Malchor's Leap
+  make The Bifrost/3 | 2187:2 | Craft: Jar of Yellow Paint
+  stop Pyrite Peninsula | Waste Hollows Waypoint [&BKgCAAA=] | The Bifrost/3 | 2187:8 2187:21 2187:22 2187:23 2187:24 2187:25 2187:26 2187:27 2187:28 2187:29 | Canvas (craft), Jar of Yellow Paint, Crystal Lodestone (craft), Jade Maw's Eye Lens, Ruby Crystal (craft), Opal Crystal (craft), Beryl Crystal (craft), Charged Quartz Crystal (craft), Mystic Crystal (buy), Emerald Crystal (craft), Sapphire Crystal (craft), Potent Master Tuning Crystal (craft)
+trip Plains of Ashford
+  make The Bifrost/3 | 2187:1 | Craft: Jar of Orange Paint
+  stop Lamia Mire | Phasmatis Waypoint [&BMgDAAA=] | The Bifrost/3 | 2187:7 | Canvas (craft), Jar of Orange Paint
 trip Dry Top
   make The Bifrost/3 | 2187:3 | Craft: Jar of Green Paint
   stop Cavern of the Shining Lights | Repair Station Waypoint [&BJcHAAA=] | The Bifrost/3 | 2187:19 | Jade Maw's Eye Lens, Quartz Crystal
   stop Uplands Oasis | Vine Bridge Waypoint [&BIYHAAA=] | The Bifrost/3 | 2187:9 | Canvas (craft), Jar of Green Paint
   stop Defeat the light-infused Inquest golem blocking passage to the ley line hub | Vine Bridge Waypoint [&BIYHAAA=] | The Bifrost/3 | 2187:16 | Jade Maw's Eye Lens, Quartz Crystal
-trip Instances and other places
-  stop Basilisk | - - | The Bifrost/3 | 2187:13 | Jade Maw's Eye Lens, Quartz Crystal
 trip The Silverwastes
   stop Mordrem Vinewrath | Drydock Grotto Waypoint [&BLoHAAA=] | The Bifrost/3 | 2187:15 | Jade Maw's Eye Lens, Quartz Crystal
-trip Fields of Ruin
-  stop Branded Human | Rosko's Campsite Waypoint [&BNgAAAA=] | The Bifrost/3 | 2187:18 | Jade Maw's Eye Lens, Quartz Crystal
-trip Tangled Depths
-  stop Chak Zapper | - - | The Bifrost/3 | 2187:17 | Jade Maw's Eye Lens, Quartz Crystal
+trip Instances and other places
+  stop Basilisk | - - | The Bifrost/3 | 2187:13 | Jade Maw's Eye Lens, Quartz Crystal
 trip Blazeridge Steppes
   make The Bifrost/3 | 2187:5 | Craft: Jar of Purple Paint
   stop Kinar Fort | Kinar Fort Waypoint [&BFADAAA=] | The Bifrost/3 | 2187:11 | Canvas (craft), Jar of Purple Paint
   stop The Shatterer | Lowland Burns Waypoint [&BE4DAAA=] | The Bifrost/3 | 2187:20 | 
-trip Metrica Province
-  stop Jeztar Falls | Jeztar Falls Waypoint [&BEEAAAA=] | The Bifrost/3 | 2187:glob-of-red-ooze 2187:glob-of-yellow-ooze | 
-trip Malchor's Leap
-  make The Bifrost/3 | 2187:2 | Craft: Jar of Yellow Paint
-  stop Pyrite Peninsula | Waste Hollows Waypoint [&BKgCAAA=] | The Bifrost/3 | 2187:8 2187:21 2187:22 2187:23 2187:24 2187:25 2187:26 2187:27 2187:28 2187:29 | Canvas (craft), Jar of Yellow Paint, Crystal Lodestone (craft), Jade Maw's Eye Lens, Ruby Crystal (craft), Opal Crystal (craft), Beryl Crystal (craft), Charged Quartz Crystal (craft), Mystic Crystal (buy), Emerald Crystal (craft), Sapphire Crystal (craft), Potent Master Tuning Crystal (craft)
-trip Mount Maelstrom
-  make The Bifrost/3 | 2187:0 | Craft: Jar of Red Paint
-  stop Megadestroyer | Maelstrom's Waypoint [&BM0CAAA=] | The Bifrost/3 | 2187:6 | Canvas (craft), Paint Brush (craft), Jar of Red Paint
-trip Frostgorge Sound
-  make The Bifrost/3 | 2187:4 | Craft: Jar of Blue Paint
-  stop The Barrowstead | Highpeaks Waypoint [&BIICAAA=] | The Bifrost/3 | 2187:10 | Canvas (craft), Jar of Blue Paint
-trip Plains of Ashford
-  make The Bifrost/3 | 2187:1 | Craft: Jar of Orange Paint
-  stop Lamia Mire | Phasmatis Waypoint [&BMgDAAA=] | The Bifrost/3 | 2187:7 | Canvas (craft), Jar of Orange Paint
+  stop Branded Human | Tumok's Waypoint [&BPsBAAA=] | The Bifrost/3 | 2187:18 | Jade Maw's Eye Lens, Quartz Crystal
 end The Bifrost/3 | 2187:14 2187:30 2187:31 | Get: Wind Rider's Light · Buy: The Bifrost Vol. 3 · Craft, then salvage: Perfected Staff

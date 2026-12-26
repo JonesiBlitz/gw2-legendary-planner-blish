@@ -10,7 +10,7 @@ namespace LegendaryPlanner.UI {
         public static TickRow Add(Container parent, int width, Session session, Stop stop) {
             var row = new TickRow(parent, width, session, stop.Steps.Select(s => s.Key).ToList(), stop.Target);
 
-            var title = new List<Span> { Ui.Wiki(stop.Target, bold: true) };
+            var title = new List<Span> { Ui.Wiki(Text.PageOf(stop.Target), stop.Target, bold: true) };
             if (stop.ReturnVisit) title.Add(Ui.Fine(" (return visit)"));
             Ui.Write(row.Body, row.BodyWidth, title, Blish_HUD.ContentService.FontSize.Size16);
 

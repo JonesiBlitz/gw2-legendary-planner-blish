@@ -22,7 +22,7 @@ trip Sparkfly Fen
   unlock Incinerator/3
   stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | Incinerator/3 | 2502:2 | 
 trip Wayfarer Foothills
-  stop The Frozen Maw | Vendrake's Homestead Waypoint [&BH4BAAA=] | Incinerator/3 | 2502:0 | 
+  stop Champion Svanir Shaman Chief | Vendrake's Homestead Waypoint [&BH4BAAA=] | Incinerator/3 | 2502:0 | 
 trip Metrica Province
   stop Goemm's Lab | Cuatl Waypoint [&BLIEAAA=] | Incinerator/3 | 2502:13 | Pile of Bloodstone Dust (craft), Putrid Ichor
   stop Fire Elemental | Muridian Waypoint [&BEcAAAA=] | Incinerator/3 | 2502:1 | 

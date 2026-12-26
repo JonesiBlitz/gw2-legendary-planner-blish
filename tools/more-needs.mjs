@@ -51,6 +51,12 @@ const RULES = [
   ["Nevermore", 4, /^Tamed Spirit$/, { after: [/^(Bring the .+ to Rest|Friend of |Power over |Embody |Bow to Raven)/] }],
 
   ["Chuka and Champawat", 1, /^Completed Hunter's Journal$/, { after: [/^Hunter's Journal: Entry /] }],
+  // Tiger tracks only show up once the entry before is written.
+  ["Chuka and Champawat", 1, /^Hunter's Journal: Entry 1$/, { needs: ["Hunter's Journal"] }],
+  ...Array.from({ length: 18 }, (_, i) => ["Chuka and Champawat", 1, new RegExp(`^Hunter's Journal: Entry ${i + 2}$`), { after: [`Hunter's Journal: Entry ${i + 1}`] }]),
+  ["Chuka and Champawat", 3, /^Naturalist's Journal: Entry /, { needs: ["Naturalist's Journal"] }],
+  ["Chuka and Champawat", 3, /^Naturalist's Journal: Entry 9$/, { after: ["Naturalist's Journal: Entry 8"] }],
+  ["Chuka and Champawat", 3, /^Naturalist's Journal: Entry 15$/, { after: [/^Naturalist's Journal: Entry (\d|1[0-4])$/] }],
   ["Chuka and Champawat", 3, /^Completed Naturalist's Journal$/, { after: [/^Naturalist's Journal: Entry /] }],
 
   ["Astralaria", 3, /^Wondrous Compass$/, { needs: ["Elder Dragons and Star Navigation Theories Vol. III"] }],

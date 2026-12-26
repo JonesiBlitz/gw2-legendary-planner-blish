@@ -14,6 +14,9 @@ namespace LegendaryPlanner.Core {
 
         public static string WikiUrl(string page) => "https://wiki.guildwars2.com/wiki/" + Uri.EscapeDataString(page.Replace(' ', '_'));
 
+        /// <summary>The wiki page of a stop: "Ice Elemental (Snowden Drifts)" is ours, for one name in several places.</summary>
+        public static string PageOf(string target) => Regex.Replace(target, @" \([^)]*\)$", "");
+
         public static string Count(int n, string word) => $"{n:N0} {word}{(n == 1 ? "" : "s")}";
 
         /// <summary>"A, B, C, D, E, F and 3 more"</summary>

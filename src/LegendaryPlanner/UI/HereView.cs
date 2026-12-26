@@ -67,7 +67,7 @@ namespace LegendaryPlanner.UI {
             if (later.Count == 0) return;
             Ui.Write(_page, width, Ui.Strong("Later on this map", Ui.Heading));
             foreach (var s in later)
-                Ui.Write(_page, width, TripLink(s), "  ", Ui.Wiki(s.Stop.Target), Ui.Fine($"  Waits for: {Text.Some(s.WaitingFor)}"));
+                Ui.Write(_page, width, TripLink(s), "  ", Ui.Wiki(Text.PageOf(s.Stop.Target), s.Stop.Target), Ui.Fine($"  Waits for: {Text.Some(s.WaitingFor)}"));
         }
 
         private void Add(int width, StopHere here) {

@@ -45,8 +45,12 @@ Skip this if you already use it.
 3. Under **Manage Modules**, pick **Legendary Precursor Planner**.
 4. To have finished steps drop out by themselves, tick both boxes under **API Permissions**. They
    can only be changed while the module is off.
-5. Click **Enable Module**. A gold star at the end of a path appears at the top left: click it to
-   open the planner.
+5. Click **Enable Module**. It should then look like this:
+
+   <img src="docs/images/enable-module.jpg" width="720" alt="Blish HUD settings: Legendary Precursor Planner picked under Manage Modules, enabled, with Account and Progression ticked">
+
+6. This icon appears at the top left of the screen: <img src="docs/images/icon.png" height="32" alt="a gold star at the end of a path">
+   Click it to open the planner.
 
 ### 4. Add an API key (optional)
 
@@ -57,14 +61,37 @@ already reads your account, you probably have a key set up.
    least **account**, **characters** and **progression** ticked. Blish HUD suggests ticking them
    all, because other modules may need the rest.
 2. In Blish HUD's **Settings** tab, open **Manage API Keys**, paste the key and click **Register**.
-3. In the planner's **Weapons** tab, click **Refresh my progress**.
+3. In the planner's **Weapons** tab, click **Refresh my progress**. The time of the last read shows
+   below the button.
 
 A key can only read your account, not change anything. Still, paste it only into Blish HUD and never
 send it to anyone, whoever asks.
 
 ### First use
 
-Tick the weapons you want in the **Weapons** tab, then open the **Route** tab.
+The icons down the left side of the window are its tabs.
+
+1. **Weapons**: tick the weapons you want. The number is how many steps each has left.
+
+   <img src="docs/images/weapons.jpg" width="720" alt="Weapons tab: a checkbox for each legendary weapon with the steps left, and the Refresh my progress button">
+
+2. **Route**: work through the trips from top to bottom and tick each stop when it's done. Do what is
+   under "Before you go" first. Click a `[&...]` code to copy it, then paste it in chat to find the
+   waypoint. Orange names open the wiki.
+
+   <img src="docs/images/route.jpg" width="720" alt="Route tab: the list of map trips on the left, and the stops of the picked trip with hints on the right">
+
+3. **On this map**: what you can do on the map you are on now, and what is better left for later.
+
+   <img src="docs/images/on-this-map.jpg" width="720" alt="On this map tab in Southsun Cove: the stops that can be done now, with waypoints and hints">
+
+4. **Crafted weapons**: a checklist for the Generation 2 weapons that are crafted and have no route.
+
+   <img src="docs/images/crafted-weapons.jpg" width="720" alt="Crafted weapons tab: Tribute and recipe totals, and the crafts for each weapon">
+
+5. **About**: how the planner works, and credits.
+
+   <img src="docs/images/about.jpg" width="720" alt="About tab: how it works, credits and legal notes">
 
 ### Update
 
@@ -111,13 +138,13 @@ loaded modules locked. Picked weapons and ticks are kept in
 
 ## Make a release
 
-1. Raise `version` in `src/LegendaryPlanner/manifest.json`, run the tests, build, then commit and
-   push.
+1. Raise the version in `manifest.json` and `LegendaryPlanner.csproj` (both in
+   `src/LegendaryPlanner`), run the tests, build, then commit and push.
 2. Create a GitHub release with the built file attached. The install steps above link to the latest
    release and expect this file name.
 
    ```powershell
-   gh release create v0.1.0 "src\LegendaryPlanner\bin\Release\net472\LegendaryPlanner.bhm" --title "0.1.0" --notes "First release"
+   gh release create v0.1.1 "src\LegendaryPlanner\bin\Release\net472\LegendaryPlanner.bhm" --title "0.1.1" --notes "What changed"
    ```
 
 ## Tests
@@ -157,6 +184,10 @@ only read from it. The first also gets map ids from the public Guild Wars 2 API.
 jar to craft before a dragon, the pie before a prank). Both scripts apply it. If a route sends you
 somewhere too early, add a rule there; a rule that no longer fits the data stops the refresh.
 
+`tools/more-places.mjs` does the same for where steps are done. The website treats steps with the same
+boss or event name as one stop, which is wrong when that name is found on several maps. If a stop
+lists something from another map, correct it there.
+
 ## Layout
 
 | Folder | What |
@@ -164,6 +195,7 @@ somewhere too early, add a rule there; a rule that no longer fits the data stops
 | `src/LegendaryPlanner/Core` | Planner, progress and saved state; knows nothing of Blish HUD |
 | `src/LegendaryPlanner/UI` | The window and its tabs |
 | `src/LegendaryPlanner/ref` | Bundled data and icons |
+| `docs/images` | Screenshots for this page |
 | `tests` | Tests and the recorded JavaScript answers |
 | `tools` | Data, golden file, icon and smoke test scripts |
 

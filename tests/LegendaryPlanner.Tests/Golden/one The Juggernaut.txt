@@ -1,5 +1,5 @@
 {"weapons":["The Juggernaut"],"progress":[],"ticks":[],"runs":60}
-summary weapons=1 stops=57/57 minimum=57 trips=38/35
+summary weapons=1 stops=57/57 minimum=57 trips=39/35
 trip Divinity's Reach
   unlock The Juggernaut/1
   stop Ossan Quarter | Ossan Waypoint [&BC0DAAA=] | The Juggernaut/1 | 2438:15 | 
@@ -41,34 +41,34 @@ trip Dry Top
   stop Defeat the legendary giant before the sandstorm dissipates | Vine Bridge Waypoint [&BIYHAAA=] | The Juggernaut/1 | 2438:27 | 
 trip Fireheart Rise
   stop Wupwup Chief | Apostate Waypoint [&BB0CAAA=] | The Juggernaut/1 | 2438:1 | 
+trip Caledon Forest
+  stop Wychmire Swamp | Falias Thorp Waypoint [&BD4BAAA=] | The Juggernaut/1 | 2438:3 | 
 trip Queensdale
   stop Minister Caudecus | Beetletun Waypoint [&BPoAAAA=] | The Juggernaut/1 | 2438:6 | 
   stop Temple of the Ages | Godslost Waypoint [&BPwAAAA=] | The Juggernaut/1 | 2438:4 | 
-trip Blazeridge Steppes
-  stop Ponder Serenity Temple | Refuge Sanctum Waypoint [&BAUCAAA=] | The Juggernaut/1 | 2438:5 | 
 trip Fractals of the Mists
   stop Urban Battleground Fractal | - - | The Juggernaut/1 | 2438:2 | 
   stop Cliffside Fractal | - - | The Juggernaut/1 | 2438:31 | 
-trip Caledon Forest
-  stop Wychmire Swamp | Falias Thorp Waypoint [&BD4BAAA=] | The Juggernaut/1 | 2438:3 | 
+trip Blazeridge Steppes
+  stop Ponder Serenity Temple | Refuge Sanctum Waypoint [&BAUCAAA=] | The Juggernaut/1 | 2438:5 | 
 trip Cursed Shore
   stop Keeper Jonez Deadrun | Murdered Dreams Waypoint [&BCIDAAA=] | The Juggernaut/1 | 2438:24 | 
   stop Defend the Pact interrupter device while it charges to cleanse the temple | Verdance Waypoint [&BBsDAAA=] | The Juggernaut/1 | 2438:23 | 
-trip Bloodtide Coast
+trip Fireheart Rise
   finish The Juggernaut/2 | 2241:0 2241:1 2241:2 2241:3 2241:4 2241:5 2241:6 2241:7 2241:8 2241:9 2241:10 2241:11 2241:12 2241:13 2241:14 2241:15 | Craft: Basic Mithril Hammer Requisition, The Art of Forging: Hammer Head Edition, Mithril Hammer Head Requisition, Weighted Hammer Head, The Art of Woodworking: Hammer Haft Edition, Elder Hammer Haft Requisition, Balanced Hammer Haft, Superior Hammer Forging Tools · Get: Desert Magics: Hammer Edition, Jungle Magics: Hammer Edition, Old World Magics: Hammer Edition, Ancient Water Magics: Hammer Edition, Herbal Magics: Hammer Edition, Stabilizing Magics: Hammer Edition · Buy: The Juggernaut Vol. 2 · Craft, then salvage: The Colossus Experiment
   unlock The Juggernaut/3
   make The Juggernaut/3 | 2468:0 | Craft: Ooze Terrarium
-  stop Blood Ooze | Firthside Vigil Waypoint [&BKoBAAA=] | The Juggernaut/3 | 2468:1 | Ooze Terrarium, Tiny Blood Ooze
+  stop Red Ooze | - - | The Juggernaut/3 | 2468:3 | Ooze Terrarium, Tiny Red Ooze
 trip Queensdale
   stop Translucent Ooze | - - | The Juggernaut/3 | 2468:5 | Ooze Terrarium, Tiny Translucent Ooze
   stop Chromatic Ooze | - - | The Juggernaut/3 | 2468:7 | Ooze Terrarium, Glob of Chromatic Ooze
-trip Fireheart Rise
-  stop Red Ooze | - - | The Juggernaut/3 | 2468:3 | Ooze Terrarium, Tiny Red Ooze
 trip Instances and other places
   stop Toxic Ooze | - - | The Juggernaut/3 | 2468:4 | Ooze Terrarium, Tiny Toxic Ooze
 trip Cursed Shore
   stop Blue Ooze | - - | The Juggernaut/3 | 2468:2 | Ooze Terrarium, Tiny Blue Ooze
   stop Yellow Ooze | - - | The Juggernaut/3 | 2468:6 | Ooze Terrarium, Tiny Yellow Ooze
+trip Bloodtide Coast
+  stop Blood Ooze | Firthside Vigil Waypoint [&BKoBAAA=] | The Juggernaut/3 | 2468:1 | Ooze Terrarium, Tiny Blood Ooze
 trip Blazeridge Steppes
   make The Juggernaut/3 | 2468:8 | Craft: Tiny Chromatic Ooze
   stop Chieftain Seegor | Expanse Waypoint [&BP4BAAA=] | The Juggernaut/3 | 2468:10 | Growth Tonic (buy), Tiny Chromatic Ooze
@@ -85,6 +85,10 @@ trip Mount Maelstrom
   make The Juggernaut/3 | 2468:11 2468:16 | Get: Inscrutable Ooze · Craft: Mystic Chromatic Ooze
   stop Singed Ooze | Maelstrom's Waypoint [&BM0CAAA=] | The Juggernaut/3 | 2468:17 | Mystic Chromatic Ooze
   stop Inquest Golem Mark II | Old Sledge Site Waypoint [&BNQCAAA=] | The Juggernaut/3 | 2468:19 | Mystic Chromatic Ooze
+trip Frostgorge Sound
+  stop Claw of Jormag | Watchful Waypoint [&BH0CAAA=] | The Juggernaut/3 | 2468:18 | Mystic Chromatic Ooze
+trip Caledon Forest
+  stop Spekks's Laboratory | Gleaner's Cove Waypoint [&BDcBAAA=] | The Juggernaut/3 | 2468:29 | Mystic Chromatic Ooze
 trip Fractals of the Mists
   stop Molten Furnace Fractal | - - | The Juggernaut/3 | 2468:20 | Mystic Chromatic Ooze
   stop Aquatic Ruins Fractal | - - | The Juggernaut/3 | 2468:21 | Mystic Chromatic Ooze
@@ -92,13 +96,10 @@ trip Fractals of the Mists
   stop Uncategorized Fractal | - - | The Juggernaut/3 | 2468:25 | Mystic Chromatic Ooze
 trip Instances and other places
   stop Chronicle Mistwalker | - - | The Juggernaut/3 | 2468:24 | Mystic Chromatic Ooze
-trip Sparkfly Fen
-  stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | The Juggernaut/3 | 2468:26 | Mystic Chromatic Ooze
+trip Bloodtide Coast
+  stop Crimson Great Jungle Wurm | Mournful Waypoint [&BK0BAAA=] | The Juggernaut/3 | 2468:23 | Mystic Chromatic Ooze
 trip Cursed Shore
   stop Risen Priest of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | The Juggernaut/3 | 2468:27 | Mystic Chromatic Ooze
-trip Caledon Forest
-  stop Spekks's Laboratory | Gleaner's Cove Waypoint [&BDcBAAA=] | The Juggernaut/3 | 2468:29 | Mystic Chromatic Ooze
-  stop Great Jungle Wurm | Twilight Arbor Waypoint [&BEEFAAA=] | The Juggernaut/3 | 2468:23 | Mystic Chromatic Ooze
-trip Frostgorge Sound
-  stop Claw of Jormag | Watchful Waypoint [&BH0CAAA=] | The Juggernaut/3 | 2468:18 | Mystic Chromatic Ooze
+trip Sparkfly Fen
+  stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | The Juggernaut/3 | 2468:26 | Mystic Chromatic Ooze
 end The Juggernaut/3 | 2468:28 2468:30 2468:31 | Get: Aerated Ooze · Buy: The Juggernaut Vol. 3 · Craft, then salvage: Perfected Hammer

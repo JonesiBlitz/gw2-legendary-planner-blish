@@ -1,130 +1,137 @@
 {"weapons":["Chuka and Champawat"],"progress":[],"ticks":[],"runs":60}
-summary weapons=1 stops=73/73 minimum=70 trips=49/49
-trip Plains of Ashford
+summary weapons=1 stops=78/76 minimum=75 trips=51/49
+trip Snowden Drifts
   unlock Chuka and Champawat/1
-  stop Loreclaw Expanse | Loreclaw Waypoint [&BMcDAAA=] | Chuka and Champawat/1 | 2920:15 | 
-  stop Latres Bladebane | Spirit Hunter Camp Waypoint [&BJkDAAA=] | Chuka and Champawat/1 | 2920:14 | 
-trip Brisban Wildlands
-  stop Seraph Watchman Morina | East End Waypoint [&BGAAAAA=] | Chuka and Champawat/1 | 2990:5 | 
-trip Diessa Plateau
-  stop Anya Fairmind | Nolan Waypoint [&BN4AAAA=] | Chuka and Champawat/1 | 2920:12 | 
+  stop Defeat the largos before it kills Silent Snowfall | Exile Waypoint [&BLwAAAA=] | Chuka and Champawat/1 | 2990:6 | 
+  stop Bagred the Hunter | Snowdrift Haven Waypoint [&BLkAAAA=] | Chuka and Champawat/1 | 2920:0 2990:0 2990:2 | Crude Leather Book (craft)
 trip Queensdale
   stop Hunt and slay the giant boar | Ojon's Lumbermill Waypoint [&BPkAAAA=] | Chuka and Champawat/1 | 2990:4 | 
-trip Sparkfly Fen
-  stop The Tower of Modius | Ocean's Gullet Waypoint [&BMkBAAA=] | Chuka and Champawat/1 | 2920:7 | 
-trip Dredgehaunt Cliffs
-  stop Frusenfell Creek | Graupel Waypoint [&BGICAAA=] | Chuka and Champawat/1 | 2920:11 | 
-trip Caledon Forest
-  stop Atzintli | Sperrins Waypoint [&BDkBAAA=] | Chuka and Champawat/1 | 2920:3 | 
-trip Metrica Province
-  stop Legendary Champawat | Akk Wilds Waypoint [&BEIAAAA=] | Chuka and Champawat/1 | 2920:4 2920:10 2920:13 2920:18 | 
-  stop Akk Wilds | Desider Atum Waypoint [&BEgAAAA=] | Chuka and Champawat/1 | 2920:2 | 
-  stop Researcher Hrappa | Rana Landing Complex Waypoint [&BEMAAAA=] | Chuka and Champawat/1 | 2920:1 | 
-trip Lornar's Pass
-  stop Demon's Maw | Demon's Maw Waypoint [&BOYAAAA=] | Chuka and Champawat/1 | 2920:8 | 
-  stop Free Venpa and help her reach safety | Demon's Maw Waypoint [&BOYAAAA=] | Chuka and Champawat/1 | 2920:9 | 
-trip Southsun Cove
-  stop Lionguard Liella | Kiel's Outpost Waypoint [&BNwGAAA=] | Chuka and Champawat/1 | 2920:5 2920:6 | 
-trip Fields of Ruin
-  stop Captain Carbins | Rosko's Campsite Waypoint [&BNgAAAA=] | Chuka and Champawat/1 | 2920:17 | 
-  stop Traveling Priestess | Tenaebron Waypoint [&BNcAAAA=] | Chuka and Champawat/1 | 2920:16 | 
-trip Snowden Drifts
-  stop Defeat the largos before it kills Silent Snowfall | Exile Waypoint [&BLwAAAA=] | Chuka and Champawat/1 | 2990:6 | 
-  stop Bagred the Hunter | Snowdrift Haven Waypoint [&BLkAAAA=] | Chuka and Champawat/1 | 2920:0 2920:19 2990:0 2990:1 2990:2 | Crude Leather Book (craft), Hunter's Journal: Entry 1, Hunter's Journal: Entry 2, Hunter's Journal: Entry 3, Hunter's Journal: Entry 4, Hunter's Journal: Entry 5, Hunter's Journal: Entry 6, Hunter's Journal: Entry 7, Hunter's Journal: Entry 8, Hunter's Journal: Entry 9, Hunter's Journal: Entry 10, Hunter's Journal: Entry 11, Hunter's Journal: Entry 12, Hunter's Journal: Entry 13, Hunter's Journal: Entry 14, Hunter's Journal: Entry 15, Hunter's Journal: Entry 16, Hunter's Journal: Entry 17, Hunter's Journal: Entry 18
+trip Brisban Wildlands
+  stop Seraph Watchman Morina | East End Waypoint [&BGAAAAA=] | Chuka and Champawat/1 | 2990:5 | 
 trip Instances and other places
   stop Tiger | - - | Chuka and Champawat/1 | 2990:3 | 
 trip Metrica Province
+  stop Researcher Hrappa | Rana Landing Complex Waypoint [&BEMAAAA=] | Chuka and Champawat/1 | 2920:1 | Hunter's Journal
+  stop Akk Wilds | Desider Atum Waypoint [&BEgAAAA=] | Chuka and Champawat/1 | 2920:2 | Hunter's Journal: Entry 1
+trip Caledon Forest
+  stop Atzintli | Sperrins Waypoint [&BDkBAAA=] | Chuka and Champawat/1 | 2920:3 | Hunter's Journal: Entry 2
+  stop Legendary Champawat (Caledon Forest) | Brigid's Overlook Waypoint [&BDgBAAA=] | Chuka and Champawat/1 | 2920:4 | Hunter's Journal: Entry 3
+trip Southsun Cove
+  stop Lionguard Liella | Kiel's Outpost Waypoint [&BNwGAAA=] | Chuka and Champawat/1 | 2920:5 2920:6 | Hunter's Journal: Entry 4
+trip Sparkfly Fen
+  stop The Tower of Modius | Ocean's Gullet Waypoint [&BMkBAAA=] | Chuka and Champawat/1 | 2920:7 | Hunter's Journal: Entry 6
+trip Lornar's Pass
+  stop Demon's Maw | Demon's Maw Waypoint [&BOYAAAA=] | Chuka and Champawat/1 | 2920:8 | Hunter's Journal: Entry 7
+  stop Free Venpa and help her reach safety | Demon's Maw Waypoint [&BOYAAAA=] | Chuka and Champawat/1 | 2920:9 | Hunter's Journal: Entry 8
+trip Dredgehaunt Cliffs
+  stop Legendary Champawat (Dredgehaunt Cliffs) | Sorrow's Embrace Waypoint [&BD8FAAA=] | Chuka and Champawat/1 | 2920:10 | Hunter's Journal: Entry 9
+  stop Frusenfell Creek | Graupel Waypoint [&BGICAAA=] | Chuka and Champawat/1 | 2920:11 | Hunter's Journal: Entry 10
+trip Diessa Plateau
+  stop Anya Fairmind | Nolan Waypoint [&BN4AAAA=] | Chuka and Champawat/1 | 2920:12 | Hunter's Journal: Entry 11
+  stop Legendary Champawat (Diessa Plateau) | Redreave Mill Waypoint [&BMYDAAA=] | Chuka and Champawat/1 | 2920:13 | Hunter's Journal: Entry 12
+trip Plains of Ashford
+  stop Latres Bladebane | Spirit Hunter Camp Waypoint [&BJkDAAA=] | Chuka and Champawat/1 | 2920:14 | Hunter's Journal: Entry 13
+  stop Loreclaw Expanse | Loreclaw Waypoint [&BMcDAAA=] | Chuka and Champawat/1 | 2920:15 | Hunter's Journal: Entry 14
+trip Fields of Ruin
+  stop Traveling Priestess | Tenaebron Waypoint [&BNcAAAA=] | Chuka and Champawat/1 | 2920:16 | Hunter's Journal: Entry 15
+  stop Captain Carbins | Rosko's Campsite Waypoint [&BNgAAAA=] | Chuka and Champawat/1 | 2920:17 | Hunter's Journal: Entry 16
+  stop Legendary Champawat (Fields of Ruin) | Rosko's Campsite Waypoint [&BNgAAAA=] | Chuka and Champawat/1 | 2920:18 | Hunter's Journal: Entry 17
+trip Snowden Drifts
+  stop Bagred the Hunter (return) | Snowdrift Haven Waypoint [&BLkAAAA=] | Chuka and Champawat/1 | 2920:19 2990:1 | Hunter's Journal: Entry 18, Hunter's Journal: Entry 1, Hunter's Journal: Entry 2, Hunter's Journal: Entry 3, Hunter's Journal: Entry 4, Hunter's Journal: Entry 5, Hunter's Journal: Entry 6, Hunter's Journal: Entry 7, Hunter's Journal: Entry 8, Hunter's Journal: Entry 9, Hunter's Journal: Entry 10, Hunter's Journal: Entry 11, Hunter's Journal: Entry 12, Hunter's Journal: Entry 13, Hunter's Journal: Entry 14, Hunter's Journal: Entry 15, Hunter's Journal: Entry 16, Hunter's Journal: Entry 17
+trip Snowden Drifts
   finish Chuka and Champawat/2 | 2921:0 2921:1 2921:2 2921:3 2921:4 2921:5 2921:6 2921:7 2921:8 2921:9 2921:10 2921:11 2921:12 2921:13 2921:14 2921:15 | Craft: Basic Short-Bow Requisition, The Art of Woodworking: Short-Bow Stave Edition Vol. 2, Elder Short Bow Stave Requisition, Runed Short-Bow Stave, The Art of Tanning: Short-Bow String Edition Vol. 2, Thick Short Bow String Requisition, Imbued Short-Bow String, Precise Short-Bow Woodworking Tools · Get: Desert Magics: Short-Bow Edition Vol. 2 (Requires 1000 Bandit Crests), Jungle Magics: Short-Bow Edition Vol. 2 (Requires 200 Geodes), Old World Magics: Short-Bow Edition Vol. 2 (Requires 100 Obsidian Shards), Ancient Water Magics: Short-Bow Edition Vol. 2 (Requires 100 Karka Shells), Herbal Magics: Short-Bow Edition Vol. 2 (Requires 25 Passion Flowers), Stabilizing Magics: Short-Bow Edition Vol. 2 (Requires 25 Stabilizing Matrices) · Buy: Chuka and Champawat Vol. 2 · Craft, then salvage: The Hunt
   unlock Chuka and Champawat/3
-  stop Cascade Descent | Akk Wilds Waypoint [&BEIAAAA=] | Chuka and Champawat/3 | 2946:4 | 
-  stop Old Oola Lab | Akk Wilds Waypoint [&BEIAAAA=] | Chuka and Champawat/3 | 2946:6 | 
-  stop Aqualimit Leader | Old Golem Factory Waypoint [&BK4EAAA=] | Chuka and Champawat/3 | 2946:1 2946:2 | 
-trip Diessa Plateau
-  stop Crimson Plateau | Redreave Mill Waypoint [&BMYDAAA=] | Chuka and Champawat/3 | 2946:12 | 
-trip Plains of Ashford
-  stop Loreclaw Expanse | Loreclaw Waypoint [&BMcDAAA=] | Chuka and Champawat/3 | 2946:13 | 
-trip Snowden Drifts
   stop Defeat the champion icebrood goliath | Snowhawk Landing Waypoint [&BL8AAAA=] | Chuka and Champawat/3 | 2951:9 | 
-trip Divinity's Reach
-  stop Shadow | Palace Waypoint [&BCkDAAA=] | Chuka and Champawat/3 | 2951:13 | Slab of Poultry Meat
 trip Instances and other places
   stop Legendary Archdiviner | - - | Chuka and Champawat/3 | 2951:14 | 
   stop Old Tom | - - | Chuka and Champawat/3 | 2951:15 | 
   stop Captain Mai Trin | - - | Chuka and Champawat/3 | 2951:16 | 
   stop Captain Ashym | - - | Chuka and Champawat/3 | 2951:17 | 
-trip Tangled Depths
-  stop Outpost: Teku Nuhoch | Ogre Camp Waypoint [&BMwHAAA=] | Chuka and Champawat/3 | 2951:4 | 
-  stop Outpost: SCAR Bivouac | SCAR Camp Waypoint [&BAAIAAA=] | Chuka and Champawat/3 | 2946:3 | 
+trip Divinity's Reach
+  stop Shadow | Palace Waypoint [&BCkDAAA=] | Chuka and Champawat/3 | 2951:13 | Slab of Poultry Meat
 trip Dredgehaunt Cliffs
   stop Theign Spiritwalk | Kenning Testing Ground Waypoint [&BF4CAAA=] | Chuka and Champawat/3 | 2951:10 | 
-trip Sparkfly Fen
-  stop The Tower of Modius | Ocean's Gullet Waypoint [&BMkBAAA=] | Chuka and Champawat/3 | 2946:10 | 
-trip Caledon Forest
-  stop Dreamdark Enclave | Spiral Waypoint [&BDUBAAA=] | Chuka and Champawat/3 | 2946:7 | 
 trip Brisban Wildlands
   stop The Wendon Steps | Wendon Waypoint [&BF0AAAA=] | Chuka and Champawat/3 | 2951:6 | 
 trip Frostgorge Sound
-  stop Defeat the champion | Skyheight Steading Waypoint [&BIECAAA=] | Chuka and Champawat/3 | 2951:7 | 
+  stop Champion Ice Drake Broodmother | Skyheight Steading Waypoint [&BIECAAA=] | Chuka and Champawat/3 | 2951:7 | 
 trip Dragon's Stand
   stop Dragon's Stand | - - | Chuka and Champawat/3 | 2951:5 | 
-trip Southsun Cove
-  stop Skipping Stones | Lion Point Waypoint [&BNAGAAA=] | Chuka and Champawat/3 | 2946:8 | 
-  stop Champion Reef Rider | Lion Point Waypoint [&BNAGAAA=] | Chuka and Champawat/3 | 2946:9 | 
-trip Verdant Brink
-  stop Fumerol Caves | Jaka Itzel Waypoint [&BOAHAAA=] | Chuka and Champawat/3 | 2946:5 | 
-  stop Outpost: The Ordnance Corps | Mellaggan's Valor Waypoint [&BNUHAAA=] | Chuka and Champawat/3 | 2951:3 | 
-trip Lornar's Pass
-  stop Twoheaded Meadows | Demon's Maw Waypoint [&BOYAAAA=] | Chuka and Champawat/3 | 2946:11 | 
 trip Straits of Devastation
   stop Harley | Fort Trinity Waypoint [&BO4CAAA=] | Chuka and Champawat/3 | 2951:12 | Slab of Poultry Meat
+trip Mount Maelstrom
+  stop Elena's Kitty | Oxbow Isle Waypoint [&BNECAAA=] | Chuka and Champawat/3 | 2951:11 | Slab of Poultry Meat
 trip Fields of Ruin
-  stop Defend Cymbel and Nia from the ogres trying to steal their pets | Deathblade's Watch Waypoint [&BNQAAAA=] | Chuka and Champawat/3 | 2946:0 2946:15 2951:0 | Crude Leather Book (craft)
-  stop Halkor Meadows | Rosko's Campsite Waypoint [&BNgAAAA=] | Chuka and Champawat/3 | 2946:14 | 
-  stop Cymbel | Deathblade's Watch Waypoint [&BNQAAAA=] | Chuka and Champawat/3 | 2951:1 2951:2 | Crude Leather Book (craft), Naturalist's Journal: Entry 1, Naturalist's Journal: Entry 2, Naturalist's Journal: Entry 3, Naturalist's Journal: Entry 4, Naturalist's Journal: Entry 5, Naturalist's Journal: Entry 6, Naturalist's Journal: Entry 7, Naturalist's Journal: Entry 8, Naturalist's Journal: Entry 9, Naturalist's Journal: Entry 10, Naturalist's Journal: Entry 11, Naturalist's Journal: Entry 12, Naturalist's Journal: Entry 13, Naturalist's Journal: Entry 14, Naturalist's Journal: Entry 15
+  stop Cymbel | Deathblade's Watch Waypoint [&BNQAAAA=] | Chuka and Champawat/3 | 2951:1 | Crude Leather Book (craft)
+  stop Halkor Meadows | Rosko's Campsite Waypoint [&BNgAAAA=] | Chuka and Champawat/3 | 2946:14 | Naturalist's Journal
+trip Caledon Forest
+  stop Dreamdark Enclave | Spiral Waypoint [&BDUBAAA=] | Chuka and Champawat/3 | 2946:7 | Naturalist's Journal
+trip Metrica Province
+  stop Old Oola Lab | Akk Wilds Waypoint [&BEIAAAA=] | Chuka and Champawat/3 | 2946:6 | Naturalist's Journal
+  stop Aqualimit Leader | Old Golem Factory Waypoint [&BK4EAAA=] | Chuka and Champawat/3 | 2946:1 2946:2 | Naturalist's Journal
+trip Diessa Plateau
+  stop Crimson Plateau | Redreave Mill Waypoint [&BMYDAAA=] | Chuka and Champawat/3 | 2946:12 | Naturalist's Journal
+trip Tangled Depths
+  stop Outpost: Teku Nuhoch | Ogre Camp Waypoint [&BMwHAAA=] | Chuka and Champawat/3 | 2951:4 | 
+  stop Outpost: SCAR Bivouac | SCAR Camp Waypoint [&BAAIAAA=] | Chuka and Champawat/3 | 2946:3 | Naturalist's Journal
+  stop Cascade Descent | SCAR Camp Waypoint [&BAAIAAA=] | Chuka and Champawat/3 | 2946:4 | Naturalist's Journal
+trip Plains of Ashford
+  stop Loreclaw Expanse | Loreclaw Waypoint [&BMcDAAA=] | Chuka and Champawat/3 | 2946:13 | Naturalist's Journal
+trip Sparkfly Fen
+  stop The Tower of Modius | Ocean's Gullet Waypoint [&BMkBAAA=] | Chuka and Champawat/3 | 2946:10 | Naturalist's Journal
+trip Verdant Brink
+  stop Fumerol Caves | Jaka Itzel Waypoint [&BOAHAAA=] | Chuka and Champawat/3 | 2946:5 | Naturalist's Journal
+  stop Outpost: The Ordnance Corps | Mellaggan's Valor Waypoint [&BNUHAAA=] | Chuka and Champawat/3 | 2951:3 | 
+trip Southsun Cove
+  stop Skipping Stones | Lion Point Waypoint [&BNAGAAA=] | Chuka and Champawat/3 | 2946:8 | Naturalist's Journal
+  stop Champion Reef Rider | Lion Point Waypoint [&BNAGAAA=] | Chuka and Champawat/3 | 2946:9 | Naturalist's Journal, Naturalist's Journal: Entry 8
+trip Lornar's Pass
+  stop Twoheaded Meadows | Demon's Maw Waypoint [&BOYAAAA=] | Chuka and Champawat/3 | 2946:11 | Naturalist's Journal
+trip Fields of Ruin
+  stop Defend Cymbel and Nia from the ogres trying to steal their pets | Deathblade's Watch Waypoint [&BNQAAAA=] | Chuka and Champawat/3 | 2946:0 2946:15 2951:0 | Crude Leather Book (craft), Naturalist's Journal: Entry 1, Naturalist's Journal: Entry 2, Naturalist's Journal: Entry 3, Naturalist's Journal: Entry 4, Naturalist's Journal: Entry 5, Naturalist's Journal: Entry 6, Naturalist's Journal: Entry 7, Naturalist's Journal: Entry 8, Naturalist's Journal: Entry 9, Naturalist's Journal: Entry 10, Naturalist's Journal: Entry 11, Naturalist's Journal: Entry 12, Naturalist's Journal: Entry 13, Naturalist's Journal: Entry 14
+  stop Cymbel (return) | Deathblade's Watch Waypoint [&BNQAAAA=] | Chuka and Champawat/3 | 2951:2 | Naturalist's Journal: Entry 1, Naturalist's Journal: Entry 2, Naturalist's Journal: Entry 3, Naturalist's Journal: Entry 4, Naturalist's Journal: Entry 5, Naturalist's Journal: Entry 6, Naturalist's Journal: Entry 7, Naturalist's Journal: Entry 8, Naturalist's Journal: Entry 9, Naturalist's Journal: Entry 10, Naturalist's Journal: Entry 11, Naturalist's Journal: Entry 12, Naturalist's Journal: Entry 13, Naturalist's Journal: Entry 14, Naturalist's Journal: Entry 15
 trip Timberline Falls
   stop Serpent Stones | Serpent Waypoint [&BEUCAAA=] | Chuka and Champawat/3 | 2951:8 | 
 trip Mount Maelstrom
-  stop Elena's Kitty | Oxbow Isle Waypoint [&BNECAAA=] | Chuka and Champawat/3 | 2951:11 | Slab of Poultry Meat
-trip Harathi Hinterlands
   finish Chuka and Champawat/3 | 2951:18 2951:19 | Buy: Chuka and Champawat Vol. 3 · Craft, then salvage: The Ambush
   unlock Chuka and Champawat/4
-  stop Defeat Ulgoth the Modniir and his minions | Cloven Hoof Waypoint [&BLEAAAA=] | Chuka and Champawat/4 | 2943:3 | Tiger cub (pick one up in your Tiger Den)
-  stop Defeat the bandits' pet broodmother | Demetra Waypoint [&BKsAAAA=] | Chuka and Champawat/4 | 2943:9 | Tiger cub (pick one up in your Tiger Den)
-  stop Protect Fen as he makes his way into the Bonerattler Caverns | Demetra Waypoint [&BKsAAAA=] | Chuka and Champawat/4 | 2943:11 | Tiger cub (pick one up in your Tiger Den)
-  stop Fawcett's Bounty | Seraph's Landing Waypoint [&BKcAAAA=] | Chuka and Champawat/4 | 2933:6 | 
-trip Gendarran Fields
-  stop Tholaun | Almuten Waypoint [&BJQBAAA=] | Chuka and Champawat/4 | 2943:12 | Recipe: Small Flute, Small Flute (craft), Tiger cub (pick one up in your Tiger Den)
-  stop Protect the Lupikids as they search for treasure | Applenook Hamlet Waypoint [&BJEBAAA=] | Chuka and Champawat/4 | 2943:13 | Tiger cub (pick one up in your Tiger Den)
-trip Mount Maelstrom
   stop Tiger Den | - - | Chuka and Champawat/4 | 2913:2 | Heat Stone (craft)
   stop Hidden Garden | Crucible of Eternity Waypoint [&BEIFAAA=] | Chuka and Champawat/4 | 2933:8 | 
   stop Defeat the Inquest's golem Mark II | Old Sledge Site Waypoint [&BNQCAAA=] | Chuka and Champawat/4 | 2943:1 | Tiger cub (pick one up in your Tiger Den)
-trip Straits of Devastation
-  stop Lightfoot Passage | Fort Trinity Waypoint [&BO4CAAA=] | Chuka and Champawat/4 | 2933:7 | 
-trip Fields of Ruin
-  stop Cymbel | Deathblade's Watch Waypoint [&BNQAAAA=] | Chuka and Champawat/4 | 2913:0 2913:1 2913:3 2913:4 2913:5 2913:6 2913:7 2913:8 2913:9 2913:10 2913:11 2913:12 2933:0 2933:9 2943:0 2974:1 2974:2 2974:3 2974:4 2974:5 2974:6 | Crude Leather Book (craft), Tiger Nesting Materials (craft), Artificial Tiger Milk (craft), Nutritional Tiger Milk (craft), Infused Tiger Milk (craft), Tiger Food (craft), Nutritional Tiger Food (craft), Infused Tiger Food (craft), Tough Leather Ball (craft), Tiger Scratching Post (craft), Tiger Pole (craft), Tiger Gym (craft)
 trip Blazeridge Steppes
   stop The Shatterer | Lowland Burns Waypoint [&BE4DAAA=] | Chuka and Champawat/4 | 2943:4 | Tiger cub (pick one up in your Tiger Den)
   stop Craze's Folly | Terra Carorunda Waypoint [&BAECAAA=] | Chuka and Champawat/4 | 2933:4 | 
+trip Gendarran Fields
+  stop Tholaun | Almuten Waypoint [&BJQBAAA=] | Chuka and Champawat/4 | 2943:12 | Recipe: Small Flute, Small Flute (craft), Tiger cub (pick one up in your Tiger Den)
+  stop Protect the Lupikids as they search for treasure | Applenook Hamlet Waypoint [&BJEBAAA=] | Chuka and Champawat/4 | 2943:13 | Tiger cub (pick one up in your Tiger Den)
 trip Verdant Brink
   stop Outpost: Noble Crash Site | Faren's Flyer Waypoint [&BO8HAAA=] | Chuka and Champawat/4 | 2943:7 | Tiger cub (pick one up in your Tiger Den)
-trip Timberline Falls
-  stop Champion Ram | Krongar Waypoint [&BFICAAA=] | Chuka and Champawat/4 | 2943:5 | Tiger cub (pick one up in your Tiger Den)
-  stop Coddler's Cove | Okarinoo Waypoint [&BEYCAAA=] | Chuka and Champawat/4 | 2943:10 | Tiger cub (pick one up in your Tiger Den)
-trip Queensdale
-  stop Demongrub Pits | Godslost Waypoint [&BPwAAAA=] | Chuka and Champawat/4 | 2933:5 | 
 trip Cursed Shore
   stop Risen Gorilla | Murdered Dreams Waypoint [&BCIDAAA=] | Chuka and Champawat/4 | 2943:8 | Tiger cub (pick one up in your Tiger Den)
+trip Fields of Ruin
+  stop Cymbel | Deathblade's Watch Waypoint [&BNQAAAA=] | Chuka and Champawat/4 | 2913:0 2913:1 2913:3 2913:4 2913:5 2913:6 2913:7 2913:8 2913:9 2913:10 2913:11 2913:12 2933:0 2933:9 2943:0 2974:1 2974:2 2974:3 2974:4 2974:5 2974:6 | Crude Leather Book (craft), Tiger Nesting Materials (craft), Artificial Tiger Milk (craft), Nutritional Tiger Milk (craft), Infused Tiger Milk (craft), Tiger Food (craft), Nutritional Tiger Food (craft), Infused Tiger Food (craft), Tough Leather Ball (craft), Tiger Scratching Post (craft), Tiger Pole (craft), Tiger Gym (craft)
+trip Straits of Devastation
+  stop Lightfoot Passage | Fort Trinity Waypoint [&BO4CAAA=] | Chuka and Champawat/4 | 2933:7 | 
+trip Queensdale
+  stop Demongrub Pits | Godslost Waypoint [&BPwAAAA=] | Chuka and Champawat/4 | 2933:5 | 
 trip Kessex Hills
   stop The Collapsed Observatory | Cereboth Waypoint [&BBIAAAA=] | Chuka and Champawat/4 | 2933:3 | 
-trip Fireheart Rise
-  stop Rebel's Seclusion | Breaktooth's Waypoint [&BBoCAAA=] | Chuka and Champawat/4 | 2933:2 | 
 trip Lornar's Pass
   stop Griffonrook Run | False Lake Waypoint [&BOgAAAA=] | Chuka and Champawat/4 | 2933:1 | 
 trip Bloodtide Coast
   stop Admiral Taidha Covington | Laughing Gull Waypoint [&BKgBAAA=] | Chuka and Champawat/4 | 2943:2 | Tiger cub (pick one up in your Tiger Den)
-trip The Silverwastes
-  stop Mordrem Vinewrath | Drydock Grotto Waypoint [&BLoHAAA=] | Chuka and Champawat/4 | 2943:6 | Tiger cub (pick one up in your Tiger Den)
+trip Harathi Hinterlands
+  stop Defeat Ulgoth the Modniir and his minions | Cloven Hoof Waypoint [&BLEAAAA=] | Chuka and Champawat/4 | 2943:3 | Tiger cub (pick one up in your Tiger Den)
+  stop Defeat the bandits' pet broodmother | Demetra Waypoint [&BKsAAAA=] | Chuka and Champawat/4 | 2943:9 | Tiger cub (pick one up in your Tiger Den)
+  stop Protect Fen as he makes his way into the Bonerattler Caverns | Demetra Waypoint [&BKsAAAA=] | Chuka and Champawat/4 | 2943:11 | Tiger cub (pick one up in your Tiger Den)
+  stop Fawcett's Bounty | Seraph's Landing Waypoint [&BKcAAAA=] | Chuka and Champawat/4 | 2933:6 | 
+trip Timberline Falls
+  stop Champion Ram | Krongar Waypoint [&BFICAAA=] | Chuka and Champawat/4 | 2943:5 | Tiger cub (pick one up in your Tiger Den)
+  stop Coddler's Cove | Okarinoo Waypoint [&BEYCAAA=] | Chuka and Champawat/4 | 2943:10 | Tiger cub (pick one up in your Tiger Den)
+trip Fireheart Rise
+  stop Rebel's Seclusion | Breaktooth's Waypoint [&BBoCAAA=] | Chuka and Champawat/4 | 2933:2 | 
 trip Wayfarer Foothills
   stop Shaman Sigarr | Outcast's Waypoint [&BHIBAAA=] | Chuka and Champawat/4 | 2913:13 2913:14 | Lesser Vision Crystal (craft)
+trip The Silverwastes
+  stop Mordrem Vinewrath | Drydock Grotto Waypoint [&BLoHAAA=] | Chuka and Champawat/4 | 2943:6 | Tiger cub (pick one up in your Tiger Den)
 end Chuka and Champawat/4 | 2974:0 2974:7 2974:8 | Craft: Tigris · Get: Mini Tiger Spirit · Buy: Chuka and Champawat Vol. 4

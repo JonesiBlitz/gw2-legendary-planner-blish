@@ -1,5 +1,5 @@
 {"weapons":["Kudzu"],"progress":[],"ticks":[],"runs":60}
-summary weapons=1 stops=18/18 minimum=17 trips=14/14
+summary weapons=1 stops=18/18 minimum=18 trips=15/15
 trip Southsun Cove
   unlock Kudzu/1
   stop Delicate Passion Flower | - - | Kudzu/1 | 2193:5 | 
@@ -14,26 +14,27 @@ trip Fireheart Rise
 trip Fractals of the Mists
   stop Urban Battleground Fractal | - - | Kudzu/1 | 2193:1 | 
   stop Swampland Fractal | - - | Kudzu/1 | 2193:8 | 
-trip Kessex Hills
-  stop The Collapsed Observatory | Cereboth Waypoint [&BBIAAAA=] | Kudzu/1 | 2193:9 | 
+trip Blazeridge Steppes
+  stop Craze's Folly | Terra Carorunda Waypoint [&BAECAAA=] | Kudzu/1 | 2193:10 | 
 trip Caledon Forest
   stop Tears of Itlaocol | Falias Thorp Waypoint [&BD4BAAA=] | Kudzu/1 | 2193:11 | 
-trip Blazeridge Steppes
-  stop Cave Troll | Expanse Waypoint [&BP4BAAA=] | Kudzu/1 | 2193:10 | 
-trip Gendarran Fields
+trip Kessex Hills
+  stop The Collapsed Observatory | Cereboth Waypoint [&BBIAAAA=] | Kudzu/1 | 2193:9 | 
+trip Cursed Shore
   finish Kudzu/1 | 2193:2 2193:4 2193:7 | Get: Blooming Artichoke, Cactus Flower, Lotus Flower
   finish Kudzu/2 | 2311:0 2311:1 2311:2 2311:3 2311:4 2311:5 2311:6 2311:7 2311:8 2311:9 2311:10 2311:11 2311:12 2311:13 2311:14 2311:15 | Craft: Basic Elder Longbow Requisition, The Art of Woodworking: Longbow Stave Edition, Elder Longbow Stave Requisition, Balanced Longbow Stave, The Art of Tanning: Longbow String Edition, Thick Longbow String Requisition, Reinforced Longbow String, Superior Longbow Woodworking Tools · Get: Desert Magics: Longbow Edition (Requires 1000 Bandit Crests), Jungle Magics: Longbow Edition (Requires 400 Geodes), Old World Magics: Longbow Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Longbow Edition (Requires 100 Karka Shells), Herbal Magics: Longbow Edition (Requires 25 Passion Flowers), Stabilizing Magics: Longbow Edition (Requires 25 Stabilizing Matrices) · Buy: Kudzu Vol. 2 · Craft, then salvage: Kudzu Experiment
   unlock Kudzu/3
-  stop Milton Book | Cornucopian Fields Waypoint [&BOMAAAA=] | Kudzu/3 | 2383:22 2383:23 2383:24 2383:25 2383:26 | 
-trip Blazeridge Steppes
-  stop Cave Troll | Expanse Waypoint [&BP4BAAA=] | Kudzu/3 | 2383:12 | 
-trip Cursed Shore
   stop Risen High Wizard | Arah Waypoint [&BCADAAA=] | Kudzu/3 | 2383:19 | 
   stop Veteran Risen Giant | Caer Shadowfain Waypoint [&BCEDAAA=] | Kudzu/3 | 2383:21 | 
   stop Champion Risen King | Jofast's Waypoint [&BB0DAAA=] | Kudzu/3 | 2383:20 | 
 trip Mount Maelstrom
   stop Hidden Garden | Crucible of Eternity Waypoint [&BEIFAAA=] | Kudzu/3 | 2383:0 2383:1 2383:2 2383:3 2383:4 2383:5 2383:6 2383:7 2383:8 2383:9 2383:10 2383:11 2383:13 2383:14 2383:15 2383:16 | Fish Carcass, Compost, Noxious Seed Pouch
+trip Lornar's Pass
+  stop Pirate Vintner | Demon's Maw Waypoint [&BOYAAAA=] | Kudzu/3 | 2383:12 | 
+trip Straits of Devastation
+  stop Champion Risen Megalodon | Underbelly Waypoint [&BFkGAAA=] | Kudzu/3 | 2383:18 | Megalodon Bone Meal
+trip Gendarran Fields
+  stop Milton Book | Cornucopian Fields Waypoint [&BOMAAAA=] | Kudzu/3 | 2383:22 2383:23 2383:24 2383:25 2383:26 | 
 trip Sparkfly Fen
-  stop Champion Risen Megalodon | Ocean's Gullet Waypoint [&BMkBAAA=] | Kudzu/3 | 2383:18 | Megalodon Bone Meal
   stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | Kudzu/3 | 2383:17 | 
 end Kudzu/3 | 2383:27 2383:28 | Buy: Kudzu Vol. 3 · Craft, then salvage: Perfected Longbow

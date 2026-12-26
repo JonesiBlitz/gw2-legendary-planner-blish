@@ -1,47 +1,45 @@
 {"weapons":["Kraitkin"],"progress":[],"ticks":[],"runs":60}
-summary weapons=1 stops=22/22 minimum=22 trips=17/17
-trip Southsun Cove
+summary weapons=1 stops=21/21 minimum=21 trips=16/16
+trip Frostgorge Sound
   unlock Kraitkin/1
-  stop Reef Rider | - - | Kraitkin/1 | 2483:0 | 
+  stop Arctic Jellyfish | - - | Kraitkin/1 | 2483:6 | 
 trip Dry Top
   stop Dune Soarer | Restoration Refuge Waypoint [&BIgHAAA=] | Kraitkin/1 | 2483:2 | 
+trip Southsun Cove
+  stop Reef Rider | - - | Kraitkin/1 | 2483:0 | 
 trip Instances and other places
   stop Breeze Rider | - - | Kraitkin/1 | 2483:1 | 
   stop Jellyfish | - - | Kraitkin/1 | 2483:5 | 
-trip Frostgorge Sound
-  stop Arctic Jellyfish | - - | Kraitkin/1 | 2483:6 | 
 trip Fractals of the Mists
   stop Solid Ocean Fractal | - - | Kraitkin/1 | 2483:4 | 
-trip Frostgorge Sound
+trip Instances and other places
   finish Kraitkin/1 | 2483:3 | Get: Wind Rider Tentacle
   finish Kraitkin/2 | 2522:0 2522:1 2522:2 2522:3 2522:4 2522:5 2522:6 2522:7 2522:8 | Craft: Weighted Trident Head, Balanced Trident Shaft · Get: Desert Magics: Trident Edition, Jungle Magics: Trident Edition, Old World Magics: Trident Edition, Ancient Water Magics: Trident Edition, Stabilizing Magics: Trident Edition · Buy: Kraitkin Vol. 2 · Craft, then salvage: Venom Experiment
   unlock Kraitkin/3
-  stop Defeat the champion | Skyheight Steading Waypoint [&BIECAAA=] | Kraitkin/3 | 2296:16 2296:18 | 
-trip Instances and other places
   stop Krait Hypnoss | - - | Kraitkin/3 | 2296:0 | 
-trip Timberline Falls
+trip Sparkfly Fen
   make Kraitkin/3 | 2296:1 | Craft: Krait Focusing Crystal
-  stop Kill the krait witch | Coil Waypoint [&BEcCAAA=] | Kraitkin/3 | 2296:14 | 
-  stop Sipedon Deeps | Nonmoa Waypoint [&BEkCAAA=] | Kraitkin/3 | 2296:5 | Krait Focusing Crystal
+  stop Splintered Coast | Brooloonu Waypoint [&BNEBAAA=] | Kraitkin/3 | 2296:9 2296:18 | Krait Focusing Crystal
+trip Metrica Province
+  stop Fisher's Beach Bend | Michotl Grounds Waypoint [&BLEEAAA=] | Kraitkin/3 | 2296:10 | Krait Focusing Crystal
+trip Malchor's Leap
+  stop Arcadian Deeps | Lights Waypoint [&BLICAAA=] | Kraitkin/3 | 2296:8 | Krait Focusing Crystal
+trip Bloodtide Coast
+  stop Flooded Castavall | Castavall Waypoint [&BK4BAAA=] | Kraitkin/3 | 2296:11 | Krait Focusing Crystal
+trip Straits of Devastation
+  stop Stygian Deeps | Vesper Bell Waypoint [&BPICAAA=] | Kraitkin/3 | 2296:2 | Krait Focusing Crystal
 trip Kessex Hills
   stop The Blood Witch | Ireko Tradecamp Waypoint [&BAoAAAA=] | Kraitkin/3 | 2296:15 | 
   stop Krait's Larder | Overlake Haven Waypoint [&BBMAAAA=] | Kraitkin/3 | 2296:3 | Krait Focusing Crystal
-trip Bloodtide Coast
-  stop Flooded Castavall | Castavall Waypoint [&BK4BAAA=] | Kraitkin/3 | 2296:11 | Krait Focusing Crystal
+trip Mount Maelstrom
+  stop Restless Deeps | Irwin Isle Waypoint [&BNICAAA=] | Kraitkin/3 | 2296:4 2296:16 | Krait Focusing Crystal
 trip Caledon Forest
   stop Quetzal Bay | Kraitbane Haven Waypoint [&BEABAAA=] | Kraitkin/3 | 2296:6 | Krait Focusing Crystal
   stop Locate and kill the transformed krait witch | Sperrins Waypoint [&BDkBAAA=] | Kraitkin/3 | 2296:13 | 
   stop Stormwreck Deeps | Titan's Staircase Waypoint [&BD0BAAA=] | Kraitkin/3 | 2296:7 | Krait Focusing Crystal
-trip Sparkfly Fen
-  stop Splintered Coast | Brooloonu Waypoint [&BNEBAAA=] | Kraitkin/3 | 2296:9 | Krait Focusing Crystal
 trip Fractals of the Mists
   stop Aquatic Ruins Fractal | - - | Kraitkin/3 | 2296:12 | Krait Focusing Crystal
-trip Metrica Province
-  stop Fisher's Beach Bend | Michotl Grounds Waypoint [&BLEEAAA=] | Kraitkin/3 | 2296:10 | Krait Focusing Crystal
-trip Mount Maelstrom
-  stop Restless Deeps | Irwin Isle Waypoint [&BNICAAA=] | Kraitkin/3 | 2296:4 | Krait Focusing Crystal
-trip Straits of Devastation
-  stop Stygian Deeps | Vesper Bell Waypoint [&BPICAAA=] | Kraitkin/3 | 2296:2 | Krait Focusing Crystal
-trip Malchor's Leap
-  stop Arcadian Deeps | Lights Waypoint [&BLICAAA=] | Kraitkin/3 | 2296:8 | Krait Focusing Crystal
+trip Timberline Falls
+  stop Kill the krait witch | Coil Waypoint [&BEcCAAA=] | Kraitkin/3 | 2296:14 | 
+  stop Sipedon Deeps | Nonmoa Waypoint [&BEkCAAA=] | Kraitkin/3 | 2296:5 | Krait Focusing Crystal
 end Kraitkin/3 | 2296:17 2296:19 2296:20 | Get: Risen Krait Talisman · Craft: Kraitkin Vol. 3 · Craft, then salvage: Perfected Trident

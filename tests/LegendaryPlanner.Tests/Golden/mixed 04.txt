@@ -1,186 +1,192 @@
 {"weapons":["Astralaria","Chuka and Champawat","Frostfang","Kamohoali'i Kotaki","Kraitkin","Kudzu","The Moot","The Predator"],"progress":[{"id":2447,"done":false,"bits":[1,6,7,8,11,12],"unlocked":true},{"id":2268,"done":false,"bits":[2,3,6,9,10,19,21,23,25,28,29,34,35,37,40,43,45,49,50],"unlocked":true},{"id":2921,"done":false,"unlocked":true},{"id":2946,"done":false,"unlocked":true},{"id":2951,"done":false,"bits":[6,12,13,18],"unlocked":true},{"id":2913,"done":true},{"id":2933,"done":true},{"id":2974,"done":false,"bits":[0,1,3,5,6],"unlocked":true},{"id":2478,"done":false,"bits":[1,2,4,5,8,10],"unlocked":true},{"id":2606,"done":false,"bits":[3,6,9,10,11],"unlocked":true},{"id":2306,"done":false,"bits":[1,3,6],"unlocked":true},{"id":2296,"done":false,"bits":[0,7,8,12,13,15,20]},{"id":2311,"done":true},{"id":2177,"done":false,"bits":[0,3,5,7,8,9,10,12,13],"unlocked":true},{"id":2374,"done":false,"bits":[0,4,6,9,13,14,16,17,19,21,22,23,25,26,28,31,32,33],"unlocked":true},{"id":2534,"done":false,"bits":[2,3,4,5,6,7,9,12,13,16],"unlocked":true},{"id":2280,"done":false,"bits":[1,4,5,8,9,10,11,16,18,19]}],"ticks":["2571:1","2571:4","2571:8","2447:0","2433:5","2433:6","2433:12","2433:21","2433:25","2268:2","2268:5","2268:9","2268:11","2268:12","2268:14","2268:19","2268:38","2268:40","2268:49","2268:52","2920:2","2920:17","2990:4","2921:0","2921:6","2946:3","2951:4","2913:8","2943:5","2478:7","2478:10","2478:12","2393:9","2393:29","2393:31","2393:33","2535:10","2535:12","2535:19","2296:11","2296:14","2193:7","2193:8","2177:0","2177:2","2177:4","2177:9","2291:5","2291:12","2374:11","2374:17","2374:23","2374:26","2503:2","2280:5","2280:12"],"runs":40}
-summary weapons=8 stops=212/226 minimum=203 trips=114/162
+summary weapons=8 stops=222/234 minimum=214 trips=125/164
 trip Brisban Wildlands
   stop Seraph Watchman Morina | East End Waypoint [&BGAAAAA=] | Chuka and Champawat/1 | 2990:5 | 
   stop Recover the Revered Terebinth from the Nightmare Court | Watchful Source Waypoint [&BFwAAAA=] | Kudzu/1 | 2193:0 | 
-trip Plains of Ashford
-  unlock Kamohoali'i Kotaki/1
-  stop Shark | - - | Kamohoali'i Kotaki/1 | 2642:1 2642:2 | 
-  stop Loreclaw Expanse | Loreclaw Waypoint [&BMcDAAA=] | Chuka and Champawat/1 | 2920:15 | 
-  stop Latres Bladebane | Spirit Hunter Camp Waypoint [&BJkDAAA=] | Chuka and Champawat/1 | 2920:14 | 
 trip Dry Top
   unlock Kraitkin/1
   stop Primeval Runescroll | - - | Astralaria/1 | 2571:15 | 
   stop Colocal | - - | The Moot/1 | 2177:1 | 
   stop Omadd's Machine | Repair Station Waypoint [&BJcHAAA=] | Astralaria/1 | 2571:9 | 
   stop Dune Soarer | Restoration Refuge Waypoint [&BIgHAAA=] | Kraitkin/1 | 2483:2 | 
-trip Diessa Plateau
-  stop Anya Fairmind | Nolan Waypoint [&BN4AAAA=] | Chuka and Champawat/1 | 2920:12 | 
+trip Kessex Hills
+  unlock Kamohoali'i Kotaki/1
+  stop The Collapsed Observatory | Cereboth Waypoint [&BBIAAAA=] | Kudzu/1 | 2193:9 | 
+  stop Shark | Overlake Haven Waypoint [&BBMAAAA=] | Kamohoali'i Kotaki/1 | 2642:1 | 
 trip Divinity's Reach
   stop Chamber of Ministers | Ministers Waypoint [&BP4EAAA=] | Astralaria/1 | 2571:2 | 
-trip Southsun Cove
-  stop Reef Rider | - - | Kraitkin/1 | 2483:0 | 
-  stop Delicate Passion Flower | - - | Kudzu/1 | 2193:5 | 
-  stop Lionguard Liella | Kiel's Outpost Waypoint [&BNwGAAA=] | Chuka and Champawat/1 | 2920:5 2920:6 | 
-trip Dredgehaunt Cliffs
-  stop Frusenfell Creek | Graupel Waypoint [&BGICAAA=] | Chuka and Champawat/1 | 2920:11 | 
-  stop Help Gerrvid search the ruins for treasure | Nottowr Fault Waypoint [&BGACAAA=] | Astralaria/1 | 2571:7 | 
-  stop Heimdahl's Last Stand | Steelbrachen Waypoint [&BFsCAAA=] | Astralaria/1 | 2571:12 | 
-  stop Leaning Grade | Toran Hollow Waypoint [&BFwCAAA=] | Astralaria/1 | 2571:10 | 
-  stop Ghost Stones | Wyrmblood Waypoint [&BGUCAAA=] | Astralaria/1 | 2571:11 | 
 trip Instances and other places
   stop Tiger | - - | Chuka and Champawat/1 | 2990:3 | 
   stop Breeze Rider | - - | Kraitkin/1 | 2483:1 | 
   stop Jellyfish | - - | Kraitkin/1 | 2483:5 | 
-trip Fields of Ruin
-  stop River Drake Broodmother | Fangfury Watch Waypoint [&BEwBAAA=] | The Moot/1 | 2177:11 | 
-  stop Legionnaire Crunchbone | Summit Waypoint [&BNUAAAA=] | The Predator/1 | 2534:8 | 
-  stop Traveling Priestess | Tenaebron Waypoint [&BNcAAAA=] | Chuka and Champawat/1 | 2920:16 | 
+trip Southsun Cove
+  stop Reef Rider | - - | Kraitkin/1 | 2483:0 | 
+  stop Delicate Passion Flower | - - | Kudzu/1 | 2193:5 | 
+  stop Shark (Southsun Cove) | Camp Karka Waypoint [&BNcGAAA=] | Kamohoali'i Kotaki/1 | 2642:2 | 
 trip Snowden Drifts
   stop Defeat the largos before it kills Silent Snowfall | Exile Waypoint [&BLwAAAA=] | Chuka and Champawat/1 | 2990:6 | 
   stop King Jalis's Refuge | Highpass Haven Waypoint [&BLUAAAA=] | Astralaria/1 | 2571:17 | 
-trip Wayfarer Foothills
-  stop Albin Chronicler | Twinspur Haven Waypoint [&BH0BAAA=] | Astralaria/1 | 2571:14 | 
-trip Iron Marches
-  stop Lake Desolann | Viper's Run Waypoint [&BOoBAAA=] | Frostfang/1 | 2478:11 | Essence of Kralkatorrik
-trip Lornar's Pass
-  stop Functional Steam Gizmo | - - | The Predator/1 | 2534:0 | 
-  stop Demon's Maw | Demon's Maw Waypoint [&BOYAAAA=] | Chuka and Champawat/1 | 2920:8 | 
-  stop Free Venpa and help her reach safety | Demon's Maw Waypoint [&BOYAAAA=] | Chuka and Champawat/1 | 2920:9 | 
-  stop Ogden Stonehealer | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/1 | 2571:18 | 
-trip Kessex Hills
-  stop The Collapsed Observatory | Cereboth Waypoint [&BBIAAAA=] | Kudzu/1 | 2193:9 | 
-trip Frostgorge Sound
-  stop Arctic Jellyfish | - - | Kraitkin/1 | 2483:6 | 
-  stop Clear the Quaggan Games competition grounds of hostile creatures | Dimotiki Waypoint [&BH8CAAA=] | Kamohoali'i Kotaki/1 | 2642:3 | 
-trip Caledon Forest
-  stop Tears of Itlaocol | Falias Thorp Waypoint [&BD4BAAA=] | Kudzu/1 | 2193:11 | 
-  stop Atzintli | Sperrins Waypoint [&BDkBAAA=] | Chuka and Champawat/1 | 2920:3 | 
-trip Metrica Province
-  stop Legendary Champawat | Akk Wilds Waypoint [&BEIAAAA=] | Chuka and Champawat/1 | 2920:4 2920:10 2920:13 2920:18 | 
-  stop Researcher Hrappa | Rana Landing Complex Waypoint [&BEMAAAA=] | Chuka and Champawat/1 | 2920:1 | 
+trip Fields of Ruin
+  stop River Drake Broodmother | Fangfury Watch Waypoint [&BEwBAAA=] | The Moot/1 | 2177:11 | 
+  stop Legendary Champawat (Fields of Ruin) | Rosko's Campsite Waypoint [&BNgAAAA=] | Chuka and Champawat/1 | 2920:18 | Hunter's Journal: Entry 17
+  stop Legionnaire Crunchbone | Summit Waypoint [&BNUAAAA=] | The Predator/1 | 2534:8 | 
 trip Malchor's Leap
   stop Valley of Lyss | Doric's Waypoint [&BKcCAAA=] | Kudzu/1 | 2193:3 | 
   stop Agent Livilla | Doric's Waypoint [&BKcCAAA=] | The Predator/1 | 2534:14 | 
   stop EVAC-U-ATOR 9000 | Versoconjouring Waypoint [&BLECAAA=] | The Predator/1 | 2534:10 | 
-trip Tangled Depths
-  stop Zinn's Print-o-Matic | Rata Novus Waypoint [&BAMIAAA=] | Astralaria/1 | 2571:3 | 
-trip Fireheart Rise
-  stop Nrocroc Chief | Apostate Waypoint [&BB0CAAA=] | Kudzu/1 | 2193:12 | 
-trip Auric Basin
-  stop Tarir, the Forgotten City | Forgotten City Waypoint [&BMYHAAA=] | Astralaria/1 | 2571:5 2571:6 | 
+trip Frostgorge Sound
+  stop Arctic Jellyfish | - - | Kraitkin/1 | 2483:6 | 
+  stop Clear the Quaggan Games competition grounds of hostile creatures | Dimotiki Waypoint [&BH8CAAA=] | Kamohoali'i Kotaki/1 | 2642:3 | 
+trip Snowden Drifts
+  stop Bagred the Hunter | Snowdrift Haven Waypoint [&BLkAAAA=] | Chuka and Champawat/1 | 2920:0 2920:19 2990:0 2990:2 | Crude Leather Book (craft), Completed Hunter's Journal, Hunter's Journal: Entry 18
+trip Wayfarer Foothills
+  stop Albin Chronicler | Twinspur Haven Waypoint [&BH0BAAA=] | Astralaria/1 | 2571:14 | 
+trip Iron Marches
+  stop Lake Desolann | Viper's Run Waypoint [&BOoBAAA=] | Frostfang/1 | 2478:11 | Essence of Kralkatorrik
+trip Dredgehaunt Cliffs
+  stop Help Gerrvid search the ruins for treasure | Nottowr Fault Waypoint [&BGACAAA=] | Astralaria/1 | 2571:7 | 
+  stop Heimdahl's Last Stand | Steelbrachen Waypoint [&BFsCAAA=] | Astralaria/1 | 2571:12 | 
+  stop Leaning Grade | Toran Hollow Waypoint [&BFwCAAA=] | Astralaria/1 | 2571:10 | 
+  stop Ghost Stones | Wyrmblood Waypoint [&BGUCAAA=] | Astralaria/1 | 2571:11 | 
+trip Caledon Forest
+  stop Tears of Itlaocol | Falias Thorp Waypoint [&BD4BAAA=] | Kudzu/1 | 2193:11 | 
+  stop Atzintli | Sperrins Waypoint [&BDkBAAA=] | Chuka and Champawat/1 | 2920:3 | Hunter's Journal: Entry 2
+  stop Legendary Champawat (Caledon Forest) | Brigid's Overlook Waypoint [&BDgBAAA=] | Chuka and Champawat/1 | 2920:4 | Hunter's Journal: Entry 3
 trip Cursed Shore
   stop Reliquary Vault | Jofast's Waypoint [&BB0DAAA=] | Astralaria/1 | 2571:13 | 
   stop Buried Archives | Shipwreck Rock Waypoint [&BOQGAAA=] | Astralaria/1 | 2571:0 | 
+trip Tangled Depths
+  stop Zinn's Print-o-Matic | Rata Novus Waypoint [&BAMIAAA=] | Astralaria/1 | 2571:3 | 
+trip Southsun Cove
+  stop Lionguard Liella | Kiel's Outpost Waypoint [&BNwGAAA=] | Chuka and Champawat/1 | 2920:5 2920:6 | Hunter's Journal: Entry 4
 trip Blazeridge Steppes
-  stop Cave Troll | Expanse Waypoint [&BP4BAAA=] | Kudzu/1 | 2193:10 | 
-trip Bloodtide Coast
-  stop Tropical Shark Tooth | Archen Foreland Waypoint [&BKMBAAA=] | Kamohoali'i Kotaki/1 | 2642:0 | 
+  stop Craze's Folly | Terra Carorunda Waypoint [&BAECAAA=] | Kudzu/1 | 2193:10 | 
+trip Sparkfly Fen
+  stop The Tower of Modius | Ocean's Gullet Waypoint [&BMkBAAA=] | Chuka and Champawat/1 | 2920:7 | Hunter's Journal: Entry 6
+trip Verdant Brink
+  stop Destroy the Mordrem breachers to cut off enemy reinforcements | Shipwreck Peak Waypoint [&BN4HAAA=] | The Predator/1 | 2534:11 | 
+trip Auric Basin
+  stop Tarir, the Forgotten City | Forgotten City Waypoint [&BMYHAAA=] | Astralaria/1 | 2571:5 2571:6 | 
+trip Metrica Province
+  stop Researcher Hrappa | Rana Landing Complex Waypoint [&BEMAAAA=] | Chuka and Champawat/1 | 2920:1 | Hunter's Journal
+trip Lornar's Pass
+  stop Functional Steam Gizmo | - - | The Predator/1 | 2534:0 | 
+  stop Demon's Maw | Demon's Maw Waypoint [&BOYAAAA=] | Chuka and Champawat/1 | 2920:8 | Hunter's Journal: Entry 7
+  stop Ogden Stonehealer | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/1 | 2571:18 | 
+  stop Free Venpa and help her reach safety | Demon's Maw Waypoint [&BOYAAAA=] | Chuka and Champawat/1 | 2920:9 | Hunter's Journal: Entry 8
 trip Gendarran Fields
   stop Not So Secret | Broadhollow Waypoint [&BOEAAAA=] | The Predator/1 | 2534:1 | 
-trip Sparkfly Fen
-  stop The Tower of Modius | Ocean's Gullet Waypoint [&BMkBAAA=] | Chuka and Champawat/1 | 2920:7 | 
+trip Fractals of the Mists
+  stop Cliffside Fractal | - - | Astralaria/1 | 2571:16 | 
+trip Fireheart Rise
+  finish Astralaria/2 | 2447:2 2447:3 2447:4 2447:5 2447:9 2447:10 2447:13 | Craft: The Art of Woodworking: Axe Haft Edition Vol. 2, Weighted Axe Haft (Craft the recipe unlocked by completing The Art of Woodworking: Axe Haft Edition Vol. 2), Precise Axe Forging Tools, Basic Axe Requisition (Craft 250 Basic Mithril Axe) · Get: Ancient Water Magics: Axe Edition Vol. 2 (Requires 100 Karka Shells), Herbal Magics: Axe Edition Vol. 2 (Requires 25 Passion Flowers) · Craft, then salvage: The Device
+  make Astralaria/3 | 2433:8 | Craft: Obsidian Magma Container
+  stop Nrocroc Chief | Apostate Waypoint [&BB0CAAA=] | Kudzu/1 | 2193:12 | 
+  stop Champion Flame Legion Effigy | Simurgh Waypoint [&BCUCAAA=] | Astralaria/3 | 2433:9 | Obsidian Magma Container
+  stop Vexa's Lab | Vidius Castrum Waypoint [&BBwCAAA=] | Astralaria/3 | 2433:18 | 
+trip Auric Basin
+  stop Mossheart Walk | Chak Hollow Waypoint [&BEkIAAA=] | Astralaria/3 | 2433:20 | 
+  stop Exalted Mastery Vendor | Forgotten City Waypoint [&BMYHAAA=] | Astralaria/3 | 2433:sheet-of-aurillium | 
+trip Tangled Depths
+  stop Legendary Chak Gerent | Ogre Camp Waypoint [&BMwHAAA=] | Astralaria/3 | 2433:27 | 
+  stop SCAR Bivouac | SCAR Camp Waypoint [&BAAIAAA=] | Astralaria/3 | 2433:16 | 
+trip Bloodtide Coast
+  stop Tropical Shark Tooth | Archen Foreland Waypoint [&BKMBAAA=] | Kamohoali'i Kotaki/1 | 2642:0 | 
+  stop Admiral Taidha Covington | Laughing Gull Waypoint [&BKgBAAA=] | Astralaria/3 | 2433:29 | 
+trip Fractals of the Mists
+  make Astralaria/3 | 2433:10 | Craft: Mists Imbued Jar
+  stop Volcanic Fractal | - - | Astralaria/3 | 2433:11 | Mists Imbued Jar
+  stop Molten Boss Fractal | - - | Astralaria/3 | 2433:13 | 
+  stop Uncategorized Fractal | - - | Astralaria/3 | 2433:17 | 
+trip Verdant Brink
+  make Astralaria/3 | 2433:2 | Craft: Aurillium Capsule
+  stop Pact Airship Strut | - - | Astralaria/3 | 2433:24 | Flying Circus: Silver
+  stop Night and the Enemy | Pact Encampment Waypoint [&BAgIAAA=] | Astralaria/3 | 2433:3 | Aurillium Capsule
+trip Blazeridge Steppes
+  stop Tail of the Star God | Gastor Gullet Waypoint [&BE8DAAA=] | Astralaria/3 | 2433:26 | 
+trip Straits of Devastation
+  stop Risen Bull Shark | - - | Kamohoali'i Kotaki/1 | 2642:4 | 
+  stop Champion Risen Captain | Sentry Waypoint [&BPsCAAA=] | Astralaria/3 | 2433:19 | 
+trip Dry Top
+  stop Scarlet Briar | Prosperity Waypoint [&BHoHAAA=] | Astralaria/3 | 2433:22 | Salvaged Compass, Damaged Airship Compass, Ancient Orrian Compass, Elder Dragons and Star Navigation Theories Vol. III
+trip Mount Maelstrom
+  stop Sik'klak | Bard's Waypoint [&BMwCAAA=] | The Predator/1 | 2534:15 | 
+  stop Megadestroyer | Maelstrom's Waypoint [&BM0CAAA=] | Astralaria/3 | 2433:7 | Quartz Vial (craft)
+trip Iron Marches
+  stop Ironhead Lake | Dewclaw Waypoint [&BOIBAAA=] | Astralaria/3 | 2433:1 | Wyvern's Liquid Fire, Elemental Flames (buy), Destroyer's Heat, Flame Effigy Embers, Fire Imbued Heart
+trip Dry Top
+  finish The Predator/2 | 2503:0 2503:1 2503:3 2503:4 2503:5 2503:6 2503:7 2503:8 2503:9 2503:10 2503:11 2503:12 2503:13 | Craft: Basic Mithril Rifle Requisition, The Art of Forging: Rifle Barrel Edition, The Art of Woodworking: Rifle Stock Edition, Balanced Rifle Stock, Superior Rifle Forging Tools · Get: Desert Magics: Rifle Edition (Requires 1000 Bandit Crests), Jungle Magics: Rifle Edition (Requires 400 Geodes), Old World Magics: Rifle Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Rifle Edition (Requires 100 Karka Shells), Herbal Magics: Rifle Edition (Requires 25 Passion Flowers), Stabilizing Magics: Rifle Edition (Requires 25 Stabilizing Matrices) · Buy: The Predator Vol. 2 · Craft, then salvage: The Hunter Experiment
+  stop Queen Chrii'kkt IV | Restoration Refuge Waypoint [&BIgHAAA=] | The Predator/3 | 2280:20 | 
+trip Blazeridge Steppes
+  stop Fina Duskmaker | Terra Carorunda Waypoint [&BAECAAA=] | The Predator/3 | 2280:0 | 
+trip Plains of Ashford
+  stop Kyra Sharptracker | Guardpoint Decimus Waypoint [&BJgDAAA=] | The Predator/3 | 2280:2 | 
+trip Metrica Province
+  stop C.L.E.A.N. Researcher Borpp | Survivor's Encampment Waypoint [&BEYAAAA=] | Astralaria/3 | 2433:4 | 
+trip Kessex Hills
+  stop The Blood Witch | Ireko Tradecamp Waypoint [&BAoAAAA=] | The Predator/3 | 2280:21 | 
+trip Gendarran Fields
+  stop Captain Wiley | Almuten Waypoint [&BJQBAAA=] | The Predator/3 | 2280:13 | 
+  stop Second Aetherblade Site | Broadhollow Waypoint [&BOEAAAA=] | Astralaria/3 | 2433:14 | 
+trip Caledon Forest
+  stop Warden Spy Alarin | Spiral Waypoint [&BDUBAAA=] | The Predator/3 | 2280:6 | 
+trip Dredgehaunt Cliffs
+  stop Legendary Champawat (Dredgehaunt Cliffs) | Sorrow's Embrace Waypoint [&BD8FAAA=] | Chuka and Champawat/1 | 2920:10 | Hunter's Journal: Entry 9
+  stop Frusenfell Creek | Graupel Waypoint [&BGICAAA=] | Chuka and Champawat/1 | 2920:11 | Hunter's Journal: Entry 10
+trip Diessa Plateau
+  stop Anya Fairmind | Nolan Waypoint [&BN4AAAA=] | Chuka and Champawat/1 | 2920:12 | Hunter's Journal: Entry 11
+  stop Legendary Champawat (Diessa Plateau) | Redreave Mill Waypoint [&BMYDAAA=] | Chuka and Champawat/1 | 2920:13 | Hunter's Journal: Entry 12
+trip Plains of Ashford
+  stop Latres Bladebane | Spirit Hunter Camp Waypoint [&BJkDAAA=] | Chuka and Champawat/1 | 2920:14 | Hunter's Journal: Entry 13
+  stop Loreclaw Expanse | Loreclaw Waypoint [&BMcDAAA=] | Chuka and Champawat/1 | 2920:15 | Hunter's Journal: Entry 14
+trip Mount Maelstrom
+  stop Champion Terror-Seven Krewe Leader | Judgment Waypoint [&BNUCAAA=] | The Predator/3 | 2280:15 | 
+trip Fields of Ruin
+  stop Traveling Priestess | Tenaebron Waypoint [&BNcAAAA=] | Chuka and Champawat/1 | 2920:16 | Hunter's Journal: Entry 15
 trip Snowden Drifts
-  stop Bagred the Hunter | Snowdrift Haven Waypoint [&BLkAAAA=] | Chuka and Champawat/1 | 2920:0 2920:19 2990:0 2990:1 2990:2 | Crude Leather Book (craft), Hunter's Journal: Entry 1, Hunter's Journal: Entry 2, Hunter's Journal: Entry 3, Hunter's Journal: Entry 4, Hunter's Journal: Entry 5, Hunter's Journal: Entry 6, Hunter's Journal: Entry 7, Hunter's Journal: Entry 8, Hunter's Journal: Entry 9, Hunter's Journal: Entry 10, Hunter's Journal: Entry 11, Hunter's Journal: Entry 12, Hunter's Journal: Entry 13, Hunter's Journal: Entry 14, Hunter's Journal: Entry 15, Hunter's Journal: Entry 16, Hunter's Journal: Entry 17, Hunter's Journal: Entry 18
+  stop Bagred the Hunter (return) | Snowdrift Haven Waypoint [&BLkAAAA=] | Chuka and Champawat/1 | 2990:1 | Hunter's Journal: Entry 1, Hunter's Journal: Entry 2, Hunter's Journal: Entry 3, Hunter's Journal: Entry 4, Hunter's Journal: Entry 5, Hunter's Journal: Entry 6, Hunter's Journal: Entry 7, Hunter's Journal: Entry 8, Hunter's Journal: Entry 9, Hunter's Journal: Entry 10, Hunter's Journal: Entry 11, Hunter's Journal: Entry 12, Hunter's Journal: Entry 13, Hunter's Journal: Entry 14, Hunter's Journal: Entry 15, Hunter's Journal: Entry 16, Hunter's Journal: Entry 17, Hunter's Journal: Entry 18, Hunter's Journal: Entry 19
 trip Instances and other places
   finish Chuka and Champawat/2 | 2921:1 2921:2 2921:3 2921:4 2921:5 2921:7 2921:8 2921:9 2921:10 2921:11 2921:12 2921:13 2921:14 2921:15 | Craft: The Art of Woodworking: Short-Bow Stave Edition Vol. 2, Elder Short Bow Stave Requisition, Runed Short-Bow Stave, The Art of Tanning: Short-Bow String Edition Vol. 2, Thick Short Bow String Requisition, Precise Short-Bow Woodworking Tools · Get: Desert Magics: Short-Bow Edition Vol. 2 (Requires 1000 Bandit Crests), Jungle Magics: Short-Bow Edition Vol. 2 (Requires 200 Geodes), Old World Magics: Short-Bow Edition Vol. 2 (Requires 100 Obsidian Shards), Ancient Water Magics: Short-Bow Edition Vol. 2 (Requires 100 Karka Shells), Herbal Magics: Short-Bow Edition Vol. 2 (Requires 25 Passion Flowers), Stabilizing Magics: Short-Bow Edition Vol. 2 (Requires 25 Stabilizing Matrices) · Buy: Chuka and Champawat Vol. 2 · Craft, then salvage: The Hunt
   stop Legendary Archdiviner | - - | Chuka and Champawat/3 | 2951:14 | 
   stop Old Tom | - - | Chuka and Champawat/3 | 2951:15 | 
   stop Captain Mai Trin | - - | Chuka and Champawat/3 | 2951:16 | 
   stop Captain Ashym | - - | Chuka and Champawat/3 | 2951:17 | 
-trip Diessa Plateau
-  stop Crimson Plateau | Redreave Mill Waypoint [&BMYDAAA=] | Chuka and Champawat/3 | 2946:12 | 
-trip Metrica Province
-  stop Cascade Descent | Akk Wilds Waypoint [&BEIAAAA=] | Chuka and Champawat/3 | 2946:4 | 
-  stop Old Oola Lab | Akk Wilds Waypoint [&BEIAAAA=] | Chuka and Champawat/3 | 2946:6 | 
-  stop Aqualimit Leader | Old Golem Factory Waypoint [&BK4EAAA=] | Chuka and Champawat/3 | 2946:1 2946:2 | 
-trip Plains of Ashford
-  stop Loreclaw Expanse | Loreclaw Waypoint [&BMcDAAA=] | Chuka and Champawat/3 | 2946:13 | 
-trip Southsun Cove
-  stop Skipping Stones | Lion Point Waypoint [&BNAGAAA=] | Chuka and Champawat/3 | 2946:8 | 
-  stop Champion Reef Rider | Lion Point Waypoint [&BNAGAAA=] | Chuka and Champawat/3 | 2946:9 | 
 trip Snowden Drifts
   stop Defeat the champion icebrood goliath | Snowhawk Landing Waypoint [&BL8AAAA=] | Chuka and Champawat/3 | 2951:9 | 
-trip Fields of Ruin
-  stop Defend Cymbel and Nia from the ogres trying to steal their pets | Deathblade's Watch Waypoint [&BNQAAAA=] | Chuka and Champawat/3 | 2946:0 2946:15 2951:0 | Crude Leather Book (craft)
-  stop Halkor Meadows | Rosko's Campsite Waypoint [&BNgAAAA=] | Chuka and Champawat/3 | 2946:14 | 
-trip Verdant Brink
-  stop Fumerol Caves | Jaka Itzel Waypoint [&BOAHAAA=] | Chuka and Champawat/3 | 2946:5 | 
-  stop Outpost: The Ordnance Corps | Mellaggan's Valor Waypoint [&BNUHAAA=] | Chuka and Champawat/3 | 2951:3 | 
-  stop Destroy the Mordrem breachers to cut off enemy reinforcements | Shipwreck Peak Waypoint [&BN4HAAA=] | The Predator/1 | 2534:11 | 
-trip Timberline Falls
-  stop Serpent Stones | Serpent Waypoint [&BEUCAAA=] | Chuka and Champawat/3 | 2951:8 | 
 trip Dragon's Stand
   stop Dragon's Stand | - - | Chuka and Champawat/3 | 2951:5 | 
-trip Mount Maelstrom
-  stop Sik'klak | Bard's Waypoint [&BMwCAAA=] | The Predator/1 | 2534:15 | 
-  stop Elena's Kitty | Oxbow Isle Waypoint [&BNECAAA=] | Chuka and Champawat/3 | 2951:11 | Slab of Poultry Meat
-trip Plains of Ashford
-  finish The Predator/2 | 2503:0 2503:1 2503:3 2503:4 2503:5 2503:6 2503:7 2503:8 2503:9 2503:10 2503:11 2503:12 2503:13 | Craft: Basic Mithril Rifle Requisition, The Art of Forging: Rifle Barrel Edition, The Art of Woodworking: Rifle Stock Edition, Balanced Rifle Stock, Superior Rifle Forging Tools · Get: Desert Magics: Rifle Edition (Requires 1000 Bandit Crests), Jungle Magics: Rifle Edition (Requires 400 Geodes), Old World Magics: Rifle Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Rifle Edition (Requires 100 Karka Shells), Herbal Magics: Rifle Edition (Requires 25 Passion Flowers), Stabilizing Magics: Rifle Edition (Requires 25 Stabilizing Matrices) · Buy: The Predator Vol. 2 · Craft, then salvage: The Hunter Experiment
-  stop Kyra Sharptracker | Guardpoint Decimus Waypoint [&BJgDAAA=] | The Predator/3 | 2280:2 | 
-trip Wayfarer Foothills
-  stop Champion Svanir Shaman Chief | Vendrake's Homestead Waypoint [&BH4BAAA=] | The Predator/3 | 2280:17 | 
-trip Kessex Hills
-  stop The Blood Witch | Ireko Tradecamp Waypoint [&BAoAAAA=] | The Predator/3 | 2280:21 | 
-trip Dry Top
-  stop Queen Chrii'kkt IV | Restoration Refuge Waypoint [&BIgHAAA=] | The Predator/3 | 2280:20 | 
-trip Caledon Forest
-  stop Warden Spy Alarin | Spiral Waypoint [&BDUBAAA=] | The Predator/3 | 2280:6 | 
-  stop Dreamdark Enclave | Spiral Waypoint [&BDUBAAA=] | Chuka and Champawat/3 | 2946:7 | 
-trip Blazeridge Steppes
-  stop Fina Duskmaker | Terra Carorunda Waypoint [&BAECAAA=] | The Predator/3 | 2280:0 | 
-trip Sparkfly Fen
-  stop The Tower of Modius | Ocean's Gullet Waypoint [&BMkBAAA=] | Chuka and Champawat/3 | 2946:10 | 
-trip Gendarran Fields
-  stop Captain Wiley | Almuten Waypoint [&BJQBAAA=] | The Predator/3 | 2280:13 | 
 trip Dredgehaunt Cliffs
   stop Theign Spiritwalk | Kenning Testing Ground Waypoint [&BF4CAAA=] | Chuka and Champawat/3 | 2951:10 | 
-trip Fractals of the Mists
-  stop Cliffside Fractal | - - | Astralaria/1 | 2571:16 | 
-trip Fireheart Rise
-  finish Astralaria/2 | 2447:2 2447:3 2447:4 2447:5 2447:9 2447:10 2447:13 | Craft: The Art of Woodworking: Axe Haft Edition Vol. 2, Weighted Axe Haft (Craft the recipe unlocked by completing The Art of Woodworking: Axe Haft Edition Vol. 2), Precise Axe Forging Tools, Basic Axe Requisition (Craft 250 Basic Mithril Axe) · Get: Ancient Water Magics: Axe Edition Vol. 2 (Requires 100 Karka Shells), Herbal Magics: Axe Edition Vol. 2 (Requires 25 Passion Flowers) · Craft, then salvage: The Device
-  make Astralaria/3 | 2433:8 | Craft: Obsidian Magma Container
-  stop Champion Flame Legion Effigy | Simurgh Waypoint [&BCUCAAA=] | Astralaria/3 | 2433:9 | Obsidian Magma Container
-  stop Vexa's Lab | Vidius Castrum Waypoint [&BBwCAAA=] | Astralaria/3 | 2433:18 | 
-trip Tangled Depths
-  stop Legendary Chak Gerent | Ogre Camp Waypoint [&BMwHAAA=] | Astralaria/3 | 2433:27 | 
-  stop SCAR Bivouac | SCAR Camp Waypoint [&BAAIAAA=] | Astralaria/3 | 2433:16 | 
-trip Auric Basin
-  stop Mossheart Walk | Chak Hollow Waypoint [&BEkIAAA=] | Astralaria/3 | 2433:20 | 
-  stop Exalted Mastery Vendor | Forgotten City Waypoint [&BMYHAAA=] | Astralaria/3 | 2433:sheet-of-aurillium | 
+trip Timberline Falls
+  stop Serpent Stones | Serpent Waypoint [&BEUCAAA=] | Chuka and Champawat/3 | 2951:8 | 
+trip Fields of Ruin
+  stop Cymbel | Deathblade's Watch Waypoint [&BNQAAAA=] | Chuka and Champawat/3 | 2951:1 | Crude Leather Book (craft)
+  stop Halkor Meadows | Rosko's Campsite Waypoint [&BNgAAAA=] | Chuka and Champawat/3 | 2946:14 | Naturalist's Journal
+trip Plains of Ashford
+  stop Loreclaw Expanse | Loreclaw Waypoint [&BMcDAAA=] | Chuka and Champawat/3 | 2946:13 | Naturalist's Journal
+trip Diessa Plateau
+  stop Crimson Plateau | Redreave Mill Waypoint [&BMYDAAA=] | Chuka and Champawat/3 | 2946:12 | Naturalist's Journal
 trip Verdant Brink
-  make Astralaria/3 | 2433:2 | Craft: Aurillium Capsule
-  stop Pact Airship Strut | - - | Astralaria/3 | 2433:24 | Flying Circus: Silver
-  stop Night and the Enemy | Pact Encampment Waypoint [&BAgIAAA=] | Astralaria/3 | 2433:3 | Aurillium Capsule
-trip Fractals of the Mists
-  make Astralaria/3 | 2433:10 | Craft: Mists Imbued Jar
-  stop Volcanic Fractal | - - | Astralaria/3 | 2433:11 | Mists Imbued Jar
-  stop Molten Boss Fractal | - - | Astralaria/3 | 2433:13 | 
-  stop Uncategorized Fractal | - - | Astralaria/3 | 2433:17 | 
+  stop Fumerol Caves | Jaka Itzel Waypoint [&BOAHAAA=] | Chuka and Champawat/3 | 2946:5 | Naturalist's Journal
+  stop Outpost: The Ordnance Corps | Mellaggan's Valor Waypoint [&BNUHAAA=] | Chuka and Champawat/3 | 2951:3 | 
 trip Metrica Province
-  stop C.L.E.A.N. Researcher Borpp | Survivor's Encampment Waypoint [&BEYAAAA=] | Astralaria/3 | 2433:4 | 
-trip Blazeridge Steppes
-  stop Tail of the Star God | Gastor Gullet Waypoint [&BE8DAAA=] | Astralaria/3 | 2433:26 | 
-trip Mount Maelstrom
-  stop Champion Terror-Seven Krewe Leader | Judgment Waypoint [&BNUCAAA=] | The Predator/3 | 2280:15 | 
-  stop Megadestroyer | Maelstrom's Waypoint [&BM0CAAA=] | Astralaria/3 | 2433:7 | Quartz Vial (craft)
-trip Iron Marches
-  stop Ironhead Lake | Dewclaw Waypoint [&BOIBAAA=] | Astralaria/3 | 2433:1 | Wyvern's Liquid Fire, Elemental Flames (buy), Destroyer's Heat, Flame Effigy Embers, Fire Imbued Heart
-trip Gendarran Fields
-  stop Second Aetherblade Site | Broadhollow Waypoint [&BOEAAAA=] | Astralaria/3 | 2433:14 | 
-trip Bloodtide Coast
-  stop Admiral Taidha Covington | Laughing Gull Waypoint [&BKgBAAA=] | Astralaria/3, The Predator/3 | 2433:29 2280:7 | 
+  stop Old Oola Lab | Akk Wilds Waypoint [&BEIAAAA=] | Chuka and Champawat/3 | 2946:6 | Naturalist's Journal
+  stop Aqualimit Leader | Old Golem Factory Waypoint [&BK4EAAA=] | Chuka and Champawat/3 | 2946:1 2946:2 | Naturalist's Journal
+trip Tangled Depths
+  stop Cascade Descent | SCAR Camp Waypoint [&BAAIAAA=] | Chuka and Champawat/3 | 2946:4 | Naturalist's Journal
+trip Southsun Cove
+  stop Skipping Stones | Lion Point Waypoint [&BNAGAAA=] | Chuka and Champawat/3 | 2946:8 | Naturalist's Journal
+  stop Champion Reef Rider | Lion Point Waypoint [&BNAGAAA=] | Chuka and Champawat/3 | 2946:9 | Naturalist's Journal, Naturalist's Journal: Entry 8
+trip Sparkfly Fen
+  stop The Tower of Modius | Ocean's Gullet Waypoint [&BMkBAAA=] | Chuka and Champawat/3 | 2946:10 | Naturalist's Journal
+trip Malchor's Leap
+  stop Defeat the undead hylek petmaster and his pet | Union Waypoint [&BKsCAAA=] | The Predator/3 | 2280:3 | 
+trip Caledon Forest
+  stop Dreamdark Enclave | Spiral Waypoint [&BDUBAAA=] | Chuka and Champawat/3 | 2946:7 | Naturalist's Journal
 trip Lornar's Pass
   make Astralaria/3 | 2433:0 | Buy the recipe and craft: Meteorite Ingot
-  stop Twoheaded Meadows | Demon's Maw Waypoint [&BOYAAAA=] | Chuka and Champawat/3 | 2946:11 | 
+  stop Twoheaded Meadows | Demon's Maw Waypoint [&BOYAAAA=] | Chuka and Champawat/3 | 2946:11 | Naturalist's Journal
   stop The Durmand Priory | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/3 | 2433:30 | Mists Enchanted Mechanism, Technomancy Blueprint, Ancient Runed Tablet, Meteorite Ingot
-trip Fields of Ruin
-  stop Cymbel | Deathblade's Watch Waypoint [&BNQAAAA=] | Chuka and Champawat/3 | 2951:1 2951:2 | Crude Leather Book (craft), Naturalist's Journal: Entry 1, Naturalist's Journal: Entry 2, Naturalist's Journal: Entry 3, Naturalist's Journal: Entry 4, Naturalist's Journal: Entry 5, Naturalist's Journal: Entry 6, Naturalist's Journal: Entry 7, Naturalist's Journal: Entry 8, Naturalist's Journal: Entry 9, Naturalist's Journal: Entry 10, Naturalist's Journal: Entry 11, Naturalist's Journal: Entry 12, Naturalist's Journal: Entry 13, Naturalist's Journal: Entry 14, Naturalist's Journal: Entry 15
-trip Straits of Devastation
-  stop Risen Bull Shark | - - | Kamohoali'i Kotaki/1 | 2642:4 | 
-  stop Champion Risen Captain | Sentry Waypoint [&BPsCAAA=] | Astralaria/3 | 2433:19 | 
-trip Dry Top
-  stop Scarlet Briar | Prosperity Waypoint [&BHoHAAA=] | Astralaria/3 | 2433:22 | Salvaged Compass, Damaged Airship Compass, Ancient Orrian Compass, Elder Dragons and Star Navigation Theories Vol. III
 trip Dragon's Stand
   finish Astralaria/3 | 2433:15 2433:23 2433:28 2433:31 2433:32 | Get: Steam Cogs · Buy the recipe and craft: Rune Enchanted Rings, Runed Sphere Casing · Buy: Astralaria Vol. 3 · Craft, then salvage: The Apparatus
   stop Serenity's Cove | Dragon's Domain Northern Waypoint [&BK4IAAA=] | Astralaria/4 | 2268:46 | 
@@ -196,6 +202,11 @@ trip Divinity's Reach
   stop Seraph Headquarters | Palace Waypoint [&BCkDAAA=] | The Moot/3 | 2374:27 | 
 trip Metrica Province
   stop Fire Elemental | Muridian Waypoint [&BEcAAAA=] | The Moot/3 | 2374:1 | 
+trip Dredgehaunt Cliffs
+  stop Arcanist Vance | Granite Citadel Waypoint [&BO4EAAA=] | The Moot/3 | 2374:12 | 
+  stop Champion Dredge Commissar | Sorrow's Embrace Waypoint [&BD8FAAA=] | Astralaria/4 | 2268:7 | 
+trip Blazeridge Steppes
+  stop Shelp | Expanse Waypoint [&BP4BAAA=] | The Moot/3 | 2374:15 | 
 trip Lornar's Pass
   stop Ogden Stonehealer | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/4 | 2268:17 | 
   stop Leopardshadow Shrine | Icedevil's Waypoint [&BFEGAAA=] | The Moot/3 | 2374:30 | Fireworks (buy)
@@ -216,43 +227,44 @@ trip Caledon Forest
   stop Great Jungle Wurm | Twilight Arbor Waypoint [&BEEFAAA=] | The Moot/3 | 2374:2 | 
 trip Timberline Falls
   stop Sipedon Deeps | Nonmoa Waypoint [&BEkCAAA=] | Kraitkin/3 | 2296:5 | Krait Focusing Crystal
-trip Dredgehaunt Cliffs
-  stop Arcanist Vance | Granite Citadel Waypoint [&BO4EAAA=] | The Moot/3 | 2374:12 | 
-  stop Champion Dredge Commissar | Sorrow's Embrace Waypoint [&BD8FAAA=] | Astralaria/4 | 2268:7 | 
+trip Mount Maelstrom
+  stop Restless Deeps | Irwin Isle Waypoint [&BNICAAA=] | Kraitkin/3 | 2296:4 2296:16 | Krait Focusing Crystal
+  stop Elena's Kitty | Oxbow Isle Waypoint [&BNECAAA=] | Chuka and Champawat/3 | 2951:11 | Slab of Poultry Meat
 trip Frostgorge Sound
-  stop Defeat the champion | Skyheight Steading Waypoint [&BIECAAA=] | Chuka and Champawat/3, Kraitkin/3 | 2951:7 2296:16 2296:18 | 
+  stop Champion Ice Drake Broodmother | Skyheight Steading Waypoint [&BIECAAA=] | Chuka and Champawat/3 | 2951:7 | 
   stop Claw of Jormag | Watchful Waypoint [&BH0CAAA=] | Astralaria/4 | 2268:39 | 
 trip Harathi Hinterlands
-  finish Chuka and Champawat/3 | 2951:19 | Craft, then salvage: The Ambush
   stop Modniir Ulgoth | Cloven Hoof Waypoint [&BLEAAAA=] | The Moot/3, The Predator/3 | 2374:3 2280:14 | 
+trip Fields of Ruin
+  stop Defend Cymbel and Nia from the ogres trying to steal their pets | Deathblade's Watch Waypoint [&BNQAAAA=] | Chuka and Champawat/3 | 2946:0 2946:15 2951:0 | Crude Leather Book (craft), Naturalist's Journal: Entry 1, Naturalist's Journal: Entry 2, Naturalist's Journal: Entry 3, Naturalist's Journal: Entry 4, Naturalist's Journal: Entry 5, Naturalist's Journal: Entry 6, Naturalist's Journal: Entry 7, Naturalist's Journal: Entry 8, Naturalist's Journal: Entry 9, Naturalist's Journal: Entry 10, Naturalist's Journal: Entry 11, Naturalist's Journal: Entry 12, Naturalist's Journal: Entry 13, Naturalist's Journal: Entry 14
+  stop Cymbel (return) | Deathblade's Watch Waypoint [&BNQAAAA=] | Chuka and Champawat/3 | 2951:2 | Naturalist's Journal: Entry 1, Naturalist's Journal: Entry 2, Naturalist's Journal: Entry 3, Naturalist's Journal: Entry 4, Naturalist's Journal: Entry 5, Naturalist's Journal: Entry 6, Naturalist's Journal: Entry 7, Naturalist's Journal: Entry 8, Naturalist's Journal: Entry 9, Naturalist's Journal: Entry 10, Naturalist's Journal: Entry 11, Naturalist's Journal: Entry 12, Naturalist's Journal: Entry 13, Naturalist's Journal: Entry 14, Naturalist's Journal: Entry 15
+trip Fields of Ruin
+  finish Chuka and Champawat/3 | 2951:19 | Craft, then salvage: The Ambush
+  stop Cymbel | Deathblade's Watch Waypoint [&BNQAAAA=] | Chuka and Champawat/4 | 2943:0 2974:2 2974:4 | Crude Leather Book (craft), Baby Book
+trip Blazeridge Steppes
+  stop The Shatterer | Lowland Burns Waypoint [&BE4DAAA=] | Chuka and Champawat/4 | 2943:4 | Tiger cub (pick one up in your Tiger Den)
+trip The Silverwastes
+  stop Mordrem Vinewrath | Drydock Grotto Waypoint [&BLoHAAA=] | Chuka and Champawat/4, Kudzu/1 | 2943:6 2193:6 | Tiger cub (pick one up in your Tiger Den)
+trip Harathi Hinterlands
   stop Defeat Ulgoth the Modniir and his minions | Cloven Hoof Waypoint [&BLEAAAA=] | Chuka and Champawat/4 | 2943:3 | Tiger cub (pick one up in your Tiger Den)
   stop Defeat the bandits' pet broodmother | Demetra Waypoint [&BKsAAAA=] | Chuka and Champawat/4 | 2943:9 | Tiger cub (pick one up in your Tiger Den)
   stop Protect Fen as he makes his way into the Bonerattler Caverns | Demetra Waypoint [&BKsAAAA=] | Chuka and Champawat/4 | 2943:11 | Tiger cub (pick one up in your Tiger Den)
-trip Timberline Falls
-  stop Coddler's Cove | Okarinoo Waypoint [&BEYCAAA=] | Chuka and Champawat/4 | 2943:10 | Tiger cub (pick one up in your Tiger Den)
-trip The Silverwastes
-  stop Mordrem Vinewrath | Drydock Grotto Waypoint [&BLoHAAA=] | Chuka and Champawat/4, Kudzu/1 | 2943:6 2193:6 | Tiger cub (pick one up in your Tiger Den)
-trip Fields of Ruin
-  stop Cymbel | Deathblade's Watch Waypoint [&BNQAAAA=] | Chuka and Champawat/4 | 2943:0 2974:2 2974:4 | Crude Leather Book (craft), Baby Book
-trip Blazeridge Steppes
-  stop Shelp | Expanse Waypoint [&BP4BAAA=] | The Moot/3 | 2374:15 | 
-  stop The Shatterer | Lowland Burns Waypoint [&BE4DAAA=] | Chuka and Champawat/4 | 2943:4 | Tiger cub (pick one up in your Tiger Den)
 trip Gendarran Fields
   stop Tholaun | Almuten Waypoint [&BJQBAAA=] | Chuka and Champawat/4 | 2943:12 | Recipe: Small Flute, Small Flute (craft), Tiger cub (pick one up in your Tiger Den)
   stop Protect the Lupikids as they search for treasure | Applenook Hamlet Waypoint [&BJEBAAA=] | Chuka and Champawat/4 | 2943:13 | Tiger cub (pick one up in your Tiger Den)
 trip Verdant Brink
   stop Outpost: Noble Crash Site | Faren's Flyer Waypoint [&BO8HAAA=] | Chuka and Champawat/4 | 2943:7 | Tiger cub (pick one up in your Tiger Den)
-trip Mount Maelstrom
-  stop Restless Deeps | Irwin Isle Waypoint [&BNICAAA=] | Kraitkin/3 | 2296:4 | Krait Focusing Crystal
-  stop Defeat the Inquest's golem Mark II | Old Sledge Site Waypoint [&BNQCAAA=] | Chuka and Champawat/4 | 2943:1 | Tiger cub (pick one up in your Tiger Den)
+trip Timberline Falls
+  stop Coddler's Cove | Okarinoo Waypoint [&BEYCAAA=] | Chuka and Champawat/4 | 2943:10 | Tiger cub (pick one up in your Tiger Den)
+trip Sparkfly Fen
+  stop Splintered Coast | Brooloonu Waypoint [&BNEBAAA=] | Kraitkin/3 | 2296:9 2296:18 | Krait Focusing Crystal
 trip Bloodtide Coast
-  stop Admiral Taidha Covington | Laughing Gull Waypoint [&BKgBAAA=] | Chuka and Champawat/4 | 2943:2 | Tiger cub (pick one up in your Tiger Den)
-trip Malchor's Leap
-  stop Cathedral of Zephyrs | Tempest Waypoint [&BLACAAA=] | The Moot/3 | 2374:20 | 
-  stop Defeat the undead hylek petmaster and his pet | Union Waypoint [&BKsCAAA=] | The Predator/3 | 2280:3 | 
+  stop Admiral Taidha Covington | Laughing Gull Waypoint [&BKgBAAA=] | Chuka and Champawat/4, The Predator/3 | 2943:2 2280:7 | Tiger cub (pick one up in your Tiger Den)
 trip Cursed Shore
   stop Ensure that the Pact holds the Gates of Arah | Arah Waypoint [&BCADAAA=] | Astralaria/4 | 2268:8 | 
   stop Risen Gorilla | Murdered Dreams Waypoint [&BCIDAAA=] | Chuka and Champawat/4 | 2943:8 | Tiger cub (pick one up in your Tiger Den)
+trip Mount Maelstrom
+  stop Defeat the Inquest's golem Mark II | Old Sledge Site Waypoint [&BNQCAAA=] | Chuka and Champawat/4 | 2943:1 | Tiger cub (pick one up in your Tiger Den)
 trip Lornar's Pass
   make Astralaria/4 | 2268:4 | Buy the recipe and craft: Star Charter's Bag
   stop The Durmand Priory | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/4, The Moot/3 | 2268:0 2268:1 2374:18 | Astrolabe, Incomplete Star Charts, Star Charter's Bag, Ogden's Notes, Counterweighting Mechanism (craft), Dredge Cogs, Magnification Lens, Hollow Saurian Bone
@@ -262,38 +274,45 @@ trip Auric Basin
   stop Balthazar's Rest | Southwatch Waypoint [&BAIIAAA=] | Astralaria/4 | 2268:24 | Celestial Cartographer's Gear
 trip Fractals of the Mists
   stop Urban Battleground Fractal | - - | Astralaria/4, Kudzu/1 | 2268:27 2193:1 | Celestial Cartographer's Gear
-trip Blazeridge Steppes
+trip Lornar's Pass
   finish Kudzu/1 | 2193:2 2193:4 | Get: Blooming Artichoke, Cactus Flower
   unlock Kudzu/3
-  stop Cave Troll | Expanse Waypoint [&BP4BAAA=] | Kudzu/3 | 2383:12 | 
-trip Sparkfly Fen
-  stop Splintered Coast | Brooloonu Waypoint [&BNEBAAA=] | Kraitkin/3 | 2296:9 | Krait Focusing Crystal
-  stop Champion Risen Megalodon | Ocean's Gullet Waypoint [&BMkBAAA=] | Kamohoali'i Kotaki/1, Kudzu/3 | 2642:5 2383:18 | Megalodon Bone Meal
-  stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | Frostfang/1, Kudzu/3 | 2478:13 2383:17 | Vile Jar (craft)
+  stop Pirate Vintner | Demon's Maw Waypoint [&BOYAAAA=] | Kudzu/3 | 2383:12 | 
+  stop Griffonrook Run | False Lake Waypoint [&BOgAAAA=] | Astralaria/4 | 2268:33 | Celestial Cartographer's Gear
+trip Gendarran Fields
+  stop Milton Book | Cornucopian Fields Waypoint [&BOMAAAA=] | Kudzu/3 | 2383:22 2383:23 2383:24 2383:25 2383:26 | 
 trip Cursed Shore
-  finish Kamohoali'i Kotaki/2 | 2306:0 2306:2 2306:4 2306:5 | Craft: Weighted Spearhead · Get: Desert Magics: Spear Edition (Requires 1000 Bandit Crests), Old World Magics: Spear Edition (Requires 100 Obsidian Shards) · Buy: Kamohoali'i Kotaki Vol. 2
   stop Risen High Wizard | Arah Waypoint [&BCADAAA=] | Kudzu/3 | 2383:19 | 
-  stop Gates of Arah | Arah Waypoint [&BCADAAA=] | Frostfang/1 | 2478:14 | Essence of Zhaitan
   stop Veteran Risen Giant | Caer Shadowfain Waypoint [&BCEDAAA=] | Kudzu/3 | 2383:21 | 
   stop Champion Risen King | Jofast's Waypoint [&BB0DAAA=] | Kudzu/3 | 2383:20 | 
-  stop Buried Archives | Shipwreck Rock Waypoint [&BOQGAAA=] | Kamohoali'i Kotaki/3 | 2535:2 | 
-  stop Mausollus Sea | Shipwreck Rock Waypoint [&BOQGAAA=] | Kamohoali'i Kotaki/3 | 2535:23 | 
-  stop Cathedral of Verdance | Verdance Waypoint [&BBsDAAA=] | Kamohoali'i Kotaki/3, The Moot/3 | 2535:3 2374:24 | 
+trip Sparkfly Fen
+  stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | Frostfang/1, Kudzu/3 | 2478:13 2383:17 | Vile Jar (craft)
+trip Straits of Devastation
+  stop Champion Risen Megalodon | Underbelly Waypoint [&BFkGAAA=] | Kamohoali'i Kotaki/1, Kudzu/3 | 2642:5 2383:18 | Megalodon Bone Meal
+  stop Stygian Deeps | Vesper Bell Waypoint [&BPICAAA=] | Kraitkin/3 | 2296:2 | Krait Focusing Crystal
+trip Bloodtide Coast
+  finish Kamohoali'i Kotaki/2 | 2306:0 2306:2 2306:4 2306:5 | Craft: Weighted Spearhead · Get: Desert Magics: Spear Edition (Requires 1000 Bandit Crests), Old World Magics: Spear Edition (Requires 100 Obsidian Shards) · Buy: Kamohoali'i Kotaki Vol. 2
+  stop Sanguine Bay | Barrier Camp Waypoint [&BKkBAAA=] | Kamohoali'i Kotaki/3 | 2535:9 | 
+  stop Bloody Bill's Base | Remanda Waypoint [&BKcBAAA=] | Kamohoali'i Kotaki/3 | 2535:0 | 
+  stop Captain Penzan | Remanda Waypoint [&BKcBAAA=] | Kamohoali'i Kotaki/3 | 2535:8 | 
 trip Malchor's Leap
   stop Champion Captain Cork | Lights Waypoint [&BLICAAA=] | Kamohoali'i Kotaki/3 | 2535:20 | 
   stop Drowned Brine | Lights Waypoint [&BLICAAA=] | Kamohoali'i Kotaki/3 | 2535:22 | 
   stop Whisper Bay | Murmur Waypoint [&BK8CAAA=] | Kamohoali'i Kotaki/3 | 2535:18 | 
+  stop Cathedral of Zephyrs | Tempest Waypoint [&BLACAAA=] | The Moot/3 | 2374:20 | 
   stop Sculptor's End | Tempest Waypoint [&BLACAAA=] | Kamohoali'i Kotaki/3 | 2535:4 | 
   stop Veteran Armored Fish | Versoconjouring Waypoint [&BLECAAA=] | Kamohoali'i Kotaki/3 | 2535:21 | 
   stop Upsilon Test Facility | Waste Hollows Waypoint [&BKgCAAA=] | Kamohoali'i Kotaki/3 | 2535:17 | 
-trip Caledon Forest
+trip Cursed Shore
+  stop Gates of Arah | Arah Waypoint [&BCADAAA=] | Frostfang/1 | 2478:14 | Essence of Zhaitan
+  stop Buried Archives | Shipwreck Rock Waypoint [&BOQGAAA=] | Kamohoali'i Kotaki/3 | 2535:2 | 
+  stop Mausollus Sea | Shipwreck Rock Waypoint [&BOQGAAA=] | Kamohoali'i Kotaki/3 | 2535:23 | 
+  stop Cathedral of Verdance | Verdance Waypoint [&BBsDAAA=] | Kamohoali'i Kotaki/3, The Moot/3 | 2535:3 2374:24 | 
+trip Dry Top
   finish Frostfang/1 | 2478:0 2478:3 2478:6 2478:9 | Buy the recipe and craft: Destroyer Jar, Corrupted Jar, Evergreen Jar, Crystal Jar
   finish Frostfang/2 | 2606:0 2606:1 2606:2 2606:4 2606:5 2606:7 2606:8 | Craft: Basic Mithril Axe Requisition, The Art of Forging: Axe Blade Edition, Weighted Axe Blade, Balanced Axe Haft · Get: Desert Magics: Axe Edition (Requires 1000 Bandit Crests), Old World Magics: Axe Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Axe Edition (Requires 100 Karka Shells)
   make Frostfang/3 | 2393:0 | Craft: Glacial Imbued Jar
-  stop Ogham Wilds | Caer Astorea Waypoint [&BDYBAAA=] | Frostfang/3 | 2393:4 | Glacial Imbued Jar
-  stop Titan's Plunge | Titan's Staircase Waypoint [&BD0BAAA=] | Kamohoali'i Kotaki/3 | 2535:1 | 
-trip Kessex Hills
-  stop Cereboth Canyon | Cereboth Waypoint [&BBIAAAA=] | Frostfang/3 | 2393:11 | Glacial Imbued Jar
+  stop Uplands Oasis | Vine Bridge Waypoint [&BIYHAAA=] | Frostfang/3 | 2393:1 | Glacial Imbued Jar
 trip Straits of Devastation
   stop Fort Trinity | Fort Trinity Waypoint [&BO4CAAA=] | Kamohoali'i Kotaki/3 | 2535:5 | 
   stop Vizier's Tower | Lone Post Waypoint [&BPcCAAA=] | Astralaria/4, Kamohoali'i Kotaki/3 | 2268:22 2535:6 | Celestial Cartographer's Gear
@@ -301,53 +320,55 @@ trip Straits of Devastation
   stop Strait of Malediction | Royal Forum Waypoint [&BPMCAAA=] | Kamohoali'i Kotaki/3 | 2535:13 | 
   stop Scholar Fryxx | Thunderhead Waypoint [&BPACAAA=] | Astralaria/4, Kamohoali'i Kotaki/3 | 2268:18 2535:16 | 
   stop Agent Alyxx | Thunderhead Waypoint [&BPACAAA=] | Kamohoali'i Kotaki/3 | 2535:15 | 
-  stop Stygian Deeps | Vesper Bell Waypoint [&BPICAAA=] | Kraitkin/3 | 2296:2 | Krait Focusing Crystal
   stop The Long Way Around | Vesper Bell Waypoint [&BPICAAA=] | Kamohoali'i Kotaki/3 | 2535:14 | 
-trip Fractals of the Mists
-  stop Underground Facility Fractal | - - | Frostfang/3 | 2393:23 | Glacial Imbued Jar
-  stop Snowblind Fractal | - - | Frostfang/3 | 2393:24 | Glacial Imbued Jar
-trip Frostgorge Sound
-  stop The Barrowstead | Highpeaks Waypoint [&BIICAAA=] | Frostfang/3 | 2393:18 | Glacial Imbued Jar
-  stop Shattered Ice Ruins | Ice Floe Waypoint [&BH4CAAA=] | Kamohoali'i Kotaki/3 | 2535:7 | 
-  stop Shifting Waves | Path of Starry Skies Waypoint [&BHsCAAA=] | Astralaria/4 | 2268:32 | Celestial Cartographer's Gear
-  stop Blue Ice Station | Skyheight Steading Waypoint [&BIECAAA=] | Frostfang/3 | 2393:19 | Glacial Imbued Jar
-trip Sparkfly Fen
-  stop Admiral Clarinda Demard | Forvar's Waypoint [&BMoBAAA=] | Kamohoali'i Kotaki/3 | 2535:11 | 
-  stop Orvar's Glen | Orvar's Glen Waypoint [&BMQBAAA=] | Frostfang/3 | 2393:7 | Glacial Imbued Jar
-trip Lornar's Pass
-  stop Icebound Plunge | Afgar's Waypoint [&BFMGAAA=] | Frostfang/3 | 2393:14 | Glacial Imbued Jar
-  stop Griffonrook Run | False Lake Waypoint [&BOgAAAA=] | Astralaria/4 | 2268:33 | Celestial Cartographer's Gear
-  stop Frostgate Falls | Pinnacle Enclave Waypoint [&BJgBAAA=] | Frostfang/3 | 2393:15 | Glacial Imbued Jar
-trip Brisban Wildlands
-  stop Gotala Cascade | Tunnels Waypoint [&BF4AAAA=] | Frostfang/3 | 2393:12 | Glacial Imbued Jar
-trip Wayfarer Foothills
-  stop Ice Elemental | Crossroads Haven Waypoint [&BHkBAAA=] | Frostfang/3 | 2393:17 2393:25 2393:26 2393:27 2393:28 2393:30 | Glacial Imbued Jar
 trip Mount Maelstrom
   stop Hidden Garden | Crucible of Eternity Waypoint [&BEIFAAA=] | Frostfang/3, Kudzu/3 | 2393:2 2383:0 2383:1 2383:2 2383:3 2383:4 2383:5 2383:6 2383:7 2383:8 2383:9 2383:10 2383:11 2383:13 2383:14 2383:15 2383:16 | Glacial Imbued Jar, Fish Carcass, Compost, Noxious Seed Pouch
   stop Infinite Coil Reactor | Crucible of Eternity Waypoint [&BEIFAAA=] | Frostfang/3 | 2393:3 | Glacial Imbued Jar
   stop Benthic Kelp Beds | Judgment Waypoint [&BNUCAAA=] | Kamohoali'i Kotaki/3 | 2535:25 | 
   stop Sunken Droknah | Old Sledge Site Waypoint [&BNQCAAA=] | Kamohoali'i Kotaki/3 | 2535:24 | 
-trip Snowden Drifts
-  stop Darkhoof Heights | Scholar's Cleft Waypoint [&BLcAAAA=] | Frostfang/3 | 2393:16 | Glacial Imbued Jar
-trip Iron Marches
-  stop Fellmyst Falls | Gladefall Waypoint [&BO4BAAA=] | Frostfang/3 | 2393:13 | Glacial Imbued Jar
-trip Bloodtide Coast
-  stop Sanguine Bay | Barrier Camp Waypoint [&BKkBAAA=] | Kamohoali'i Kotaki/3 | 2535:9 | 
-  stop Bloody Bill's Base | Remanda Waypoint [&BKcBAAA=] | Kamohoali'i Kotaki/3 | 2535:0 | 
-  stop Captain Penzan | Remanda Waypoint [&BKcBAAA=] | Kamohoali'i Kotaki/3 | 2535:8 | 
-trip Gendarran Fields
-  stop Milton Book | Cornucopian Fields Waypoint [&BOMAAAA=] | Kudzu/3 | 2383:22 2383:23 2383:24 2383:25 2383:26 | 
-  stop Stonebore Vaults | Traveler's Dale Waypoint [&BN8AAAA=] | Frostfang/3 | 2393:5 | Glacial Imbued Jar
+trip Timberline Falls
+  stop Sector Zuhl | Foundation 86 Waypoint [&BE4CAAA=] | Frostfang/3 | 2393:22 | Glacial Imbued Jar
+  stop Ice Elemental (Timberline Falls) | Iron Veil Waypoint [&BFMCAAA=] | Frostfang/3 | 2393:28 | 
+trip Brisban Wildlands
+  stop Gotala Cascade | Tunnels Waypoint [&BF4AAAA=] | Frostfang/3 | 2393:12 | Glacial Imbued Jar
+trip Kessex Hills
+  stop Cereboth Canyon | Cereboth Waypoint [&BBIAAAA=] | Frostfang/3 | 2393:11 | Glacial Imbued Jar
+trip Fireheart Rise
+  stop Sloven Pitch | Simurgh Waypoint [&BCUCAAA=] | Frostfang/3 | 2393:6 | Glacial Imbued Jar
+  stop Ice Elemental (Fireheart Rise) | Snow Ridge Camp Waypoint [&BCECAAA=] | Frostfang/3 | 2393:30 | 
+trip Lornar's Pass
+  stop Icebound Plunge | Afgar's Waypoint [&BFMGAAA=] | Frostfang/3 | 2393:14 | Glacial Imbued Jar
+  stop Frostgate Falls | Pinnacle Enclave Waypoint [&BJgBAAA=] | Frostfang/3 | 2393:15 | Glacial Imbued Jar
+  stop Ice Elemental (Lornar's Pass) | Thunderhorns Waypoint [&BOsAAAA=] | Frostfang/3 | 2393:27 | 
 trip Dredgehaunt Cliffs
   stop Talecrafting Steading | Graupel Waypoint [&BGICAAA=] | Frostfang/3 | 2393:20 | Glacial Imbued Jar
   stop Tribulation Caverns | Sorrow's Embrace Waypoint [&BD8FAAA=] | Frostfang/3 | 2393:21 | Glacial Imbued Jar
-  stop Murellow | Sorrow's Embrace Waypoint [&BD8FAAA=] | Frostfang/3 | 2393:22 | Glacial Imbued Jar
-trip Dry Top
-  stop Uplands Oasis | Vine Bridge Waypoint [&BIYHAAA=] | Frostfang/3 | 2393:1 | Glacial Imbued Jar
-trip Fireheart Rise
-  stop Sloven Pitch | Simurgh Waypoint [&BCUCAAA=] | Frostfang/3 | 2393:6 | Glacial Imbued Jar
+trip Frostgorge Sound
+  stop The Barrowstead | Highpeaks Waypoint [&BIICAAA=] | Frostfang/3 | 2393:18 | Glacial Imbued Jar
+  stop Shattered Ice Ruins | Ice Floe Waypoint [&BH4CAAA=] | Kamohoali'i Kotaki/3 | 2535:7 | 
+  stop Shifting Waves | Path of Starry Skies Waypoint [&BHsCAAA=] | Astralaria/4 | 2268:32 | Celestial Cartographer's Gear
+  stop Blue Ice Station | Skyheight Steading Waypoint [&BIECAAA=] | Frostfang/3 | 2393:19 | Glacial Imbued Jar
+trip Gendarran Fields
+  stop Stonebore Vaults | Traveler's Dale Waypoint [&BN8AAAA=] | Frostfang/3 | 2393:5 | Glacial Imbued Jar
+trip Caledon Forest
+  stop Ogham Wilds | Caer Astorea Waypoint [&BDYBAAA=] | Frostfang/3 | 2393:4 | Glacial Imbued Jar
+  stop Titan's Plunge | Titan's Staircase Waypoint [&BD0BAAA=] | Kamohoali'i Kotaki/3 | 2535:1 | 
+trip Snowden Drifts
+  stop Darkhoof Heights | Scholar's Cleft Waypoint [&BLcAAAA=] | Frostfang/3 | 2393:16 | Glacial Imbued Jar
+  stop Ice Elemental (Snowden Drifts) | Snowdrift Haven Waypoint [&BLkAAAA=] | Frostfang/3 | 2393:26 | 
+trip Wayfarer Foothills
+  stop Ice Elemental | Crossroads Haven Waypoint [&BHkBAAA=] | Frostfang/3 | 2393:25 | 
+  stop Champion Svanir Shaman Chief | Vendrake's Homestead Waypoint [&BH4BAAA=] | Frostfang/3, The Predator/3 | 2393:17 2280:17 | Glacial Imbued Jar
 trip Southsun Cove
   stop Pristine Hot-Spring Water Sample | Camp Karka Waypoint [&BNcGAAA=] | Frostfang/3 | 2393:10 | Glacial Imbued Jar
+trip Iron Marches
+  stop Fellmyst Falls | Gladefall Waypoint [&BO4BAAA=] | Frostfang/3 | 2393:13 | Glacial Imbued Jar
+trip Sparkfly Fen
+  stop Admiral Clarinda Demard | Forvar's Waypoint [&BMoBAAA=] | Kamohoali'i Kotaki/3 | 2535:11 | 
+  stop Orvar's Glen | Orvar's Glen Waypoint [&BMQBAAA=] | Frostfang/3 | 2393:7 | Glacial Imbued Jar
+trip Fractals of the Mists
+  stop Underground Facility Fractal | - - | Frostfang/3 | 2393:23 | Glacial Imbued Jar
+  stop Snowblind Fractal | - - | Frostfang/3 | 2393:24 | Glacial Imbued Jar
 end Astralaria/4 | 2268:26 2268:31 2268:20 2268:42 2268:47 2268:36 2268:53 | Get: Charr Constellation Chapter, Norn Constellation Chapter · Buy the recipe and craft: Tyrian Constellation Almanac · Craft: Power of the Ley Lines, Energy of the Mists, Cosmic Power, The Mechanism
 end Chuka and Champawat/4 | 2974:7 2974:8 | Get: Mini Tiger Spirit · Buy: Chuka and Champawat Vol. 4
 end Frostfang/3 | 2393:32 | Craft: Frostfang Vol. 3

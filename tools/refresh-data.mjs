@@ -7,11 +7,13 @@
 import { writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { addNeeds, nameCrafts } from "./more-needs.mjs";
+import { movePlaces } from "./more-places.mjs";
 import { REPO, readData, websiteFolder } from "./website.mjs";
 
 const folder = websiteFolder();
 const legendary = readData(folder, "legendary-data.js");
 console.log(`Added ${addNeeds(legendary.weapons)} things steps need first (more-needs.mjs).`);
+console.log(`Corrected ${movePlaces(legendary)} places (more-places.mjs).`);
 const crafted = readData(folder, "crafted-data.js");
 const notes = readData(folder, "notes-data.js");
 console.log(`Said "craft" instead of "buy" for: ${nameCrafts(legendary.weapons, notes).join(", ") || "nothing"}.`);
