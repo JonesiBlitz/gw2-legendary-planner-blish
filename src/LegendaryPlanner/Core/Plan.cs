@@ -49,6 +49,8 @@ namespace LegendaryPlanner.Core {
 
     /// <summary>One visit to one map, with what to do before setting off.</summary>
     public sealed class Trip {
+        /// <summary>Its place in the route as it was first planned, which stays the same when earlier trips are finished.</summary>
+        public int Number { get; set; }
         public string Area { get; set; }
         public List<Preparation> Finish { get; set; }
         public List<Stage> Unlock { get; set; }
@@ -68,6 +70,8 @@ namespace LegendaryPlanner.Core {
     }
 
     public sealed class Plan {
+        /// <summary>The order it follows.</summary>
+        public KeptRoute Order { get; set; }
         public PlanSummary Summary { get; set; }
         public List<Trip> Trips { get; set; }
         public List<Preparation> AtTheEnd { get; set; }

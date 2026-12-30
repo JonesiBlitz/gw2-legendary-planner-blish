@@ -82,16 +82,25 @@ namespace LegendaryPlanner.UI {
                 next.Enabled = trip + 1 < _items.Count;
                 int room = _top.Width - 74;
                 if (Session.IsStale) {
-                    var rebuild = Ui.Button(_top, "Rebuild", Session.Rebuild, 75);
-                    rebuild.Left = _top.Width - rebuild.Width;
-                    rebuild.BasicTooltipText = "Your progress changed since this route was made.";
-                    room -= rebuild.Width + 6;
+                    var clear = Ui.Button(_top, "Clear done", Session.Rebuild, 90);
+                    clear.Left = _top.Width - clear.Width;
+                    clear.BasicTooltipText = "Take finished steps off the route. The rest stays in the same order.";
+                    room -= clear.Width + 6;
                 }
                 _ = new Label { Text = _items[trip].Text, TextColor = Ui.Heading, Font = Blish_HUD.GameService.Content.DefaultFont16, Location = new Point(74, 3), Size = new Point(room, 20), Parent = _top };
             } else if (Session.IsStale) {
-                Ui.Button(_top, "Rebuild route", Session.Rebuild, 130);
-                Ui.Write(_top, _top.Width - 150, "Your progress changed since this route was made.").Location = new Point(145, 5);
-            } else Ui.Write(_top, _top.Width, Summary().ToArray()).Top = 5;
+                Ui.Button(_top, "Clear finished", Session.Rebuild, 130);
+                Ui.Write(_top, _top.Width - 150, "Takes finished steps off the route. The rest stays in the same order.").Location = new Point(145, 5);
+            } else {
+                int room = _top.Width;
+                if (Session.Shorter is { } shorter) {
+                    var use = Ui.Button(_top, "Use a shorter route", Session.UseShorter, 160);
+                    use.Left = room - use.Width;
+                    use.BasicTooltipText = $"{Text.Count(shorter.Trips, "trip")} and {Text.Count(shorter.Stops, "stop")} fewer than this one. The order will be different.";
+                    room = use.Left - 10;
+                }
+                Ui.Write(_top, room, Summary(room).ToArray()).Top = 5;
+            }
         }
 
         private void AddItem(Menu menu, int index, string text) {
@@ -117,10 +126,10 @@ namespace LegendaryPlanner.UI {
                 : "Pick one or more weapons in the Weapons tab to get a route.";
         }
 
-        private IEnumerable<Span> Summary() {
+        private IEnumerable<Span> Summary(int room) {
             var s = Plan.Summary;
             yield return Ui.Strong($"{Text.Count(s.Trips, "map trip")}, {Text.Count(s.Stops, "stop")}");
-            if (s.Weapons > 1 && s.TripsSeparately > s.Trips) yield return Ui.Fine($"   One weapon at a time: {Text.Count(s.TripsSeparately, "trip")}, {Text.Count(s.StopsSeparately, "stop")}.");
+            if (room > 580 && s.Weapons > 1 && s.TripsSeparately > s.Trips) yield return Ui.Fine($"   One weapon at a time: {Text.Count(s.TripsSeparately, "trip")}, {Text.Count(s.StopsSeparately, "stop")}.");
         }
 
         // ── One trip ─────────────────────────────────────────────────────────

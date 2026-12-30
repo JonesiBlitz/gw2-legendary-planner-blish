@@ -12,6 +12,8 @@ namespace LegendaryPlanner.Core {
         public HashSet<string> Ticks { get; set; } = new();
         public DateTime? ProgressAt { get; set; }
         public List<AchievementProgress> Progress { get; set; } = new();
+        /// <summary>The route being followed; null until one is planned.</summary>
+        public KeptRoute Route { get; set; }
 
         /// <summary>
         /// An unreadable file is set aside as "….bad" rather than overwritten: hand ticks can't
@@ -24,6 +26,7 @@ namespace LegendaryPlanner.Core {
                 state.Weapons ??= new HashSet<string>();
                 state.Ticks ??= new HashSet<string>();
                 state.Progress ??= new List<AchievementProgress>();
+                if (state.Route?.IsWhole == false) state.Route = null;
                 return state;
             } catch (JsonException) {
                 File.Copy(path, path + ".bad", true);

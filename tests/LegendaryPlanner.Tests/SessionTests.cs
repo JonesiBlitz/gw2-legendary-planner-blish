@@ -34,7 +34,7 @@ namespace LegendaryPlanner.Tests {
             WaitForPlan();
             Assert.Null(_session.PlanError);
             Assert.NotEmpty(_session.Plan.Trips);
-            Assert.Equal(1, _saves);
+            Assert.Equal(2, _saves); // the pick, then the route
             Assert.Equal(0, _session.NextTrip());
         }
 
@@ -135,6 +135,62 @@ namespace LegendaryPlanner.Tests {
             Assert.False(_session.IsPlanning);
             Assert.Null(_session.Plan);
             Assert.False(_session.HasCollectionWeapon);
+        }
+
+        private static List<string> Order(Session session) => session.Plan.Trips.SelectMany(t => t.Stops).SelectMany(s => s.Steps).Select(s => s.Key).ToList();
+
+        [Fact]
+        public void ARestartShowsTheSameRouteWithoutWhatIsDone() {
+            _session.Choose(new[] { "Bolt", "Frostfang", "HOPE" });
+            WaitForPlan();
+            var before = Order(_session);
+            _session.Tick(_session.Plan.Trips[0].Stops[0].Steps.Select(s => s.Key).ToList(), true);
+
+            using var restarted = new Session(TestData.Route, TestData.Crafted, TestData.Notes, _state, _ => { }, _ui.Add);
+            restarted.Rebuild();
+            Assert.False(restarted.IsPlanning); // it is there at once
+            Assert.Equal(before.Where(restarted.Left.Contains), Order(restarted));
+
+            // Then the account's own progress comes in.
+            var bolt = TestData.Weapon("Bolt").Collections[0];
+            restarted.SetProgress(new[] { Finished(bolt) }, true);
+            Assert.False(restarted.IsPlanning);
+            Assert.Equal(before.Where(restarted.Left.Contains), Order(restarted));
+        }
+
+        [Fact]
+        public void OnlyOtherWeaponsMakeANewRoute() {
+            _session.Choose("Bolt", true);
+            WaitForPlan();
+            var route = _state.Route;
+            _session.Choose("Eureka", true); // crafted: nothing to visit
+            Assert.False(_session.IsPlanning);
+            Assert.Same(route, _state.Route);
+            _session.Choose("Howler", true);
+            Assert.True(_session.IsPlanning);
+            WaitForPlan();
+            Assert.NotSame(route, _state.Route);
+        }
+
+        [Fact]
+        public void AShorterRouteIsOfferedAndOnlyUsedWhenAsked() {
+            // Following a route from a single try, where the real search does hundreds.
+            var names = new[] { "Bolt", "Frostfang", "HOPE", "Howler", "Kudzu", "Quip" };
+            _state.Weapons.UnionWith(names);
+            _state.Route = Planner.Run(new Progress().Remaining(TestData.Route.Weapons, names), TestData.Route, 0).Order;
+            _session.Rebuild();
+            Assert.False(_session.IsPlanning);
+            var plan = _session.Plan;
+            Assert.Null(_session.Shorter);
+            Assert.True(_ui.TryTake(out var found, TimeSpan.FromSeconds(30)), "No shorter route was found");
+            found();
+            Assert.Same(plan, _session.Plan);
+            var shorter = _session.Shorter;
+            Assert.True(shorter.Trips >= 0 && shorter.Stops >= 0 && shorter.Trips + shorter.Stops > 0);
+            _session.UseShorter();
+            Assert.Equal(plan.Summary.Trips - shorter.Trips, _session.Plan.Summary.Trips);
+            Assert.Equal(plan.Summary.Stops - shorter.Stops, _session.Plan.Summary.Stops);
+            Assert.Null(_session.Shorter);
         }
 
         [Fact]

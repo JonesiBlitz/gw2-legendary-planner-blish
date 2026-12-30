@@ -31,7 +31,7 @@ namespace LegendaryPlanner.Tests {
             Check(new Progress(), names, Planner.Run(new Progress().Remaining(TestData.Route.Weapons, names), TestData.Route, 5));
         }
 
-        private static void Check(Progress progress, List<string> names, Plan plan) {
+        internal static void Check(Progress progress, List<string> names, Plan plan) {
             // When each step is done: (trip, 0 before it / 1 on it, position).
             var when = new Dictionary<string, (int Trip, int Phase, int Position)>();
             int position = 0;

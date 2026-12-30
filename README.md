@@ -84,6 +84,10 @@ one task is left. The **<** and **>** buttons go to another trip. Make it bigger
    under "Before you go" first. Click a `[&...]` code to copy it, then paste it in chat to find the
    waypoint. Orange names open the wiki.
 
+   The route stays the same while you work through it, also after a restart. **Clear finished** only
+   takes finished steps off it. A new one is planned when you pick other weapons. If a shorter one turns
+   up, **Use a shorter route** appears; until you click it, nothing moves.
+
    <img src="docs/images/route.jpg" width="720" alt="Route tab: the list of map trips on the left, and the stops of the picked trip with hints on the right">
 
 3. **On this map**: what you can do on the map you are on now, and what is better left for later.
@@ -154,7 +158,7 @@ loaded modules locked. Picked weapons and ticks are kept in
    with its own version to tell players about it.
 
    ```powershell
-   gh release create v0.1.5 "src\LegendaryPlanner\bin\Release\net472\LegendaryPlanner.bhm" --title "0.1.5" --notes "What changed"
+   gh release create v0.1.6 "src\LegendaryPlanner\bin\Release\net472\LegendaryPlanner.bhm" --title "0.1.6" --notes "What changed"
    ```
 
 ## Tests
@@ -169,6 +173,7 @@ They run without the game, on the module's own `.dll`:
   line: trips, stops, order, preparations and totals.
 - **Rules**: routes for other made-up progress, checked against the collection data. No step
   comes before what it needs, stages open in order, nothing is missing or listed twice.
+- **Kept route**: finishing steps in any order leaves the rest of the route as it was.
 - The rest covers progress, the map view, the checklist, saved ticks and what is in the `.bhm`.
 
 `tools/smoke/run.ps1` also runs the module in your installed Blish HUD, off screen and with

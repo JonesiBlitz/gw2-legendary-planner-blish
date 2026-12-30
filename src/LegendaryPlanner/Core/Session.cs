@@ -6,6 +6,14 @@ using System.Threading.Tasks;
 
 namespace LegendaryPlanner.Core {
 
+    /// <summary>A route with fewer trips or stops than the one being followed.</summary>
+    public sealed class ShorterRoute {
+        public KeptRoute Order { get; set; }
+        /// <summary>How many fewer.</summary>
+        public int Trips { get; set; }
+        public int Stops { get; set; }
+    }
+
     /// <summary>
     /// Everything the window shows: picked weapons, ticks, account progress and the route.
     /// Knows nothing of Blish HUD, so it can be tested without the game.
@@ -19,6 +27,7 @@ namespace LegendaryPlanner.Core {
         private Progress _progress;
         private HashSet<string> _left;
         private CancellationTokenSource _planning;
+        private CancellationTokenSource _looking;
         private bool _disposed;
 
         public RouteData Route { get; }
@@ -30,6 +39,8 @@ namespace LegendaryPlanner.Core {
         /// <summary>The current route; null while there is none.</summary>
         public Plan Plan { get; private set; }
         public bool IsPlanning => _planning != null;
+        /// <summary>A route that takes less than the one being followed, if one was found.</summary>
+        public ShorterRoute Shorter { get; private set; }
         /// <summary>Why there is no route, if the planner failed.</summary>
         public string PlanError { get; private set; }
         /// <summary>Steps were finished since the route was built.</summary>
@@ -152,22 +163,34 @@ namespace LegendaryPlanner.Core {
 
         // ── Route ────────────────────────────────────────────────────────────
 
-        /// <summary>Plans the route in the background, dropping any search still running.</summary>
+        private List<string> CollectionWeapons => Route.Weapons.Select(w => w.Name).Where(State.Weapons.Contains).ToList();
+
+        /// <summary>
+        /// Brings the route up to date. For the same weapons that only takes the finished steps out;
+        /// otherwise a new one is planned in the background, dropping any search still running.
+        /// </summary>
         public void Rebuild() {
             _planning?.Cancel();
             _planning = null;
+            _looking?.Cancel();
+            _looking = null;
+            Shorter = null;
             Plan = null;
             PlanError = null;
             IsStale = false;
 
             var input = _progress.Remaining(Route.Weapons, State.Weapons);
-            if (input.Weapons.Count > 0) {
+            var weapons = CollectionWeapons;
+            if (input.Weapons.Count > 0 && State.Route?.Weapons.SetEquals(weapons) == true) Plan = Planner.Continue(input, Route, State.Route);
+            if (Plan != null) Look(input);
+            else if (input.Weapons.Count > 0) {
                 var planning = _planning = new CancellationTokenSource();
                 Task.Run(() => {
                     Plan plan = null;
                     string error = null;
                     try {
                         plan = Planner.Run(input, Route, cancel: planning.Token);
+                        plan = Planner.Continue(input, Route, plan.Order) ?? plan; // exactly as it will be shown from now on
                     } catch (OperationCanceledException) {
                         return;
                     } catch (Exception e) {
@@ -178,11 +201,51 @@ namespace LegendaryPlanner.Core {
                         _planning = null;
                         Plan = plan;
                         PlanError = error;
+                        if (plan != null) Keep(plan.Order, weapons);
                         RouteChanged?.Invoke();
                     });
                 });
             }
             RouteChanged?.Invoke();
+        }
+
+        private void Keep(KeptRoute order, IEnumerable<string> weapons) {
+            order.Weapons = new HashSet<string>(weapons); // also those with nothing left
+            State.Route = order;
+            _save(State);
+        }
+
+        /// <summary>
+        /// Looks for a shorter route in the background. It is only offered: switching by itself would
+        /// move things around while you are in the middle of a map.
+        /// </summary>
+        private void Look(PlanInput input) {
+            var now = Plan;
+            var looking = _looking = new CancellationTokenSource();
+            Task.Run(() => {
+                Plan plan;
+                try {
+                    plan = Planner.Run(input, Route, cancel: looking.Token);
+                    plan = Planner.Continue(input, Route, plan.Order) ?? plan;
+                } catch (Exception) {
+                    return; // cancelled, or there is just nothing to offer
+                }
+                int trips = now.Summary.Trips - plan.Summary.Trips, stops = now.Summary.Stops - plan.Summary.Stops;
+                // Never more of the one for fewer of the other.
+                if (trips < 0 || stops < 0 || trips + stops == 0) return;
+                _onUiThread(() => {
+                    if (_disposed || _looking != looking) return; // the route has changed since
+                    _looking = null;
+                    Shorter = new ShorterRoute { Order = plan.Order, Trips = trips, Stops = stops };
+                    RouteChanged?.Invoke();
+                });
+            });
+        }
+
+        public void UseShorter() {
+            if (Shorter == null) return;
+            Keep(Shorter.Order, CollectionWeapons);
+            Rebuild(); // without what was finished in the meantime
         }
 
         /// <summary>The first trip with something left to do.</summary>
@@ -192,6 +255,8 @@ namespace LegendaryPlanner.Core {
             _disposed = true;
             _planning?.Cancel();
             _planning = null;
+            _looking?.Cancel();
+            _looking = null;
         }
     }
 }

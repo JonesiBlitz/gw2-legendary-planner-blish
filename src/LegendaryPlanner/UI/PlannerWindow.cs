@@ -63,13 +63,21 @@ namespace LegendaryPlanner.UI {
             Add("tab-crafted.png", "Crafted weapons", () => new CraftedView(session));
             Add("tab-about.png", "About", () => new AboutView(session));
 
+            Plan shown = null;
             ShowTitle();
             TabChanged += (_, _) => ShowTitle();
             session.RouteChanged += OnRouteChanged;
             Disposed += (_, _) => session.RouteChanged -= OnRouteChanged;
 
             void OnRouteChanged() {
-                if (session.IsPlanning) SelectedTrip = 0;
+                if (session.Plan == shown) return;
+                // On the same route, stay on the trip you were on, or go to the next one if it is finished.
+                if (session.Plan == null || shown?.Order != session.Plan.Order || SelectedTrip >= shown.Trips.Count) SelectedTrip = 0;
+                else {
+                    int number = shown.Trips[SelectedTrip].Number;
+                    SelectedTrip = Math.Max(0, session.Plan.Trips.FindIndex(t => t.Number >= number));
+                }
+                shown = session.Plan;
             }
         }
 

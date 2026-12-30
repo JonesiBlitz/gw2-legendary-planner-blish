@@ -24,10 +24,15 @@ namespace LegendaryPlanner {
                 // Switched off and on again by the first run.
                 Say($"second load: {_session.State.Weapons.Count} weapons and {_session.State.Ticks.Count} ticks kept");
                 _window.Show();
+                bool same = File.ReadAllLines(Path.Combine(_folder, "order.txt")).SequenceEqual(Order());
+                Say($"route kept: {same}, there at once: {!_session.IsPlanning}");
+                if (!same) throw new InvalidOperationException("The route changed after a restart");
                 Say($"window size kept: {_window.Size.X}x{_window.Size.Y}");
                 Say("done");
             } else _ = Smoke();
         }
+
+        private System.Collections.Generic.List<string> Order() => _session.Plan.Trips.SelectMany(t => t.Stops).SelectMany(s => s.Steps).Select(s => s.Key).ToList();
 
         private void Say(string line) => File.AppendAllText(Path.Combine(_folder, "smoke.log"), line + Environment.NewLine);
 
@@ -70,8 +75,14 @@ namespace LegendaryPlanner {
                 await OnMain(() => Click(Find<Checkbox>(c => c.BasicTooltipText?.StartsWith("Mark as done") == true && !c.BasicTooltipText.Contains("Unlock"))));
                 await Picture("5-ticked");
                 Say($"stale after a tick: {_session.IsStale}, ticks saved: {_session.State.Ticks.Count}");
-                await OnMain(() => Click(Find<StandardButton>(b => b.Text == "Rebuild route")));
+                var order = Order();
+                int number = _session.Plan.Trips[_window.SelectedTrip].Number;
+                await OnMain(() => Click(Find<StandardButton>(b => b.Text == "Clear finished")));
                 await Planned();
+                bool same = order.Where(_session.Left.Contains).SequenceEqual(Order());
+                Say($"finished steps cleared: {order.Count - Order().Count}, the rest in the same order: {same}, trip {number + 1} still open: {_session.Plan.Trips[_window.SelectedTrip].Number == number}");
+                if (!same || _session.IsStale) throw new InvalidOperationException("Clearing finished steps changed the route");
+                await Picture("5b-cleared");
                 int prepared = _session.Plan.Trips.FindIndex(t => t.Finish.Count > 0);
                 await OnMain(() => Click(Find<MenuItem>(m => m.Text.StartsWith($"{prepared + 1}. "))));
                 await Picture("6-before-you-go");
@@ -106,6 +117,7 @@ namespace LegendaryPlanner {
 
                 await Resizing();
 
+                File.WriteAllLines(Path.Combine(_folder, "order.txt"), Order().Where(_session.Left.Contains));
                 await OnMain(() => {
                     var manager = GameService.Module.Modules.Single(m => m.ModuleInstance == this);
                     int Mine() => GameService.Graphics.SpriteScreen.GetDescendants().Count(c => c is UI.PlannerWindow || (c is CornerIcon i && i.IconName == _icon.IconName));
@@ -172,7 +184,7 @@ namespace LegendaryPlanner {
             await Picture("19-ticked");
             await OnMain(() => Click(Find<Checkbox>(c => c.Enabled && !c.Checked && c.BasicTooltipText?.StartsWith("Mark as done") == true && !c.BasicTooltipText.Contains("Unlock"))));
             await Picture("19b-out-of-date");
-            await OnMain(() => Find<StandardButton>(b => b.Text == "Rebuild"));
+            await OnMain(() => Find<StandardButton>(b => b.Text == "Clear done"));
             await OnMain(() => Drag(full));
             await Open("On this map");
             await OnMain(() => {

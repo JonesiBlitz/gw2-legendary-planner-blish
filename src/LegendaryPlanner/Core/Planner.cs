@@ -94,12 +94,14 @@ namespace LegendaryPlanner.Core {
         }
 
         private sealed class TripVisits {
+            /// <summary>Its place in the route it was kept from.</summary>
+            public int Number;
             public int Area;
             public List<Visit> Visits;
         }
 
         /// <summary>Give each step the other steps of its stage that it can't be done without.</summary>
-        private static void Link(List<Node> nodes, Tasks tasks) {
+        private static void Link(List<Node> nodes) {
             var byName = new Dictionary<string, Node>();
             foreach (var n in nodes) byName[n.Step.Name] = n;
             foreach (var n in nodes) {
@@ -121,7 +123,6 @@ namespace LegendaryPlanner.Core {
             foreach (var n in nodes)
                 if (!finished.ContainsKey(n)) Walk(n);
             foreach (var n in nodes) FindAncestors(n);
-            SplitReturns(nodes, tasks);
         }
 
         private static List<Node> FindAncestors(Node node) {
@@ -504,6 +505,101 @@ namespace LegendaryPlanner.Core {
         /// <param name="runs">Randomised attempts; the website uses the same default.</param>
         public static Plan Run(PlanInput input, RouteData data, int runs = Runs, CancellationToken cancel = default) {
             var tasks = new Tasks();
+            var all = Chains(input, tasks, nodes => SplitReturns(nodes, tasks));
+            var areaNames = Enumerable.Range(0, tasks.Target.Count).Select(t => data.Places[tasks.Target[t]].Area).Distinct().ToList();
+            var areaOfTask = Enumerable.Range(0, tasks.Target.Count).Select(t => areaNames.IndexOf(data.Places[tasks.Target[t]].Area)).ToArray();
+            var (_, trips) = Best(all, areaOfTask, areaNames.Count, all.Sum(c => c.Stages.Length), runs, cancel);
+            var plan = Write(all, tasks, trips, data, visits => InTrip(visits, tasks, data), t => tasks.Visit[t] > 1);
+            plan.Order = KeptRoute.Of(plan, input.Weapons.Select(w => w.Name));
+            return plan;
+        }
+
+        /// <summary>
+        /// A route planned earlier, without what has been finished since; everything else stays in its place.
+        /// Null when that can't be done: there are steps it doesn't have, or the data changed so that its order is wrong.
+        /// </summary>
+        public static Plan Continue(PlanInput input, RouteData data, KeptRoute order) {
+            // Every stop is a task of its own, so that a stop is never joined with a later one.
+            var tasks = new Tasks();
+            var stopOf = new Dictionary<string, (KeptRoute.Stop Stop, int Number)>();
+            foreach (var stop in order.Trips.SelectMany(t => t))
+                foreach (string key in stop.Steps) {
+                    if (stopOf.ContainsKey(key)) return null;
+                    stopOf[key] = (stop, stopOf.Count);
+                }
+            var returns = new HashSet<int>();
+            var taskOf = new Dictionary<KeptRoute.Stop, int>();
+            bool known = true;
+            var all = Chains(input, tasks, nodes => {
+                foreach (var n in nodes.Where(n => n.Step.Target != null)) {
+                    if (!stopOf.TryGetValue(n.Step.Key, out var at) || at.Stop.Target != n.Step.Target) {
+                        known = false;
+                        return;
+                    }
+                    if (!taskOf.TryGetValue(at.Stop, out int task)) {
+                        taskOf[at.Stop] = task = tasks.Id(at.Stop.Target, at.Number);
+                        if (at.Stop.ReturnVisit) returns.Add(task);
+                    }
+                    n.Task = task;
+                }
+            });
+            if (!known) return null;
+
+            var stages = all.SelectMany(c => c.Stages).ToList();
+            var serves = stages.SelectMany(s => s.Targets.Select(t => (Task: t, Stage: s))).ToLookup(x => x.Task, x => x.Stage);
+            var trips = new List<TripVisits>();
+            for (int i = 0; i < order.Trips.Count; i++) {
+                var visits = order.Trips[i].Where(taskOf.ContainsKey).Select(s => new Visit { Task = taskOf[s], Serves = serves[taskOf[s]].ToArray() }).ToList();
+                if (visits.Count == 0) continue;
+                if (visits.Select(v => data.Places[tasks.Target[v.Task]].Area).Distinct().Count() > 1) return null;
+                trips.Add(new TripVisits { Number = i, Visits = visits });
+            }
+            if (!InOrder(all, trips)) return null;
+
+            // Two trips to one map with only finished ones between them are one trip, if nothing has to be made in between.
+            for (int i = 0; i + 1 < trips.Count;) {
+                var (one, two) = (trips[i], trips[i + 1]);
+                string Target(Visit v) => tasks.Target[v.Task];
+                if (data.Places[Target(one.Visits[0])].Area == data.Places[Target(two.Visits[0])].Area && !one.Visits.Select(Target).Intersect(two.Visits.Select(Target)).Any()) {
+                    var joined = trips.ToList();
+                    joined[i] = new TripVisits { Number = one.Number, Visits = one.Visits.Concat(two.Visits).ToList() };
+                    joined.RemoveAt(i + 1);
+                    if (InOrder(all, joined)) {
+                        trips = joined;
+                        continue;
+                    }
+                }
+                i++;
+            }
+            var plan = Write(all, tasks, trips, data, visits => visits, returns.Contains);
+            for (int i = 0; i < trips.Count; i++) plan.Trips[i].Number = trips[i].Number;
+            plan.Order = order;
+            return plan;
+        }
+
+        /// <summary>Whether every step comes after what it needs, and every stage opens on a later trip than the one before it ends.</summary>
+        private static bool InOrder(Chain[] chains, List<TripVisits> trips) {
+            var when = new Dictionary<int, (int Trip, int Position)>();
+            for (int i = 0; i < trips.Count; i++)
+                for (int j = 0; j < trips[i].Visits.Count; j++) when[trips[i].Visits[j].Task] = (i, j);
+            foreach (var c in chains) {
+                int lastTrip = -1; // of the stages before
+                foreach (var stage in c.Stages.Where(s => s.Targets.Length > 0)) {
+                    if (stage.Targets.Min(t => when[t].Trip) <= lastTrip) return false;
+                    lastTrip = stage.Targets.Max(t => when[t].Trip);
+                    foreach (var n in stage.Nodes.Where(n => n.Task >= 0))
+                        foreach (var a in n.Ancestors) {
+                            if (a.Task >= 0 && a.Task != n.Task && when[a.Task].CompareTo(when[n.Task]) > 0) return false;
+                            // Crafting is done before a trip, so what goes into it can't come from the same one.
+                            if (a.Task < 0 && a.Ancestors.Any(x => x.Task >= 0 && when[x.Task].Trip >= when[n.Task].Trip)) return false;
+                        }
+                }
+            }
+            return true;
+        }
+
+        /// <param name="assign">Gives the steps of one stage their tasks.</param>
+        private static Chain[] Chains(PlanInput input, Tasks tasks, Action<List<Node>> assign) {
             var chains = new List<Chain>();
             int stageCount = 0;
             foreach (var w in input.Weapons) {
@@ -511,7 +607,8 @@ namespace LegendaryPlanner.Core {
                 foreach (int part in w.Collections.Select(c => c.Part).Distinct().OrderBy(p => p)) {
                     var collections = w.Collections.Where(c => c.Part == part).ToList();
                     var nodes = collections.SelectMany(c => c.Steps.Select(s => new Node { Step = s })).ToList();
-                    Link(nodes, tasks);
+                    Link(nodes);
+                    assign(nodes);
                     stages.Add(MakeStage(stageCount++, chains.Count, part, nodes, collections.All(c => input.Started.Contains(c.AchievementId))));
                 }
                 chains.Add(new Chain { Weapon = w.Name, Stages = stages.ToArray() });
@@ -522,28 +619,31 @@ namespace LegendaryPlanner.Core {
                     foreach (int t in c.Stages[i].Targets) c.Last[t] = i;
             }
 
+            return chains.ToArray();
+        }
+
+        /// <summary>Stops that wait on another stop in the same trip go below it; the rest is grouped by waypoint.</summary>
+        private static List<Visit> InTrip(List<Visit> visits, Tasks tasks, RouteData data) {
+            var depth = new Dictionary<Visit, int>();
+            foreach (var v in visits) {
+                var waits = depth.Where(o => v.Serves.Any(s => o.Key.Serves.Contains(s) && s.After[v.Task].Contains(o.Key.Task))).ToList();
+                depth[v] = waits.Count > 0 ? waits.Max(o => o.Value) + 1 : 0;
+            }
+            return visits.OrderBy(v => depth[v]).ThenBy(v => data.WaypointOrder.IndexOf(data.Places[tasks.Target[v.Task]].Waypoint ?? "~")).ToList();
+        }
+
+        /// <summary>The trips in words, with what to do before each.</summary>
+        private static Plan Write(Chain[] all, Tasks tasks, List<TripVisits> trips, RouteData data, Func<List<Visit>, List<Visit>> inTrip, Func<int, bool> isReturn) {
             Place PlaceOf(int task) => data.Places[tasks.Target[task]];
-            var areaNames = Enumerable.Range(0, tasks.Target.Count).Select(t => PlaceOf(t).Area).Distinct().ToList();
-            var areaOfTask = Enumerable.Range(0, tasks.Target.Count).Select(t => areaNames.IndexOf(PlaceOf(t).Area)).ToArray();
-
-            var all = chains.ToArray();
-            var (visits, trips) = Best(all, areaOfTask, areaNames.Count, stageCount, runs, cancel);
-
-            var rank = data.WaypointOrder.Select((name, i) => (name, i)).ToDictionary(x => x.name, x => x.i);
             var preparer = new Preparer(all);
             var route = new List<Trip>();
             foreach (var trip in trips) {
-                // Keep stops that wait on another stop in this trip below it, then group by waypoint.
-                var depth = new Dictionary<Visit, int>();
-                foreach (var v in trip.Visits) {
-                    var waits = depth.Where(o => v.Serves.Any(s => o.Key.Serves.Contains(s) && s.After[v.Task].Contains(o.Key.Task))).ToList();
-                    depth[v] = waits.Count > 0 ? waits.Max(o => o.Value) + 1 : 0;
-                }
                 var made = new Trip {
-                    Area = areaNames[trip.Area],
-                    Stops = trip.Visits.OrderBy(v => depth[v]).ThenBy(v => rank[PlaceOf(v.Task).Waypoint ?? "~"]).Select(v => new Stop {
+                    Number = route.Count,
+                    Area = PlaceOf(trip.Visits[0].Task).Area,
+                    Stops = inTrip(trip.Visits).Select(v => new Stop {
                         Target = tasks.Target[v.Task],
-                        ReturnVisit = tasks.Visit[v.Task] > 1,
+                        ReturnVisit = isReturn(v.Task),
                         Waypoint = PlaceOf(v.Task).Waypoint,
                         Code = PlaceOf(v.Task).Code,
                         Bring = Carry(v),
@@ -559,11 +659,11 @@ namespace LegendaryPlanner.Core {
             return new Plan {
                 Summary = new PlanSummary {
                     Weapons = all.Length,
-                    Stops = visits.Count,
+                    Stops = trips.Sum(t => t.Visits.Count),
                     StopsSeparately = stagesOfAll.Sum(s => s.Targets.Select(t => tasks.Target[t]).Distinct().Count()),
                     StopsMinimum = stagesOfAll.SelectMany(s => s.Targets).Distinct().Count(),
                     Trips = trips.Count,
-                    TripsSeparately = stagesOfAll.Sum(s => s.Targets.Select(t => areaOfTask[t]).Distinct().Count()),
+                    TripsSeparately = stagesOfAll.Sum(s => s.Targets.Select(t => PlaceOf(t).Area).Distinct().Count()),
                 },
                 Trips = route,
                 AtTheEnd = preparer.AtTheEnd(),
