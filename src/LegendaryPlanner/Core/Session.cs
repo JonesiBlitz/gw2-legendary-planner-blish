@@ -22,6 +22,10 @@ namespace LegendaryPlanner.Core {
     /// answer back through <c>onUiThread</c>; events are always raised on the UI thread.
     /// </summary>
     public sealed class Session : IDisposable {
+        // A route is kept for as long as it takes to finish, so it gets more tries than the website's 600.
+        private const int Tries = 3000; // a second or so, up to about five with every weapon
+        private const int LookTries = 15000; // in the background
+
         private readonly Action<Action> _onUiThread;
         private readonly Action<SavedState> _save;
         private Progress _progress;
@@ -189,7 +193,7 @@ namespace LegendaryPlanner.Core {
                     Plan plan = null;
                     string error = null;
                     try {
-                        plan = Planner.Run(input, Route, cancel: planning.Token);
+                        plan = Planner.Run(input, Route, Tries, planning.Token);
                         plan = Planner.Continue(input, Route, plan.Order) ?? plan; // exactly as it will be shown from now on
                     } catch (OperationCanceledException) {
                         return;
@@ -222,10 +226,11 @@ namespace LegendaryPlanner.Core {
         private void Look(PlanInput input) {
             var now = Plan;
             var looking = _looking = new CancellationTokenSource();
-            Task.Run(() => {
+            Task.Factory.StartNew(() => {
+                Thread.CurrentThread.Priority = ThreadPriority.BelowNormal; // the game comes first
                 Plan plan;
                 try {
-                    plan = Planner.Run(input, Route, cancel: looking.Token);
+                    plan = Planner.Run(input, Route, LookTries, looking.Token);
                     plan = Planner.Continue(input, Route, plan.Order) ?? plan;
                 } catch (Exception) {
                     return; // cancelled, or there is just nothing to offer
@@ -239,7 +244,7 @@ namespace LegendaryPlanner.Core {
                     Shorter = new ShorterRoute { Order = plan.Order, Trips = trips, Stops = stops };
                     RouteChanged?.Invoke();
                 });
-            });
+            }, looking.Token, TaskCreationOptions.LongRunning, TaskScheduler.Default);
         }
 
         public void UseShorter() {

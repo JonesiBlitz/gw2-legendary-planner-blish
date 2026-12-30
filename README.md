@@ -158,7 +158,7 @@ loaded modules locked. Picked weapons and ticks are kept in
    with its own version to tell players about it.
 
    ```powershell
-   gh release create v0.1.6 "src\LegendaryPlanner\bin\Release\net472\LegendaryPlanner.bhm" --title "0.1.6" --notes "What changed"
+   gh release create v0.1.7 "src\LegendaryPlanner\bin\Release\net472\LegendaryPlanner.bhm" --title "0.1.7" --notes "What changed"
    ```
 
 ## Tests
