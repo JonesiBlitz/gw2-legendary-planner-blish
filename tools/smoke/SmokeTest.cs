@@ -23,6 +23,8 @@ namespace LegendaryPlanner {
             if (File.Exists(Path.Combine(_folder, "smoke.log"))) {
                 // Switched off and on again by the first run.
                 Say($"second load: {_session.State.Weapons.Count} weapons and {_session.State.Ticks.Count} ticks kept");
+                _window.Show();
+                Say($"window size kept: {_window.Size.X}x{_window.Size.Y}");
                 Say("done");
             } else _ = Smoke();
         }
@@ -98,9 +100,11 @@ namespace LegendaryPlanner {
                 await Planned();
                 Say($"everything planned in {watch.ElapsedMilliseconds} ms: {_session.Plan.Summary.Trips} trips, {_session.Plan.Summary.Stops} stops");
                 watch.Restart();
-                await Open("Route");
+                await OnMain(() => _window.SelectedTab = _window.Tabs.Single(t => t.Name == "Route"));
                 Say($"route tab with {_session.Plan.Trips.Count} trips shown in {watch.ElapsedMilliseconds} ms");
                 await Picture("10-everything");
+
+                await Resizing();
 
                 await OnMain(() => {
                     var manager = GameService.Module.Modules.Single(m => m.ModuleInstance == this);
@@ -113,6 +117,80 @@ namespace LegendaryPlanner {
             } catch (Exception e) {
                 Say("FAILED " + e);
             }
+        }
+
+        /// <summary>Drags the window through a few sizes, and checks that the text stays where it was scrolled to.</summary>
+        private async Task Resizing() {
+            var full = _window.Size;
+            // A trip with enough on it to scroll through.
+            int longest = Enumerable.Range(0, _session.Plan.Trips.Count).OrderByDescending(i => _session.Plan.Trips[i].Stops.Count).First();
+            await OnMain(() => Click(Find<MenuItem>(m => m.Text.StartsWith($"{longest + 1}. "))));
+            await Task.Delay(500);
+            UI.ScrollColumn Trip() => _window.GetDescendants().OfType<UI.ScrollColumn>().Last();
+            Control Reading() => Trip().Children.Last(c => c.Visible && c.Top <= Trip().VerticalScrollOffset);
+            Scrollbar Bar() => Trip().Parent.Children.OfType<Scrollbar>().Single(b => b.AssociatedContainer == Trip());
+            await OnMain(() => Bar().ScrollDistance = 0.5f);
+            await Task.Delay(500);
+            var reading = Reading();
+            Say($"trip {longest + 1}: {Trip().Children.Count} rows, reading row {Trip().Children.ToList().IndexOf(reading)}");
+            foreach (var (name, size) in new[] {
+                ("11-wide", new Point(1150, 700)), ("12-narrow", new Point(480, 600)), ("13-flat", new Point(800, 260)),
+                ("14-one-task", new Point(380, 230)), ("15-smallest", new Point(1, 1)), ("16-full-again", full),
+            }) {
+                var watch = new System.Diagnostics.Stopwatch();
+                await OnMain(() => {
+                    watch.Start();
+                    Drag(size);
+                    watch.Stop();
+                });
+                await Task.Delay(500);
+                Say($"{name}: asked {size.X}x{size.Y}, got {_window.Size.X}x{_window.Size.Y} in {watch.ElapsedMilliseconds} ms, {_window.Tabs.Count} tabs, same row: {Reading() == reading}");
+                if (Reading() != reading) throw new InvalidOperationException("Resizing lost the place");
+                if (Trip().Width + Trip().Left > _window.ContentRegion.Width) throw new InvalidOperationException("The trip is wider than the window");
+                foreach (var bar in _window.GetDescendants().OfType<Scrollbar>().Where(b => b.Visible))
+                    if (bar.Height != bar.AssociatedContainer.ContentRegion.Height - 20) throw new InvalidOperationException("A scroll bar has the wrong height");
+                await Picture(name);
+            }
+            if (_window.Size != full || _window.Tabs.Count != 5 || _window.SelectedTab.Name != "Route") throw new InvalidOperationException("The window didn't come back as it was");
+
+            foreach (string tab in new[] { "Weapons", "On this map", "Crafted weapons", "About" }) {
+                await Open(tab);
+                await OnMain(() => Drag(new Point(420, 420)));
+                await Picture("17-small-" + tab.ToLowerInvariant().Replace(' ', '-'));
+                await OnMain(() => Drag(full));
+            }
+
+            // One task: at the top of a trip, ticked, on to the next trip, and from another tab.
+            await Open("Route");
+            await OnMain(() => {
+                Drag(new Point(380, 230));
+                Click(Find<StandardButton>(b => b.Text == ">"));
+            });
+            await Picture("18-next-trip");
+            if (_window.SelectedTrip != longest + 1) throw new InvalidOperationException("The > button didn't go to the next trip");
+            await OnMain(() => Click(Find<Checkbox>(c => c.Enabled && c.BasicTooltipText?.StartsWith("Mark as done") == true)));
+            await Picture("19-ticked");
+            await OnMain(() => Click(Find<Checkbox>(c => c.Enabled && !c.Checked && c.BasicTooltipText?.StartsWith("Mark as done") == true && !c.BasicTooltipText.Contains("Unlock"))));
+            await Picture("19b-out-of-date");
+            await OnMain(() => Find<StandardButton>(b => b.Text == "Rebuild"));
+            await OnMain(() => Drag(full));
+            await Open("On this map");
+            await OnMain(() => {
+                Drag(new Point(380, 230));
+                _window.OpenTrip(2);
+            });
+            await Picture("20-opened-from-the-map");
+            if (_window.SelectedTab.Name != "Route" || _window.Tabs.Count != 0) throw new InvalidOperationException("A trip can't be opened from a small window");
+        }
+
+        /// <summary>What dragging the corner does, up to letting go; no real mouse involved.</summary>
+        private void Drag(Point size) {
+            const BindingFlags any = BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic;
+            var resizing = typeof(WindowBase2).GetProperty("Resizing", any);
+            resizing.SetValue(_window, true);
+            _window.Size = (Point)typeof(WindowBase2).GetMethod("HandleWindowResize", any).Invoke(_window, new object[] { size });
+            typeof(WindowBase2).GetMethod("OnGlobalMouseRelease", any).Invoke(_window, new object[] { null, new MouseEventArgs(MouseEventType.LeftMouseButtonReleased) });
+            if ((bool)resizing.GetValue(_window)) throw new InvalidOperationException("Still resizing after letting go");
         }
 
         /// <summary>Somebody may be sitting at this computer.</summary>
@@ -129,7 +207,11 @@ namespace LegendaryPlanner {
             if (_session.Plan == null) throw new InvalidOperationException("No route: " + _session.PlanError);
         }
 
-        private Task Open(string tab) => OnMain(() => _window.SelectedTab = _window.Tabs.Single(t => t.Name == tab));
+        private async Task Open(string tab) {
+            await OnMain(() => _window.SelectedTab = _window.Tabs.Single(t => t.Name == tab));
+            for (int i = 0; i < 100 && _window.Children.Count == 0; i++) await Task.Delay(20);
+            await Task.Delay(300); // it is filled in the background
+        }
 
         private T Find<T>(Func<T, bool> wanted) where T : Control => _window.GetDescendants().OfType<T>().First(wanted);
 

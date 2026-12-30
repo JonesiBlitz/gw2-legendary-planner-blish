@@ -72,6 +72,10 @@ send it to anyone, whoever asks.
 
 The icons down the left side of the window are its tabs.
 
+Drag the bottom right corner to resize the window; it remembers its size. Make it small to keep it
+open while you play: below a certain size it leaves out the list of trips, and then the tabs, until about
+one task is left. The **<** and **>** buttons go to another trip. Make it bigger to get the rest back.
+
 1. **Weapons**: tick the weapons you want. The number is how many steps each has left.
 
    <img src="docs/images/weapons.jpg" width="720" alt="Weapons tab: a checkbox for each legendary weapon with the steps left, and the Refresh my progress button">
@@ -150,7 +154,7 @@ loaded modules locked. Picked weapons and ticks are kept in
    with its own version to tell players about it.
 
    ```powershell
-   gh release create v0.1.4 "src\LegendaryPlanner\bin\Release\net472\LegendaryPlanner.bhm" --title "0.1.4" --notes "What changed"
+   gh release create v0.1.5 "src\LegendaryPlanner\bin\Release\net472\LegendaryPlanner.bhm" --title "0.1.5" --notes "What changed"
    ```
 
 ## Tests

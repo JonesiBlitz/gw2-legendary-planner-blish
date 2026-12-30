@@ -10,6 +10,7 @@ namespace LegendaryPlanner.UI {
     internal sealed class WeaponsView : SessionView {
         private readonly Action _readProgress;
         private readonly List<Action> _refresh = new();
+        private readonly List<Panel> _cells = new();
         private Label _status;
         private StandardButton _clear;
         private bool _refreshing;
@@ -17,14 +18,14 @@ namespace LegendaryPlanner.UI {
 
         public WeaponsView(Session session, Action readProgress) : base(session) => _readProgress = readProgress;
 
-        protected override void BuildContent(Container panel) {
-            var page = Ui.Column(panel, panel.ContentRegion.Width, 8, panel.ContentRegion.Height, true);
-            int width = page.Width - Ui.ScrollBar;
+        protected override void BuildContent() {
+            int width = NewPage(8);
+            var page = Page;
 
             var news = Ui.Column(page, width);
             _refresh.Add(() => {
                 news.Visible = Session.NewVersion != null;
-                if (news.Visible && news.Children.Count == 0) Ui.NewVersion(news, width, Session.NewVersion);
+                if (news.Visible && news.Children.Count == 0) Ui.NewVersion(news, news.Width, Session.NewVersion);
             });
 
             Ui.Title(page, width, "1. Pick your weapons");
@@ -49,9 +50,10 @@ namespace LegendaryPlanner.UI {
 
         private void Group(Container page, int width, string title, IEnumerable<(string Name, Func<int> Left)> weapons) {
             Ui.Write(page, width, Ui.Strong(title));
-            var grid = Ui.Row(page, width, 4);
+            var grid = Ui.Row(page, width, CellGap);
             foreach (var (name, left) in weapons) {
-                var cell = new Panel { Width = (width - 8) / 3, Height = 20, Parent = grid }; // a checkbox is only as wide as its text
+                var cell = new Panel { Width = CellWidth(width), Height = 20, Parent = grid }; // a checkbox is only as wide as its text
+                _cells.Add(cell);
                 var box = new Checkbox { Height = 20, Parent = cell };
                 box.CheckedChanged += (_, e) => {
                     if (!_refreshing) Session.Choose(name, e.Checked);
@@ -62,6 +64,19 @@ namespace LegendaryPlanner.UI {
                     box.Checked = Session.State.Weapons.Contains(name);
                 });
             }
+        }
+
+        private const int CellGap = 4;
+
+        /// <summary>As many weapons side by side as fit.</summary>
+        private static int CellWidth(int width) {
+            int columns = Math.Max(1, width / 240);
+            return (width - CellGap * (columns - 1)) / columns;
+        }
+
+        protected override void OnLaidOut() {
+            base.OnLaidOut();
+            foreach (var cell in _cells) cell.Width = CellWidth(Page.Width - Ui.ScrollBar);
         }
 
         private void ShowStatus() {

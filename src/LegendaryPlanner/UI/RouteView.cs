@@ -14,18 +14,16 @@ namespace LegendaryPlanner.UI {
         private readonly PlannerWindow _window;
         private readonly List<MenuItem> _items = new();
         private readonly List<TickRow> _rows = new();
-        private Container _panel;
         private Plan _shown;
         private Panel _content;
         private Panel _top;
+        private FlowPanel _list;
+        private FormattedLabel _title;
         private FlowPanel _trip;
 
         public RouteView(Session session, PlannerWindow window) : base(session) => _window = window;
 
-        protected override void BuildContent(Container panel) {
-            _panel = panel;
-            Show();
-        }
+        protected override void BuildContent() => Show();
 
         private Plan Plan => Session.Plan;
 
@@ -35,8 +33,8 @@ namespace LegendaryPlanner.UI {
             _rows.Clear();
             _trip = null;
             _shown = Plan;
-            var size = _panel.ContentRegion.Size;
-            _content = new Panel { Size = size, Parent = _panel };
+            var size = Panel.ContentRegion.Size;
+            _content = new Panel { Size = size, Parent = Panel };
 
             if (Plan == null) {
                 Ui.Write(_content, size.X, Message());
@@ -44,20 +42,53 @@ namespace LegendaryPlanner.UI {
             }
 
             _top = new Panel { Size = new Point(size.X, TopHeight), Parent = _content };
-            ShowTop();
-
-            var list = new Panel { Location = new Point(0, TopHeight), Size = new Point(ListWidth, size.Y - TopHeight), CanScroll = true, ShowBorder = false, Parent = _content };
-            var menu = new Menu { Width = ListWidth - Ui.ScrollBar, HeightSizingMode = SizingMode.AutoSize, MenuItemHeight = 26, CanSelect = true, Parent = list };
+            _list = Ui.Column(_content, ListWidth, 0, size.Y - TopHeight, true);
+            _list.Top = TopHeight;
+            _list.Visible = !_window.IsSmall;
+            var menu = new Menu { Width = ListWidth - Ui.ScrollBar, HeightSizingMode = SizingMode.AutoSize, MenuItemHeight = 26, CanSelect = true, Parent = _list };
             for (int i = 0; i < Plan.Trips.Count; i++) AddItem(menu, i, $"{i + 1}. {Plan.Trips[i].Area}");
             if (Plan.AtTheEnd.Count > 0) AddItem(menu, Plan.Trips.Count, "Finish up");
             _window.SelectedTrip = MathHelper.Clamp(_window.SelectedTrip, 0, _items.Count - 1);
             Refresh();
+            ShowTop();
             ShowTrip();
         }
 
+        /// <summary>A small window has no list: just the trip, and buttons to go to another.</summary>
+        protected override void OnLaidOut() {
+            if (Plan == null || _trip == null) {
+                Show();
+                return;
+            }
+            _content.Size = Panel.ContentRegion.Size;
+            _top.Width = _content.Width;
+            _list.Visible = !_window.IsSmall;
+            _list.Height = _content.Height - TopHeight;
+            _title.Visible = !_window.IsSmall;
+            _trip.Left = TripLeft;
+            Ui.Fit(_trip, _content.Width - TripLeft, _content.Height - TopHeight);
+            ShowTop();
+        }
+
+        private int TripLeft => _window.IsSmall ? 0 : ListWidth + 10;
+
         private void ShowTop() {
             _top.ClearChildren();
-            if (Session.IsStale) {
+            if (_window.IsSmall) {
+                int trip = _window.SelectedTrip;
+                Ui.Button(_top, "<", () => Select(trip - 1), 30).Enabled = trip > 0;
+                var next = Ui.Button(_top, ">", () => Select(trip + 1), 30);
+                next.Left = 34;
+                next.Enabled = trip + 1 < _items.Count;
+                int room = _top.Width - 74;
+                if (Session.IsStale) {
+                    var rebuild = Ui.Button(_top, "Rebuild", Session.Rebuild, 75);
+                    rebuild.Left = _top.Width - rebuild.Width;
+                    rebuild.BasicTooltipText = "Your progress changed since this route was made.";
+                    room -= rebuild.Width + 6;
+                }
+                _ = new Label { Text = _items[trip].Text, TextColor = Ui.Heading, Font = Blish_HUD.GameService.Content.DefaultFont16, Location = new Point(74, 3), Size = new Point(room, 20), Parent = _top };
+            } else if (Session.IsStale) {
                 Ui.Button(_top, "Rebuild route", Session.Rebuild, 130);
                 Ui.Write(_top, _top.Width - 150, "Your progress changed since this route was made.").Location = new Point(145, 5);
             } else Ui.Write(_top, _top.Width, Summary().ToArray()).Top = 5;
@@ -73,6 +104,7 @@ namespace LegendaryPlanner.UI {
             if (index == _window.SelectedTrip && _trip != null) return;
             _window.SelectedTrip = index;
             Refresh();
+            ShowTop();
             ShowTrip();
         }
 
@@ -96,19 +128,19 @@ namespace LegendaryPlanner.UI {
         private void ShowTrip() {
             _trip?.Dispose();
             _rows.Clear();
-            _trip = Ui.Column(_content, _content.Width - ListWidth - 10, 10, _content.Height - TopHeight, true);
-            _trip.Location = new Point(ListWidth + 10, TopHeight);
+            _trip = Ui.Column(_content, _content.Width - TripLeft, 10, _content.Height - TopHeight, true);
+            _trip.Location = new Point(TripLeft, TopHeight);
             int width = _trip.Width - Ui.ScrollBar;
             int index = _window.SelectedTrip;
 
             if (index >= Plan.Trips.Count) {
-                Ui.Title(_trip, width, "Finish up");
+                _title = Title(width, "Finish up");
                 foreach (var p in Plan.AtTheEnd) Prepare(width, "Finish", p);
                 return;
             }
 
             var trip = Plan.Trips[index];
-            Ui.Title(_trip, width, $"Trip {index + 1} · {trip.Area}");
+            _title = Title(width, $"Trip {index + 1} · {trip.Area}");
             var sellers = Session.NeedsTributes ? Session.Crafted.VendorsIn(trip.Area) : new List<string>();
             if (sellers.Count > 0) Ui.Write(_trip, width, Ui.Fine($"Tributes for your crafted weapons are also sold here: {string.Join(", ", sellers)}."));
 
@@ -122,6 +154,13 @@ namespace LegendaryPlanner.UI {
             foreach (var stop in trip.Stops) _rows.Add(StopRow.Add(_trip, width, Session, stop));
 
             if (index + 1 < _items.Count) Ui.Button(_trip, "Next trip", () => Select(index + 1));
+        }
+
+        /// <summary>Left out of a small window, which has it above the trip.</summary>
+        private FormattedLabel Title(int width, string text) {
+            var title = Ui.Title(_trip, width, text);
+            title.Visible = !_window.IsSmall;
+            return title;
         }
 
         /// <summary>A collection to unlock; ticked by hand when the API doesn't say it already is.</summary>

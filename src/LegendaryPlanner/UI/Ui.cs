@@ -72,16 +72,30 @@ namespace LegendaryPlanner.UI {
 
         /// <summary>A column whose children stack from the top; as tall as they are unless a height is given.</summary>
         public static FlowPanel Column(Container parent, int width, int gap = 6, int? height = null, bool scroll = false) {
-            var panel = new FlowPanel {
-                FlowDirection = ControlFlowDirection.SingleTopToBottom,
-                ControlPadding = new Vector2(0, gap),
-                Width = width,
-                CanScroll = scroll,
-                Parent = parent,
-            };
+            var panel = scroll ? new ScrollColumn() : new FlowPanel();
+            panel.FlowDirection = ControlFlowDirection.SingleTopToBottom;
+            panel.ControlPadding = new Vector2(0, gap);
+            panel.Width = width;
+            panel.CanScroll = scroll;
+            panel.Parent = parent;
             if (height is int h) panel.Height = h;
             else panel.HeightSizingMode = SizingMode.AutoSize;
             return panel;
+        }
+
+        /// <summary>Gives a column another size; everything in it gets as much wider or narrower, and the text wraps again.</summary>
+        public static void Fit(FlowPanel column, int width, int height) {
+            int by = width - column.Width;
+            column.Size = new Point(width, height);
+            if (by != 0) Widen(column, by);
+        }
+
+        private static void Widen(Container container, int by) {
+            foreach (var child in container.Children.ToArray()) {
+                if (child is not (FormattedLabel or Label or Panel)) continue;
+                child.Width += by;
+                if (child is Panel panel) Widen(panel, by);
+            }
         }
 
         /// <summary>Children side by side, wrapping onto new lines.</summary>
@@ -154,17 +168,16 @@ namespace LegendaryPlanner.UI {
 
         /// <summary>Where the row's text goes.</summary>
         public FlowPanel Body { get; }
-        public int BodyWidth { get; }
+        public int BodyWidth => Body.Width;
 
         /// <param name="isDone">For crafts and unlocks, which aren't collection steps.</param>
         public TickRow(Container parent, int width, Session session, IReadOnlyCollection<string> keys, string what, Func<bool> isDone = null) {
             _session = session;
             _keys = keys;
             _isDone = isDone;
-            BodyWidth = width - Box;
             var row = new Panel { Width = width, HeightSizingMode = SizingMode.AutoSize, Parent = parent };
             _box = new Checkbox { Width = Box, Height = 20, BasicTooltipText = $"Mark as done: {what}", Parent = row };
-            Body = Ui.Column(row, BodyWidth, 3);
+            Body = Ui.Column(row, width - Box, 3);
             Body.Left = Box;
             Refresh();
             _box.CheckedChanged += (_, e) => {
