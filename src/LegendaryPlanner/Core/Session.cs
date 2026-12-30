@@ -22,9 +22,8 @@ namespace LegendaryPlanner.Core {
     /// answer back through <c>onUiThread</c>; events are always raised on the UI thread.
     /// </summary>
     public sealed class Session : IDisposable {
-        // A route is kept for as long as it takes to finish, so it gets more tries than the website's 600.
-        private const int Tries = 3000; // a second or so, up to about five with every weapon
-        private const int LookTries = 15000; // in the background
+        private const int Tries = 1000; // a second or less, about three with every weapon
+        private const int LookTries = 10000; // in the background
 
         private readonly Action<Action> _onUiThread;
         private readonly Action<SavedState> _save;
@@ -193,7 +192,7 @@ namespace LegendaryPlanner.Core {
                     Plan plan = null;
                     string error = null;
                     try {
-                        plan = Planner.Run(input, Route, Tries, planning.Token);
+                        plan = Planner.Shortest(input, Route, Tries, cancel: planning.Token);
                         plan = Planner.Continue(input, Route, plan.Order) ?? plan; // exactly as it will be shown from now on
                     } catch (OperationCanceledException) {
                         return;
@@ -230,13 +229,14 @@ namespace LegendaryPlanner.Core {
                 Thread.CurrentThread.Priority = ThreadPriority.BelowNormal; // the game comes first
                 Plan plan;
                 try {
-                    plan = Planner.Run(input, Route, LookTries, looking.Token);
+                    // Never more of the one for fewer of the other.
+                    plan = Planner.Shortest(input, Route, LookTries, now.Summary.Trips, now.Summary.Stops, looking.Token);
+                    if (plan == null) return;
                     plan = Planner.Continue(input, Route, plan.Order) ?? plan;
                 } catch (Exception) {
                     return; // cancelled, or there is just nothing to offer
                 }
                 int trips = now.Summary.Trips - plan.Summary.Trips, stops = now.Summary.Stops - plan.Summary.Stops;
-                // Never more of the one for fewer of the other.
                 if (trips < 0 || stops < 0 || trips + stops == 0) return;
                 _onUiThread(() => {
                     if (_disposed || _looking != looking) return; // the route has changed since

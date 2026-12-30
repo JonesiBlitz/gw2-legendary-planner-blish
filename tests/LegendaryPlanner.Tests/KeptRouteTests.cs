@@ -36,6 +36,27 @@ namespace LegendaryPlanner.Tests {
             }
         }
 
+        [Theory]
+        [InlineData(0)] [InlineData(2)] [InlineData(5)] [InlineData(15)] [InlineData(40)] [InlineData(80)]
+        public void AShorterRouteIsFoundAnywhereAlongTheWay(int finished) {
+            // The website's search, which cares about stops first, leaves trips to save.
+            var names = TestData.Route.Weapons.Select(w => w.Name).Take(20).ToList();
+            var order = Planner.Run(Left(new string[0], names), TestData.Route, 100).Order;
+            var ticks = Planner.Continue(Left(new string[0], names), TestData.Route, order).Trips.Take(finished).SelectMany(t => t.Keys).ToList();
+            var kept = Planner.Continue(Left(ticks, names), TestData.Route, order);
+            var shorter = Planner.Shortest(Left(ticks, names), TestData.Route, 2000, kept.Summary.Trips, kept.Summary.Stops);
+            Assert.NotNull(shorter);
+            Assert.True(shorter.Summary.Trips < kept.Summary.Trips, $"{shorter.Summary.Trips} trips instead of {kept.Summary.Trips}");
+            Assert.True(shorter.Summary.Stops <= kept.Summary.Stops, $"{shorter.Summary.Stops} stops instead of {kept.Summary.Stops}");
+            RuleTests.Check(new Progress(null, ticks), names, shorter);
+        }
+
+        [Fact]
+        public void NothingIsFoundWithinImpossibleLimits() {
+            Assert.Null(Planner.Shortest(Left(new string[0], new[] { "Bolt" }), TestData.Route, 20, mostTrips: 1));
+            Assert.Null(Planner.Shortest(Left(new string[0], new[] { "Bolt" }), TestData.Route, 20, mostStops: 1));
+        }
+
         [Fact]
         public void AnUnfinishedMapStaysNext() {
             var names = new[] { "Bolt", "Frostfang", "HOPE", "Kudzu" };

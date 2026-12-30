@@ -158,7 +158,7 @@ loaded modules locked. Picked weapons and ticks are kept in
    with its own version to tell players about it.
 
    ```powershell
-   gh release create v0.1.8 "src\LegendaryPlanner\bin\Release\net472\LegendaryPlanner.bhm" --title "0.1.8" --notes "What changed"
+   gh release create v0.1.9 "src\LegendaryPlanner\bin\Release\net472\LegendaryPlanner.bhm" --title "0.1.9" --notes "What changed"
    ```
 
 ## Tests
@@ -173,7 +173,9 @@ They run without the game, on the module's own `.dll`:
   line: trips, stops, order, preparations and totals.
 - **Rules**: routes for other made-up progress, checked against the collection data. No step
   comes before what it needs, stages open in order, nothing is missing or listed twice.
-- **Kept route**: finishing steps in any order leaves the rest of the route as it was.
+- **Kept route**: finishing steps in any order leaves the rest of the route as it was, and a shorter
+  one is found at any point along it. The module plans with `Planner.Shortest`, which weighs trips
+  against stops; `Planner.Run` is the website's search, kept for the comparison above.
 - The rest covers progress, the map view, the checklist, saved ticks and what is in the `.bhm`.
 
 `tools/smoke/run.ps1` also runs the module in your installed Blish HUD, off screen and with

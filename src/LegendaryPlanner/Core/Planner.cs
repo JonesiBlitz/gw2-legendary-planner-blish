@@ -25,6 +25,8 @@ namespace LegendaryPlanner.Core {
     public static class Planner {
 
         private const int Runs = 600;
+        /// <summary>Changing maps counts for as much as this many stops.</summary>
+        private const int TripWork = 2;
         private const int TripTries = 8;
 
         // ── Order inside a stage ─────────────────────────────────────────────
@@ -419,6 +421,32 @@ namespace LegendaryPlanner.Core {
             }
         }
 
+        /// <summary>The least work, within these limits; null when nothing found is.</summary>
+        private static List<TripVisits> LeastWork(Chain[] chains, int[] areaOfTask, int areaCount, int stageCount, int runs, int mostTrips, int mostStops, CancellationToken cancel) {
+            var random = new Seeded(1);
+            var merger = new VisitMerger(chains, areaOfTask.Length);
+            List<TripVisits> best = null;
+            int least = int.MaxValue;
+            for (int i = 0; i <= runs; i++) {
+                cancel.ThrowIfCancellationRequested();
+                var visits = merger.Run(random, i == 0 ? 0 : i % 2 == 1 ? 0.15 : 0.6);
+                if (visits.Count > mostStops) continue;
+                var grouper = new TripGrouper(visits, areaOfTask, areaCount, stageCount);
+                int here = int.MaxValue;
+                for (int j = 0; j < TripTries; j++) {
+                    // Most visits are clearly no good after a try of each kind.
+                    if (j == 2 && best != null && here > least + least / 20) break;
+                    var trips = grouper.Run(random, j % 2 == 1 ? 0.05 : 0.25);
+                    int work = TripWork * trips.Count + visits.Count;
+                    here = Math.Min(here, work);
+                    if (trips.Count > mostTrips || work >= least) continue;
+                    best = trips;
+                    least = work;
+                }
+            }
+            return best;
+        }
+
         private static (List<Visit> Visits, List<TripVisits> Trips) Best(Chain[] chains, int[] areaOfTask, int areaCount, int stageCount, int runs, CancellationToken cancel) {
             var random = new Seeded(1);
             var merger = new VisitMerger(chains, areaOfTask.Length);
@@ -503,12 +531,23 @@ namespace LegendaryPlanner.Core {
 
         /// <param name="input">From <see cref="Progress.Remaining"/>; not changed.</param>
         /// <param name="runs">Randomised attempts; the website uses the same default.</param>
-        public static Plan Run(PlanInput input, RouteData data, int runs = Runs, CancellationToken cancel = default) {
+        public static Plan Run(PlanInput input, RouteData data, int runs = Runs, CancellationToken cancel = default) =>
+            Search(input, data, (chains, areaOfTask, areas, stages) => Best(chains, areaOfTask, areas, stages, runs, cancel).Trips);
+
+        /// <summary>
+        /// <see cref="Run"/> does what the website does: the fewest stops, whatever that costs in trips.
+        /// This weighs one against the other. Null when it finds nothing with at most this many of each.
+        /// </summary>
+        public static Plan Shortest(PlanInput input, RouteData data, int runs, int mostTrips = int.MaxValue, int mostStops = int.MaxValue, CancellationToken cancel = default) =>
+            Search(input, data, (chains, areaOfTask, areas, stages) => LeastWork(chains, areaOfTask, areas, stages, runs, mostTrips, mostStops, cancel));
+
+        private static Plan Search(PlanInput input, RouteData data, Func<Chain[], int[], int, int, List<TripVisits>> best) {
             var tasks = new Tasks();
             var all = Chains(input, tasks, nodes => SplitReturns(nodes, tasks));
             var areaNames = Enumerable.Range(0, tasks.Target.Count).Select(t => data.Places[tasks.Target[t]].Area).Distinct().ToList();
             var areaOfTask = Enumerable.Range(0, tasks.Target.Count).Select(t => areaNames.IndexOf(data.Places[tasks.Target[t]].Area)).ToArray();
-            var (_, trips) = Best(all, areaOfTask, areaNames.Count, all.Sum(c => c.Stages.Length), runs, cancel);
+            var trips = best(all, areaOfTask, areaNames.Count, all.Sum(c => c.Stages.Length));
+            if (trips == null) return null;
             var plan = Write(all, tasks, trips, data, visits => InTrip(visits, tasks, data), t => tasks.Visit[t] > 1);
             plan.Order = KeptRoute.Of(plan, input.Weapons.Select(w => w.Name));
             return plan;
