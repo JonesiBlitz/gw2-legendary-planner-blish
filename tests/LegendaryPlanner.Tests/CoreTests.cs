@@ -46,6 +46,37 @@ namespace LegendaryPlanner.Tests {
         }
     }
 
+    public class StopTests {
+        private static Stop At(string target, params string[] weapons) =>
+            Planner.Run(new Progress().Remaining(TestData.Route.Weapons, weapons), TestData.Route, 2).Trips.SelectMany(t => t.Stops).Single(s => s.Target == target);
+
+        [Fact]
+        public void AnIngredientSaysWhatItIsForAndTicksNothingOff() {
+            var wolf = At("Champion Alpha Wolf", "Howler");
+            Assert.Empty(wolf.TicksOff);
+            var spirit = Assert.Single(wolf.Fetches);
+            Assert.Equal("Alpha Wolf Spirit", spirit.Step.Name);
+            Assert.Equal("Howler I", spirit.Stage.ToString());
+            Assert.Equal(new[] { "Wolf Totem" }, spirit.UsedFor);
+        }
+
+        [Fact]
+        public void AStopCanTickOffOneWeaponAndFetchForAnother() {
+            var wreck = At("The Wreck of the Golden Vanity", "Sunrise", "The Dreamer");
+            Assert.Equal(new[] { "Sunrise III" }, wreck.TicksOff.Select(s => s.ToString()));
+            Assert.Equal(new[] { "Black Pearl", "Shiny Orb" }, wreck.Fetches.Select(f => f.Step.Name).OrderBy(n => n));
+        }
+
+        [Fact]
+        public void EveryStopSaysWhatItIsFor() {
+            var all = TestData.Route.Weapons.Select(w => w.Name).ToList();
+            foreach (var stop in Planner.Run(new Progress().Remaining(TestData.Route.Weapons, all), TestData.Route, 2).Trips.SelectMany(t => t.Stops)) {
+                Assert.All(stop.Fetches, f => Assert.NotEmpty(f.UsedFor));
+                Assert.All(stop.Serves, s => Assert.True(stop.TicksOff.Contains(s) || stop.Fetches.Any(f => f.Stage.Equals(s)), $"{stop.Target}: {s}"));
+            }
+        }
+    }
+
     public class MapGuideTests {
         private static readonly MapGuide Guide = new(TestData.Route, TestData.Crafted);
 

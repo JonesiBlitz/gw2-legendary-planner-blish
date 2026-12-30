@@ -19,7 +19,9 @@ namespace LegendaryPlanner.UI {
             var after = stop.Bring.Where(b => b.After).Select(b => b.Name).ToList();
             if (bring.Count > 0) Ui.Write(row.Body, row.BodyWidth, Ui.Strong("Bring: "), string.Join(", ", bring));
             if (after.Count > 0) Ui.Write(row.Body, row.BodyWidth, Ui.Strong("Only after: "), Text.Some(after));
-            Ui.Write(row.Body, row.BodyWidth, Ui.Fine($"Ticks off {string.Join(", ", stop.Serves)}"));
+            var ticksOff = stop.TicksOff.ToList();
+            if (ticksOff.Count > 0) Ui.Write(row.Body, row.BodyWidth, Ui.Fine($"Ticks off {string.Join(", ", ticksOff)}"));
+            foreach (var fetch in stop.Fetches) Ui.Write(row.Body, row.BodyWidth, Ui.Fine($"Get {fetch.Step.Name}, needed for {Text.Some(fetch.UsedFor)} ({fetch.Stage}). It isn't on the game's own list."));
             Ui.Notes(row.Body, row.BodyWidth, session, stop.Steps.Select(s => s.Step));
             return row;
         }

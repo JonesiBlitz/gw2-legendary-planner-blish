@@ -648,7 +648,12 @@ namespace LegendaryPlanner.Core {
                         Code = PlaceOf(v.Task).Code,
                         Bring = Carry(v),
                         Serves = v.Serves.Select(s => new Stage(all[s.Weapon].Weapon, s.Part)).ToList(),
-                        Steps = v.Serves.SelectMany(s => s.Nodes.Where(n => n.Task == v.Task).Select(n => new CoveredStep { Weapon = all[s.Weapon].Weapon, Step = n.Step })).ToList(),
+                        Steps = v.Serves.SelectMany(s => s.Nodes.Where(n => n.Task == v.Task).Select(n => new CoveredStep {
+                            Weapon = all[s.Weapon].Weapon,
+                            Stage = new Stage(all[s.Weapon].Weapon, s.Part),
+                            Step = n.Step,
+                            UsedFor = n.Step.For == null ? null : s.Nodes.Where(u => n.Step.For.Contains(u.Step.Bit)).Select(u => u.Step.Name).ToList(),
+                        })).ToList(),
                     }).ToList(),
                 };
                 preparer.Before(trip, made);

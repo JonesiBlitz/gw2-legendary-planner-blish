@@ -114,6 +114,13 @@ namespace LegendaryPlanner {
                 await OnMain(() => _window.SelectedTab = _window.Tabs.Single(t => t.Name == "Route"));
                 Say($"route tab with {_session.Plan.Trips.Count} trips shown in {watch.ElapsedMilliseconds} ms");
                 await Picture("10-everything");
+                foreach (string target in new[] { "Champion Alpha Wolf", "The Wreck of the Golden Vanity", "Tirzie the Painter" }) {
+                    int trip = _session.Plan.Trips.FindIndex(t => t.Stops.Any(s => s.Target == target));
+                    await OnMain(() => Click(Find<MenuItem>(m => m.Text.StartsWith($"{trip + 1}. "))));
+                    await Task.Delay(300);
+                    await OnMain(() => ScrollTo(Find<Checkbox>(c => c.BasicTooltipText?.Contains(target) == true)));
+                    await Picture("10b-ingredient-" + target.Split(' ').Last().ToLowerInvariant());
+                }
 
                 await Resizing();
 
@@ -226,6 +233,14 @@ namespace LegendaryPlanner {
         }
 
         private T Find<T>(Func<T, bool> wanted) where T : Control => _window.GetDescendants().OfType<T>().First(wanted);
+
+        private void ScrollTo(Control control) {
+            var row = control;
+            while (row.Parent is not UI.ScrollColumn) row = row.Parent;
+            var column = row.Parent;
+            int hidden = column.Children.Max(c => c.Bottom) - column.ContentRegion.Height;
+            if (hidden > 0) Find<Scrollbar>(b => b.AssociatedContainer == column).ScrollDistance = Math.Min(1f, (float)row.Top / hidden);
+        }
 
         /// <summary>What a mouse click ends up calling; no real mouse involved.</summary>
         private static void Click(Control control) {

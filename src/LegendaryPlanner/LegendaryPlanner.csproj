@@ -9,7 +9,7 @@
     <!-- "package" in manifest.json has to match the assembly name. -->
     <AssemblyName>LegendaryPlanner</AssemblyName>
     <RootNamespace>LegendaryPlanner</RootNamespace>
-    <Version>0.1.7</Version>
+    <Version>0.1.8</Version>
     <Deterministic>true</Deterministic>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <Configurations>Debug;Release;Smoke</Configurations>

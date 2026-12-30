@@ -29,10 +29,13 @@ namespace LegendaryPlanner.Core {
             Steps.GroupBy(s => s.Verb).Select(g => (g.Key, string.Join(", ", g.Select(s => string.IsNullOrEmpty(s.Extra) ? s.Name : $"{s.Name} {s.Extra}"))));
     }
 
-    /// <summary>A collection step a stop ticks off.</summary>
+    /// <summary>A collection step a stop ticks off, or something to fetch there for one.</summary>
     public sealed class CoveredStep {
         public string Weapon { get; set; }
+        public Stage Stage { get; set; }
         public Step Step { get; set; }
+        /// <summary>For something to fetch: the steps still left that use it. Null for a step on the game's own list.</summary>
+        public List<string> UsedFor { get; set; }
         public string Key => Step.Key;
     }
 
@@ -45,6 +48,11 @@ namespace LegendaryPlanner.Core {
         public List<Need> Bring { get; set; }
         public List<Stage> Serves { get; set; }
         public List<CoveredStep> Steps { get; set; }
+
+        /// <summary>The stages with a step on the game's own list here.</summary>
+        public IEnumerable<Stage> TicksOff => Serves.Where(stage => Steps.Any(s => s.UsedFor == null && s.Stage.Equals(stage)));
+        /// <summary>What to fetch here that the game's list doesn't show.</summary>
+        public IEnumerable<CoveredStep> Fetches => Steps.Where(s => s.UsedFor != null);
     }
 
     /// <summary>One visit to one map, with what to do before setting off.</summary>
