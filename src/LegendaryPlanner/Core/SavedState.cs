@@ -16,6 +16,8 @@ namespace LegendaryPlanner.Core {
         public int ProgressVersion { get; set; }
         /// <summary>The game gave no answer about the masteries, so some switches couldn't be checked.</summary>
         public bool MasteriesUnknown { get; set; }
+        /// <summary>Likewise for the personal fractal level.</summary>
+        public bool FractalLevelUnknown { get; set; }
         /// <summary>The prerequisites of the accessories the player left out. Saved under the name it had when there was only Vision.</summary>
         [JsonProperty("VisionOff")] public HashSet<string> LeftOut { get; set; } = new();
         /// <summary>The route being followed; null until one is planned.</summary>

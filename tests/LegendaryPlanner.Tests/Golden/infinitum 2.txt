@@ -1,0 +1,178 @@
+{"weapons":["Astralaria","Quip","The Juggernaut","The Predator","Ad Infinitum"],"progress":[{"id":2571,"done":false,"bits":[1,4,7,8,11,12,15],"unlocked":true},{"id":2447,"done":false,"bits":[0,3,4,5,6,9,11],"unlocked":true},{"id":2268,"done":false,"bits":[0,1,3,6,8,9,10,13,14,15,17,18,19,23,26,27,28,32,33,36,38,41,43,44,45,46,48,49,53],"unlocked":true},{"id":2498,"done":false,"bits":[1,4,5,6,8]},{"id":2524,"done":true},{"id":2438,"done":false,"bits":[2,4,7,9,11,13,14,17,20,27,28,29,30],"unlocked":true},{"id":2241,"done":false,"bits":[3,6,8,9,11,14],"unlocked":true},{"id":2468,"done":false,"bits":[0,4,6,8,10,11,12,14,15,18,19,24,26,31],"unlocked":true},{"id":2503,"done":false,"bits":[3,9,10],"unlocked":true},{"id":2280,"done":false,"bits":[1,3,4,5,7,13,14,15,16,18,19,22],"unlocked":true},{"id":2295,"done":true},{"id":-1020,"done":true},{"id":-1027,"done":true},{"id":-1036,"done":true},{"id":-1046,"done":true},{"id":-1090,"done":true}],"ticks":["2571:11","2571:16","2571:17","2447:10","2433:7","2433:15","2433:17","2433:23","2433:24","2433:27","2433:28","2268:38","2268:52","2268:53","2389:3","2498:0","2498:9","2524:1","2524:16","2524:22","2524:25","2524:34","2438:8","2438:19","2438:21","2241:12","2241:13","2468:15","2534:6","2534:7","2534:15","2280:5","2280:10","2280:20","2351:4","2351:kelvei","2557:4","2368:craft","2295:11"],"off":["mastery","level"],"runs":40}
+summary weapons=5 stops=101/111 minimum=98 trips=59/82
+trip Lion's Arch
+  stop Crow's Nest Tavern | Sanctum Harbor Waypoint [&BC8EAAA=] | Quip/1 | 2389:14 | Piece of Candy Corn (at least 5)
+  stop Marcello DiGiacomo | Trader's Forum Waypoint [&BBAEAAA=] | Quip/1 | 2389:7 | 
+trip Malchor's Leap
+  stop Agent Livilla | Doric's Waypoint [&BKcCAAA=] | The Predator/1 | 2534:14 | 
+  stop Cathedral of Zephyrs | Tempest Waypoint [&BLACAAA=] | Quip/1, The Juggernaut/1 | 2389:12 2438:22 | Piece of Candy Corn (at least 5)
+  stop EVAC-U-ATOR 9000 | Versoconjouring Waypoint [&BLECAAA=] | The Predator/1 | 2534:10 | 
+trip Diessa Plateau
+  stop Defeat the giant assaulting the Town of Nageling | Nageling Waypoint [&BN0AAAA=] | The Juggernaut/1 | 2438:25 | 
+trip Black Citadel
+  stop Ponder Boles Deathrain | Memorial Waypoint [&BKYDAAA=] | The Juggernaut/1 | 2438:10 | 
+  stop Ponder Ofela Soulcleave | Memorial Waypoint [&BKYDAAA=] | The Juggernaut/1 | 2438:12 | 
+trip Sparkfly Fen
+  stop Astrozintli Forelands | Zintl Holy Grounds Waypoint [&BMgBAAA=] | Quip/1 | 2389:13 | Piece of Candy Corn (at least 5)
+trip Timberline Falls
+  stop The Great Oouo | Ogduk Waypoint [&BE0CAAA=] | The Juggernaut/1 | 2438:0 | 
+trip Cursed Shore
+  stop Reliquary Vault | Jofast's Waypoint [&BB0DAAA=] | Astralaria/1 | 2571:13 | 
+  stop Temple of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | The Juggernaut/1 | 2438:24 | 
+  stop Buried Archives | Shipwreck Rock Waypoint [&BOQGAAA=] | Astralaria/1 | 2571:0 | 
+  stop Cathedral of Verdance | Verdance Waypoint [&BBsDAAA=] | The Juggernaut/1 | 2438:23 | 
+trip Lornar's Pass
+  stop Functional Steam Gizmo | - - | The Predator/1 | 2534:0 | 
+  stop Ogden Stonehealer | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/1 | 2571:18 | 
+  stop Scarlet's Secret Lair | Durmand Priory Waypoint [&BOkAAAA=] | The Predator/1 | 2534:3 | 
+  stop Arcanist Timble | Durmand Priory Waypoint [&BOkAAAA=] | The Predator/1 | 2534:5 | 
+trip Wayfarer Foothills
+  stop Albin Chronicler | Twinspur Haven Waypoint [&BH0BAAA=] | Astralaria/1 | 2571:14 | 
+trip Dry Top
+  stop Omadd's Machine | Repair Station Waypoint [&BJcHAAA=] | Astralaria/1 | 2571:9 | 
+trip Divinity's Reach
+  stop Chamber of Ministers | Ministers Waypoint [&BP4EAAA=] | Astralaria/1, Quip/1 | 2571:2 2389:15 | Piece of Candy Corn (at least 5)
+  stop Rurikton | Rurikton Waypoint [&BCsDAAA=] | The Juggernaut/1 | 2438:16 | 
+trip Blazeridge Steppes
+  stop Rescue Wark from the infatuated harpy matriarch | Brokentooth Maw Waypoint [&BAICAAA=] | Quip/1 | 2389:0 | 
+  stop Help the weak ogres of Degun Shun tame new pets | Expanse Waypoint [&BP4BAAA=] | Quip/1 | 2389:8 | 
+  stop Ponder Serenity Temple | Refuge Sanctum Waypoint [&BAUCAAA=] | The Juggernaut/1 | 2438:5 | 
+  stop Torruh Sweptweave | Splintercrest Fort Waypoint [&BFEDAAA=] | The Predator/1 | 2534:9 | 
+trip Harathi Hinterlands
+  stop Champion Kol Skullsmasher | Barricade Camp Waypoint [&BK0AAAA=] | The Juggernaut/1 | 2438:26 | 
+  stop Modniir Ulgoth | Cloven Hoof Waypoint [&BLEAAAA=] | Quip/1 | 2389:1 | Jar of Harpy Pheromones
+trip Plains of Ashford
+  stop Victory Cenotaph | Temperus Point Waypoint [&BIMBAAA=] | The Juggernaut/1 | 2438:18 | 
+trip Tangled Depths
+  stop Zinn's Print-o-Matic | Rata Novus Waypoint [&BAMIAAA=] | Astralaria/1 | 2571:3 | 
+trip Dredgehaunt Cliffs
+  stop The Grey Terror | Granite Citadel Waypoint [&BO4EAAA=] | The Predator/1 | 2534:4 | 
+  stop Leaning Grade | Toran Hollow Waypoint [&BFwCAAA=] | Astralaria/1 | 2571:10 | 
+trip Verdant Brink
+  stop Destroy the Mordrem breachers to cut off enemy reinforcements | Shipwreck Peak Waypoint [&BN4HAAA=] | The Predator/1 | 2534:11 | 
+trip Kessex Hills
+  stop Gort | Darkwound Waypoint [&BBEAAAA=] | Quip/1 | 2389:9 | 
+trip Queensdale
+  stop Minister Caudecus | Beetletun Waypoint [&BPoAAAA=] | The Juggernaut/1 | 2438:6 | 
+trip Auric Basin
+  stop Tarir, the Forgotten City | Forgotten City Waypoint [&BMYHAAA=] | Astralaria/1 | 2571:5 2571:6 | 
+trip Tangled Depths
+  finish Astralaria/2 | 2447:1 2447:2 2447:7 2447:8 2447:12 2447:13 | Craft: Honed Axe Blade (Craft the recipe unlocked by completing The Art of Forging: Axe Blade Edition Vol. 2), The Art of Woodworking: Axe Haft Edition Vol. 2 · Get: Jungle Magics: Axe Edition Vol. 2 (Requires 400 Geodes), Old World Magics: Axe Edition Vol. 2 (Requires 100 Obsidian Shards) · Buy: Astralaria Vol. 2 · Craft, then salvage: The Device
+  stop SCAR Bivouac | SCAR Camp Waypoint [&BAAIAAA=] | Astralaria/3 | 2433:16 | 
+trip The Silverwastes
+  stop Retrospective Runaround | - - | Astralaria/3 | 2433:21 | 
+trip Gendarran Fields
+  stop Not So Secret | Broadhollow Waypoint [&BOEAAAA=] | Astralaria/3, The Predator/1 | 2433:14 2534:1 | 
+trip Fireheart Rise
+  make Astralaria/3 | 2433:8 | Craft: Obsidian Magma Container
+  stop Wupwup Chief | Apostate Waypoint [&BB0CAAA=] | The Juggernaut/1 | 2438:1 | 
+  stop Champion Flame Legion Effigy | Simurgh Waypoint [&BCUCAAA=] | Astralaria/3 | 2433:9 | Obsidian Magma Container
+  stop Vexa's Lab | Vidius Castrum Waypoint [&BBwCAAA=] | Astralaria/3 | 2433:18 | 
+trip Auric Basin
+  stop Mossheart Walk | Chak Hollow Waypoint [&BEkIAAA=] | Astralaria/3 | 2433:20 | 
+  stop Exalted Mastery Vendor | Forgotten City Waypoint [&BMYHAAA=] | Astralaria/3 | 2433:sheet-of-aurillium | 
+trip Straits of Devastation
+  stop Champion Risen Captain | Sentry Waypoint [&BPsCAAA=] | Astralaria/3 | 2433:19 | 
+trip Dry Top
+  stop Scarlet Briar | Prosperity Waypoint [&BHoHAAA=] | Astralaria/3, The Predator/1 | 2433:22 2534:2 | Salvaged Compass, Damaged Airship Compass, Ancient Orrian Compass, Elder Dragons and Star Navigation Theories Vol. III
+trip Bloodtide Coast
+  stop Admiral Taidha Covington | Laughing Gull Waypoint [&BKgBAAA=] | Astralaria/3, Quip/1 | 2433:29 2389:2 | Jar of Harpy Pheromones
+  stop Professor Portmatt's Lab | Sorrowful Waypoint [&BKQBAAA=] | The Predator/1 | 2534:16 | 
+trip Fractals of the Mists
+  make Astralaria/3 | 2433:10 | Craft: Mists Imbued Jar
+  stop Cliffside Fractal | - - | Quip/1, The Juggernaut/1 | 2389:11 2438:31 | Piece of Candy Corn (at least 5)
+  stop Captain Mai Trin Boss Fractal | - - | The Predator/1 | 2534:12 | 
+  stop Volcanic Fractal | - - | Astralaria/3, Quip/1 | 2433:11 2389:6 | Mists Imbued Jar, Jar of Harpy Pheromones
+  stop Molten Boss Fractal | - - | Astralaria/3, Quip/1 | 2433:13 2389:4 2389:5 | Jar of Harpy Pheromones
+trip Verdant Brink
+  make Astralaria/3 | 2433:2 | Craft: Aurillium Capsule
+  stop Night and the Enemy | Pact Encampment Waypoint [&BAgIAAA=] | Astralaria/3 | 2433:3 | Aurillium Capsule
+trip Divinity's Reach
+  stop Central Plaza | Palace Waypoint [&BCkDAAA=] | Astralaria/3 | 2433:25 | 
+trip Fields of Ruin
+  stop Legionnaire Crunchbone | Summit Waypoint [&BNUAAAA=] | The Predator/1 | 2534:8 | 
+trip Caledon Forest
+  stop Wychmire Swamp | Falias Thorp Waypoint [&BD4BAAA=] | The Juggernaut/1 | 2438:3 | 
+trip Metrica Province
+  stop C.L.E.A.N. Researcher Borpp | Survivor's Encampment Waypoint [&BEYAAAA=] | Astralaria/3 | 2433:4 | 
+  stop Fire Elemental | Muridian Waypoint [&BEcAAAA=] | Astralaria/3 | 2433:5 | Thaumanova Flames Siphon
+trip Iron Marches
+  stop Ironhead Lake | Dewclaw Waypoint [&BOIBAAA=] | Astralaria/3 | 2433:1 | Wyvern's Liquid Fire, Elemental Flames, Destroyer's Heat (buy), Flame Effigy Embers, Fire Imbued Heart
+trip Lornar's Pass
+  make Astralaria/3 | 2433:0 | Buy the recipe and craft: Meteorite Ingot
+  stop The Durmand Priory | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/3 | 2433:12 2433:30 | Stabilizing Gyroscope, Aetherblade Gearbox Mechanism, Steam Cogs (buy), Charr Helicopter Gearbox, Mists Enchanted Mechanism (buy), Ancient Runed Tablet, Meteorite Ingot
+trip Blazeridge Steppes
+  stop Tail of the Star God | Gastor Gullet Waypoint [&BE8DAAA=] | Astralaria/3 | 2433:26 | 
+trip Frostgorge Sound
+  finish Astralaria/3 | 2433:6 2433:31 2433:32 | Craft: Quartz Vial · Buy: Astralaria Vol. 3 · Craft, then salvage: The Apparatus
+  stop Shattered Ice Ruins | Ice Floe Waypoint [&BH4CAAA=] | Astralaria/4 | 2268:35 | Celestial Cartographer's Gear
+  stop Claw of Jormag | Watchful Waypoint [&BH0CAAA=] | Astralaria/4 | 2268:39 | 
+trip Auric Basin
+  stop Sage Salim | Forgotten City Waypoint [&BMYHAAA=] | Astralaria/4 | 2268:51 | 
+  stop Balthazar's Rest | Southwatch Waypoint [&BAIIAAA=] | Astralaria/4 | 2268:24 | Celestial Cartographer's Gear
+trip Verdant Brink
+  stop Night and the Enemy | Pact Encampment Waypoint [&BAgIAAA=] | Astralaria/4 | 2268:30 | Celestial Cartographer's Gear
+trip Divinity's Reach
+  stop Ossan Quarter | Ossan Waypoint [&BC0DAAA=] | Astralaria/4, The Juggernaut/1 | 2268:25 2438:15 | Celestial Cartographer's Gear
+trip Fireheart Rise
+  finish The Juggernaut/2 | 2241:0 2241:1 2241:2 2241:4 2241:5 2241:7 2241:10 2241:15 | Craft: Basic Mithril Hammer Requisition, The Art of Forging: Hammer Head Edition, Mithril Hammer Head Requisition, The Art of Woodworking: Hammer Haft Edition, Elder Hammer Haft Requisition, Superior Hammer Forging Tools · Get: Old World Magics: Hammer Edition · Craft, then salvage: The Colossus Experiment
+  stop Red Ooze | - - | The Juggernaut/3 | 2468:3 | Ooze Terrarium (craft), Tiny Red Ooze
+trip Straits of Devastation
+  stop Vizier's Tower | Lone Post Waypoint [&BPcCAAA=] | Astralaria/4 | 2268:22 | Celestial Cartographer's Gear
+trip Queensdale
+  stop Translucent Ooze | - - | The Juggernaut/3 | 2468:5 | Ooze Terrarium (craft), Tiny Translucent Ooze
+  stop Chromatic Ooze | - - | The Juggernaut/3 | 2468:7 | Ooze Terrarium (craft), Glob of Chromatic Ooze
+trip Instances and other places
+  stop Deranged Spirit | - - | Astralaria/4 | 2268:50 | 
+trip Metrica Province
+  stop Doctor Bleent | Desider Atum Waypoint [&BEgAAAA=] | The Juggernaut/3 | 2468:9 | Bottle of Experimental Ooze Booze (buy), Tiny Chromatic Ooze
+trip Dredgehaunt Cliffs
+  stop Champion Dredge Commissar | Sorrow's Embrace Waypoint [&BD8FAAA=] | Astralaria/4 | 2268:7 | 
+  stop Tribulation Rift Scaffolding | Sorrow's Embrace Waypoint [&BD8FAAA=] | Astralaria/4 | 2268:34 | Celestial Cartographer's Gear
+  stop Murellow | Sorrow's Embrace Waypoint [&BD8FAAA=] | The Juggernaut/3 | 2468:13 | Murrellow Stimulant Snack (buy), Tiny Chromatic Ooze
+trip Mount Maelstrom
+  make The Juggernaut/3 | 2468:16 | Craft: Mystic Chromatic Ooze
+  stop Singed Ooze | Maelstrom's Waypoint [&BM0CAAA=] | The Juggernaut/3 | 2468:17 | Mystic Chromatic Ooze
+  stop Inquest Golem Mark II | Old Sledge Site Waypoint [&BNQCAAA=] | Astralaria/4 | 2268:5 | 
+trip Bloodtide Coast
+  stop Blood Ooze | Firthside Vigil Waypoint [&BKoBAAA=] | The Juggernaut/3 | 2468:1 | Ooze Terrarium (craft), Tiny Blood Ooze
+  stop Crimson Great Jungle Wurm | Mournful Waypoint [&BK0BAAA=] | The Juggernaut/3 | 2468:23 | Mystic Chromatic Ooze
+trip Cursed Shore
+  stop Blue Ooze | - - | The Juggernaut/3 | 2468:2 | Ooze Terrarium (craft), Tiny Blue Ooze
+  stop Risen High Wizard | Arah Waypoint [&BCADAAA=] | Astralaria/4 | 2268:11 | 
+  stop Temple of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | The Juggernaut/3 | 2468:27 | Mystic Chromatic Ooze
+trip Fractals of the Mists
+  stop Molten Furnace Fractal | - - | The Juggernaut/3 | 2468:20 | Mystic Chromatic Ooze
+  stop Aquatic Ruins Fractal | - - | The Juggernaut/3 | 2468:21 | Mystic Chromatic Ooze
+  stop Thaumanova Reactor Fractal | - - | The Juggernaut/3, The Predator/1 | 2468:22 2534:13 | Mystic Chromatic Ooze
+  stop Uncategorized Fractal | - - | The Juggernaut/3 | 2468:25 | Mystic Chromatic Ooze
+trip Iron Marches
+  finish The Predator/2 | 2503:0 2503:1 2503:2 2503:4 2503:5 2503:6 2503:7 2503:8 2503:11 2503:12 2503:13 | Craft: Basic Mithril Rifle Requisition, The Art of Forging: Rifle Barrel Edition, Weighted Rifle Barrel, Balanced Rifle Stock, Superior Rifle Forging Tools · Get: Desert Magics: Rifle Edition (Requires 1000 Bandit Crests), Jungle Magics: Rifle Edition (Requires 400 Geodes), Old World Magics: Rifle Edition (Requires 100 Obsidian Shards), Stabilizing Magics: Rifle Edition (Requires 25 Stabilizing Matrices) · Buy: The Predator Vol. 2 · Craft, then salvage: The Hunter Experiment
+  stop Champion Victurus the Shattered | Viper's Run Waypoint [&BOoBAAA=] | The Predator/3 | 2280:11 | 
+trip Caledon Forest
+  stop Spekks's Laboratory | Gleaner's Cove Waypoint [&BDcBAAA=] | The Juggernaut/3 | 2468:29 | Mystic Chromatic Ooze
+  stop Warden Spy Alarin | Spiral Waypoint [&BDUBAAA=] | The Predator/3 | 2280:6 | 
+trip Fields of Ruin
+  stop Chief Otyugh | Ogre Road Waypoint [&BE8BAAA=] | The Predator/3 | 2280:8 | 
+  stop Champion Stravig the Defender | Wreckage of Bloodgorge Watch Waypoint [&BE4BAAA=] | The Predator/3 | 2280:9 | 
+trip Plains of Ashford
+  stop Kyra Sharptracker | Guardpoint Decimus Waypoint [&BJgDAAA=] | The Predator/3 | 2280:2 | 
+trip Lornar's Pass
+  make Astralaria/4 | 2268:12 | Buy the recipe and craft: Finely Tuned Watchwork Mechanism
+  stop The Durmand Priory | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/4 | 2268:2 | Ancient Charting Device, Ancient Planetarium Slide, Finely Tuned Watchwork Mechanism, Flawless Ancient Karka Husk
+  stop Windy Cave | Mistriven Waypoint [&BJkBAAA=] | Astralaria/4 | 2268:16 | 
+trip Wayfarer Foothills
+  stop Champion Svanir Shaman Chief | Vendrake's Homestead Waypoint [&BH4BAAA=] | The Predator/3 | 2280:17 | 
+trip Kessex Hills
+  stop Help Aria Venom slay Draithor the Drill | Delanian Waypoint [&BAgAAAA=] | The Predator/3 | 2280:12 | 
+  stop The Blood Witch | Ireko Tradecamp Waypoint [&BAoAAAA=] | The Predator/3 | 2280:21 | 
+trip Blazeridge Steppes
+  stop The Shatterer | Lowland Burns Waypoint [&BE4DAAA=] | Astralaria/4 | 2268:40 | 
+  stop Steeleye Span | Steeleye Waypoint [&BPoBAAA=] | Astralaria/4 | 2268:29 | Celestial Cartographer's Gear
+  stop Fina Duskmaker | Terra Carorunda Waypoint [&BAECAAA=] | The Predator/3 | 2280:0 | 
+end Astralaria/4 | 2268:4 2268:21 2268:31 2268:20 2268:37 2268:42 2268:47 | Buy the recipe and craft: Star Charter's Bag, Tyrian Constellation Almanac · Get: Human Constellation Chapter, Norn Constellation Chapter, Magic of the Elder Dragons · Craft: Power of the Ley Lines, Energy of the Mists
+end Quip/1 | 2389:10 | Get: Mystic Soup
+end Quip/2 | 2498:2 2498:3 2498:7 2498:10 2498:11 2498:12 | Craft: Balanced Pistol Frame, The Art of Forging: Pistol Barrel Edition · Get: Old World Magics: Pistol Edition (Requires 100 Obsidian Shards), Stabilizing Magics: Pistol Edition (Requires 25 Stabilizing Matrices) · Buy: Quip Vol. 2 · Craft, then salvage: Chaos Gun Experiment
+end The Juggernaut/3 | 2468:28 2468:30 | Get: Aerated Ooze · Buy: The Juggernaut Vol. 3
+end The Predator/3 | 2280:23 | Craft, then salvage: Perfected Rifle
+end Ad Infinitum/4 | 9989:forge | Mystic Forge: Ad Infinitum (Unbound, Gift of Infinity, Gift of Fortune and Gift of Ascension)

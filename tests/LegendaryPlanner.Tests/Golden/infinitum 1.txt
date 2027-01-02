@@ -1,0 +1,94 @@
+{"weapons":["Kraitkin","Twilight","Ad Infinitum"],"progress":[{"id":2522,"done":false,"bits":[1,3,4,7]},{"id":2296,"done":true},{"id":2184,"done":false,"bits":[2,3,4,9,10,13,14,15],"unlocked":true},{"id":2183,"done":false,"unlocked":true},{"id":2295,"done":false,"bits":[10],"unlocked":true,"current":0}],"ticks":["2522:0","2522:8","2296:0","2296:19","2420:8","2184:4","2184:12","2183:6","2183:13","2183:27","2557:5","2368:craft"],"off":["precursor"],"runs":40}
+summary weapons=3 stops=49/52 minimum=49 trips=30/32
+trip Straits of Devastation
+  stop Vizier's Tower | Lone Post Waypoint [&BPcCAAA=] | Twilight/1 | 2420:2 | 
+trip Lornar's Pass
+  stop Marionette's Landing | False River Waypoint [&BDEHAAA=] | Twilight/1 | 2420:5 | 
+trip Malchor's Leap
+  stop Cathedral of Zephyrs | Tempest Waypoint [&BLACAAA=] | Twilight/1 | 2420:1 | 
+  stop Bashing Bauxite Alchemicals | Versoconjouring Waypoint [&BLECAAA=] | Twilight/1 | 2420:11 | 
+trip Sparkfly Fen
+  stop Sink the Ash Horizon! | Mire Waypoint [&BLQDAAA=] | Twilight/1 | 2420:10 | 
+trip Frostgorge Sound
+  unlock Kraitkin/1
+  stop Arctic Jellyfish | - - | Kraitkin/1 | 2483:6 | 
+trip Lion's Arch
+  stop Wreckage of the Breachmaker | Claw Island Portage Waypoint [&BA8EAAA=] | Twilight/1 | 2420:4 | 
+trip Southsun Cove
+  stop Reef Rider | - - | Kraitkin/1 | 2483:0 | 
+trip Harathi Hinterlands
+  stop Modniir Ulgoth | Cloven Hoof Waypoint [&BLEAAAA=] | Twilight/1 | 2420:14 | 
+  stop Protect Fen as he makes his way into the Bonerattler Caverns | Demetra Waypoint [&BKsAAAA=] | Twilight/1 | 2420:0 | 
+trip Plains of Ashford
+  stop Shards of War | Spirit Hunter Camp Waypoint [&BJkDAAA=] | Twilight/1 | 2420:3 | 
+trip Bloodtide Coast
+  stop Admiral Taidha Covington | Laughing Gull Waypoint [&BKgBAAA=] | Twilight/1 | 2420:12 | 
+trip Instances and other places
+  stop Breeze Rider | - - | Kraitkin/1 | 2483:1 | 
+  stop Jellyfish | - - | Kraitkin/1 | 2483:5 | 
+trip Kessex Hills
+  stop Champion Toxic Alchemist | Overlake Haven Waypoint [&BBMAAAA=] | Twilight/1 | 2420:9 | 
+  stop Champion Harathi Overlord | Overlord's Waypoint [&BAQAAAA=] | Twilight/1 | 2420:13 | 
+trip Dry Top
+  stop Dune Soarer | Restoration Refuge Waypoint [&BIgHAAA=] | Kraitkin/1 | 2483:2 | 
+trip Fractals of the Mists
+  finish Ad Infinitum/1 | -5:0 -5:1 -1020:level -1027:level | Train: Follows Advice (Fractal Attunement mastery, level 1), Agony Channeler (Fractal Attunement mastery, level 2) · Reach: personal fractal level 20, personal fractal level 27
+  finish Ad Infinitum/2 | -1036:level | Reach: personal fractal level 36
+  finish Ad Infinitum/3 | -1046:level | Reach: personal fractal level 46
+  stop Thaumanova Reactor Fractal | - - | Twilight/1 | 2420:6 | 
+  stop Kelvei, the Legendary Observer | - - | Ad Infinitum/4 | 2295:12 | 
+  stop BUY-2046 PFR | - - | Ad Infinitum/4 | 2295:0 | 
+  stop BUY-4373 | - - | Ad Infinitum/4 | 2295:1 | 
+trip Fractals of the Mists
+  make Ad Infinitum/4 | -1090:level 2295:ball | Reach: personal fractal level 90 · Salvage: the Fractal Capacitor (Infused)
+  make Ad Infinitum/4 | 2295:infusion | Craft or buy: +10 Agony Infusion (Artificer 100)
+  make Ad Infinitum/4 | 2295:metal | Craft: Gift of Metal (Weaponsmith 400)
+  stop Captain Mai Trin Boss Fractal | - - | Twilight/1, Ad Infinitum/4 | 2420:7 2295:4 2295:5 2295:9 | Fractal Journal, 3 Balls of Dark Energy
+  stop Underground Facility Fractal | - - | Ad Infinitum/4 | 2295:2 | 
+  stop Aetherblade Fractal | - - | Ad Infinitum/4 | 2295:3 | 
+  stop Cliffside Fractal | - - | Ad Infinitum/4 | 2295:8 2295:mallet | +10 Agony Infusion
+  stop Molten Furnace Fractal | - - | Ad Infinitum/4 | 2295:11 | Gift of Metal
+trip Dredgehaunt Cliffs
+  finish Twilight/2 | 2184:0 2184:1 2184:5 2184:6 2184:7 2184:8 2184:11 | Craft: Basic Mithril Nightsword Requisition, The Art of Forging: Nightsword Blade Edition, Mithril Nightsword Hilt Requisition, Balanced Nightsword Hilt, Superior Nightsword Forging Tools · Get: Desert Magics: Nightsword Edition (Requires 1000 Bandit Crests), Ancient Water Magics: Nightsword Edition (Requires 100 Karka Shells)
+  make Twilight/3 | 2183:0 | Craft: Gloominator
+  stop Forsaken Halls | Nottowr Fault Waypoint [&BGACAAA=] | Twilight/3 | 2183:7 | Gloominator
+  stop Tribulation Caverns | Sorrow's Embrace Waypoint [&BD8FAAA=] | Twilight/3 | 2183:26 | Gloominator
+trip Fireheart Rise
+  stop Red Ooze | - - | Twilight/3 | 2183:12 | Gloominator
+  stop Vexa's Lab | Vidius Castrum Waypoint [&BBwCAAA=] | Twilight/3 | 2183:22 | Gloominator
+trip Caledon Forest
+  stop Tears of Itlaocol | Falias Thorp Waypoint [&BD4BAAA=] | Twilight/3 | 2183:10 | Gloominator
+  stop Twilight Arbor | Twilight Arbor Waypoint [&BEEFAAA=] | Ad Infinitum/4 | 2295:egg | 
+  stop The Verdence | Wardenhurst Waypoint [&BEIBAAA=] | Twilight/3 | 2183:9 | Gloominator
+trip Diessa Plateau
+  stop Flame Legion Battles | Bloodcliff Waypoint [&BMQDAAA=] | Twilight/3 | 2183:17 | Gloominator
+trip Queensdale
+  stop Shadow Behemoth | Swamplost Haven Waypoint [&BPcAAAA=] | Twilight/3 | 2183:21 | Gloominator
+trip Timberline Falls
+  stop Barracuda | Okarinoo Waypoint [&BEYCAAA=] | Twilight/3 | 2183:14 | Gloominator
+trip Blazeridge Steppes
+  stop Behem Gauntlet | Behem Waypoint [&BP0BAAA=] | Twilight/3 | 2183:5 | Gloominator
+trip The Silverwastes
+  stop Mordrem Vinewrath | Drydock Grotto Waypoint [&BLoHAAA=] | Twilight/3 | 2183:15 | Gloominator
+  stop The Breach | Hidden Depths Waypoint [&BKwHAAA=] | Twilight/3 | 2183:19 2183:23 2183:24 2183:25 | Gloominator
+trip Dry Top
+  stop Town of Prosperity | Prosperity Waypoint [&BHoHAAA=] | Twilight/3 | 2183:18 | Gloominator
+trip Fractals of the Mists
+  stop Solid Ocean Fractal | - - | Kraitkin/1, Twilight/3 | 2483:4 2183:4 | Gloominator
+  stop Aquatic Ruins Fractal | - - | Twilight/3 | 2183:1 | Gloominator
+  stop Swampland Fractal | - - | Twilight/3, Ad Infinitum/4 | 2183:2 2295:6 | Gloominator, Jungle Wurm Egg
+  stop Snowblind Fractal | - - | Twilight/3 | 2183:3 | Gloominator
+trip Gendarran Fields
+  stop Provernic Crypt | Provern Shore Waypoint [&BOQAAAA=] | Twilight/3 | 2183:16 | Gloominator
+trip Metrica Province
+  stop Thaumanova Reactor | Muridian Waypoint [&BEcAAAA=] | Ad Infinitum/4 | 2295:7 | Archdiviner's Mallet
+trip Cursed Shore
+  stop Temple of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | Twilight/3 | 2183:11 | Gloominator
+trip Kessex Hills
+  stop Cereboth Canyon | Cereboth Waypoint [&BBIAAAA=] | Twilight/3 | 2183:20 | Gloominator
+trip Instances and other places
+  stop Obsidian Sanctum | - - | Twilight/3 | 2183:8 | Gloominator
+end Kraitkin/1 | 2483:3 | Get: Wind Rider Tentacle
+end Kraitkin/2 | 2522:2 2522:5 2522:6 | Get: Desert Magics: Trident Edition, Ancient Water Magics: Trident Edition, Stabilizing Magics: Trident Edition
+end Twilight/3 | 2183:28 2183:29 | Craft: Twilight Vol. 3 · Craft, then salvage: Perfected Nightsword
+end Ad Infinitum/4 | 9989:forge | Mystic Forge: Ad Infinitum (Unbound, Gift of Infinity, Gift of Fortune and Gift of Ascension)

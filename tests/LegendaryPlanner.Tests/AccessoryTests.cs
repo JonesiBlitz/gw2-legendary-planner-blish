@@ -8,8 +8,8 @@ namespace LegendaryPlanner.Tests {
 
     /// <summary>The accessories: what the account shows, what the player switches off, and the routes.</summary>
     public class AccessoryTests {
-        private const int SkyscaleTrack = 21, GlidingTrack = 8, AncientMagicsTrack = 13;
-        private static readonly Accessory Vision = TestData.Accessory("Vision"), Aurora = TestData.Accessory("Aurora");
+        private const int SkyscaleTrack = 21, GlidingTrack = 8, AncientMagicsTrack = 13, FractalTrack = 5;
+        private static readonly Accessory Vision = TestData.Accessory("Vision"), Aurora = TestData.Accessory("Aurora"), Infinitum = TestData.Accessory("Ad Infinitum");
         private static readonly AchievementProgress Skyscale = Done(4745);
 
         private static AchievementProgress Done(int id) => new() { Id = id, Done = true };
@@ -95,6 +95,45 @@ namespace LegendaryPlanner.Tests {
             Assert.True(Trip("3522:gifts") <= Trip("3547:1")); // not sold any more once the last map collection is done
         }
 
+        // ── Ad Infinitum ─────────────────────────────────────────────────────
+
+        [Theory]
+        [InlineData(0, GroupState.InRoute)] // Follows Advice only
+        [InlineData(1, GroupState.Done)]
+        public void AgonyChannelerIsTheSecondLevelOfItsMastery(int level, GroupState expected) =>
+            Assert.Equal(expected, State(With(new[] { AchievementProgress.OfMastery(FractalTrack, level) }), "mastery"));
+
+        [Theory]
+        [InlineData(0, 5)] [InlineData(19, 5)] [InlineData(20, 4)] [InlineData(50, 1)] [InlineData(89, 1)] [InlineData(90, 0)] [InlineData(100, 0)]
+        public void TheFractalLevelsReachedAreDone(int level, int left) {
+            var progress = With(AchievementProgress.OfFractalLevel(level));
+            Assert.Equal(left, progress.StatusOf(Infinitum).Groups.Single(g => g.Group.Id == "level").Left);
+            Assert.Equal(left == 0 ? GroupState.Done : GroupState.InRoute, State(progress, "level"));
+        }
+
+        [Fact]
+        public void EachBackpackIsCraftedShownAndOnlyThenSalvaged() {
+            var plan = Planner.Shortest(Input(With(), Infinitum), TestData.Route, 50);
+            int Stop(string key) => plan.Trips.FindIndex(t => t.Stops.Any(s => s.Steps.Any(x => x.Key == key)));
+            int Before(string key) => plan.Trips.FindIndex(t => t.Finish.Concat(t.Make).Any(p => p.Steps.Any(x => x.Key == key)));
+            foreach (int id in new[] { 2557, 2368 }) {
+                Assert.InRange(Before($"{id}:craft"), 0, Stop($"{id}:kelvei"));
+                Assert.True(Before($"{id}:salvage") > Stop($"{id}:kelvei"), $"{id}");
+                Assert.InRange(Before($"{id}:salvage"), 0, Stop($"{id}:10"));
+            }
+            Assert.InRange(Before("2295:craft"), 0, Stop("2295:12"));
+            Assert.DoesNotContain(Left(With(), Infinitum), s => s.Verb == "Salvage" && s.Name.Contains("Unbound"));
+        }
+
+        [Fact]
+        public void AnOpenCollectionMeansTheBackpackBeforeItWasMade() {
+            var progress = With(new[] { Done(2351), new AchievementProgress { Id = 2557, Unlocked = true } });
+            Assert.DoesNotContain(Left(progress, Infinitum), s => s.Key is "2557:craft" or "2557:kelvei");
+            Assert.Contains(Left(progress, Infinitum), s => s.Key == "2368:craft");
+            // The last collection starts with its book, so with that the precursor is behind you.
+            Assert.Equal(GroupState.Done, State(With(null, new[] { "2295:12" }), "precursor"));
+        }
+
         // ── Each of them ─────────────────────────────────────────────────────
 
         [Theory, MemberData(nameof(Names))]
@@ -130,18 +169,18 @@ namespace LegendaryPlanner.Tests {
             var groups = accessory.Groups.Select(g => g.Id).ToList();
             Assert.All(steps.Where(s => s.Groups != null).SelectMany(s => s.Groups), g => Assert.Contains(g, groups));
             Assert.All(accessory.Groups.SelectMany(g => g.Steps).Concat(accessory.Counted.Select(c => c.Step)).Concat(accessory.Gates.Where(g => g.Steps != null).SelectMany(g => g.Steps)), k => Assert.Contains(k, known));
-            Assert.All(new[] { accessory.Text.Intro, accessory.Text.Counted, accessory.Text.Second, accessory.Text.Materials }, t => Assert.False(string.IsNullOrEmpty(t)));
+            Assert.All(new[] { accessory.Text.Intro, accessory.Text.Second, accessory.Text.Materials }, t => Assert.False(string.IsNullOrEmpty(t)));
+            Assert.Equal(accessory.Counted.Count == 0, string.IsNullOrEmpty(accessory.Text.Counted));
             Assert.True(accessory.Text.SecondText != null || accessory.Route.Collections.Any(c => c.Any != null));
             Assert.NotEqual(0, accessory.Made);
         }
 
         [Theory, MemberData(nameof(Names))]
-        public void TheInsightsComeLastAndThenTheMysticForge(string name) {
+        public void TheStagesComeInOrderAndThenTheMysticForge(string name) {
             var plan = Planner.Shortest(Input(With(), TestData.Accessory(name)), TestData.Route, 50);
             Assert.Empty(plan.Trips.SelectMany(t => t.Unlock)); // Hobbs unlocks nothing for it
             var order = plan.Trips.SelectMany(t => t.Stops).SelectMany(s => s.Steps).ToList();
-            int insight = order.FindIndex(s => s.Stage.Part == 2), last = order.FindLastIndex(s => s.Stage.Part == 1);
-            Assert.True(last < insight);
+            Assert.Equal(order.OrderBy(s => s.Stage.Part).Select(s => s.Key), order.Select(s => s.Key));
             Assert.Equal(name, Assert.Single(plan.AtTheEnd).Steps.Single().Name);
         }
 
@@ -157,8 +196,8 @@ namespace LegendaryPlanner.Tests {
         [InlineData(1)] [InlineData(2)] [InlineData(3)] [InlineData(4)] [InlineData(5)] [InlineData(6)] [InlineData(7)] [InlineData(8)] [InlineData(9)]
         public void RoutesKeepTheRulesWhateverIsDoneOrSwitchedOff(int seed) {
             var random = new Random(seed);
-            // Vision, Aurora, both, and so on.
-            var chosen = TestData.Route.Accessories.Where((_, i) => seed % 3 != i).ToList();
+            // All but one of them, or all.
+            var chosen = TestData.Route.Accessories.Where((_, i) => seed % 4 != i).ToList();
             var weapons = TestData.Route.Weapons.Where(w => chosen.Any(a => a.Route == w) || (!w.IsAccessory && random.NextDouble() < 0.1)).ToList();
             var names = weapons.Select(w => w.Name).ToList();
             var ticks = weapons.SelectMany(w => w.Collections).SelectMany(c => c.Steps).Where(_ => random.NextDouble() < seed * 0.08).Select(s => s.Key).ToList();

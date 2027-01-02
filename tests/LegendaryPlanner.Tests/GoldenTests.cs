@@ -48,7 +48,7 @@ namespace LegendaryPlanner.Tests {
         [Fact]
         public void TheAccessoryTabsSayWhatTheWebsiteSays() {
             var cases = JsonConvert.DeserializeObject<List<CardCase>>(File.ReadAllText(Path.Combine(TestData.Folder, "Golden", "accessory-cards.json")));
-            Assert.Equal(new[] { "Vision", "Aurora" }, cases.Select(c => c.Accessory).Distinct());
+            Assert.Equal(new[] { "Vision", "Aurora", "Ad Infinitum" }, cases.Select(c => c.Accessory).Distinct());
             Assert.True(cases.Count >= 100);
             var states = new Dictionary<GroupState, string> { [GroupState.Done] = "done", [GroupState.InRoute] = "on", [GroupState.LeftOut] = "off" };
             foreach (var c in cases) {

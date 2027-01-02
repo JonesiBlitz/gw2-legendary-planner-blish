@@ -4,10 +4,10 @@ using Newtonsoft.Json;
 
 namespace LegendaryPlanner.Core {
 
-    // The legendary accessories, Vision and Aurora. Their routes are planned like a weapon's, but
-    // they have many prerequisites a player may have already: the Season 4 skyscale, Rift Repair,
-    // the Wayfarer's Henge… Each is a group of steps that leaves the route when the account shows
-    // it is done, or when the player switches it off.
+    // The legendary accessories Vision and Aurora, and the backpack Ad Infinitum. Their routes are
+    // planned like a weapon's, but they have many prerequisites a player may have already: the
+    // Season 4 skyscale, Rift Repair, a personal fractal level… Each is a group of steps that leaves
+    // the route when the account shows it is done, or when the player switches it off.
 
     public sealed class AccessoryGroup {
         /// <summary>Different for every group, also between accessories.</summary>
@@ -22,7 +22,10 @@ namespace LegendaryPlanner.Core {
         public string Without { get; set; }
 
         /// <summary>Only the account's masteries can say whether it is done.</summary>
-        [JsonIgnore] public bool IsMastery => Done?[0] == '-';
+        [JsonIgnore] public bool IsMastery => DoneId < 0 && !IsFractalLevel;
+        /// <summary>Only the account's personal fractal level can.</summary>
+        [JsonIgnore] public bool IsFractalLevel => DoneId < AchievementProgress.FractalLevels;
+        private int DoneId => Done == null ? 0 : int.Parse(Done.Split(':')[0]);
     }
 
     /// <summary>A "… Mastery" achievement: any achievements of its episode count, so the route can't say which.</summary>
@@ -54,7 +57,7 @@ namespace LegendaryPlanner.Core {
     /// <summary>What its tab says around the lists.</summary>
     public sealed class AccessoryText {
         public string Intro { get; set; }
-        /// <summary>The heading above the episodes' achievements.</summary>
+        /// <summary>The heading above the episodes' achievements, if it has any.</summary>
         public string Counted { get; set; }
         /// <summary>The second stage's name, and what to do in it. Null where that depends on how far the player is.</summary>
         public string Second { get; set; }

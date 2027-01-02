@@ -1,0 +1,84 @@
+{"weapons":["Meteorlogicus","The Minstrel","Ad Infinitum"],"progress":[{"id":2441,"done":false,"bits":[0,1,2,5,8,10,11,13]},{"id":2391,"done":true},{"id":2449,"done":false,"bits":[2,3,4,6,12,15,16,17,21,25,27]},{"id":2313,"done":false,"bits":[1,7,8,9,11,13],"unlocked":true},{"id":2213,"done":false,"bits":[1,6,7,8],"unlocked":true},{"id":2242,"done":false,"bits":[4,6,8,15,17,23,26,29,30,32]},{"id":2557,"done":false,"bits":[1,3,4,5,8,10],"unlocked":false,"current":1},{"id":2368,"done":true},{"id":2295,"done":true},{"id":-5,"done":false,"bits":[0,1,2,3,4]},{"id":-1020,"done":true},{"id":-1027,"done":true},{"id":-1036,"done":true},{"id":-1046,"done":true},{"id":-1090,"done":true}],"ticks":["2441:5","2441:13","2449:0","2449:13","2313:7","2313:swift-egg","2313:egg-of-darkness","2242:24","2242:25","2242:26","2242:31","2351:0","2351:7","2351:9","2351:moss","2557:6","2557:8","2557:9","2368:0","2368:3","2295:5","2295:8","2295:9","2295:egg"],"off":[],"runs":40}
+summary weapons=3 stops=48/49 minimum=47 trips=30/40
+trip Southsun Cove
+  stop Legendary Karka Queen | Camp Karka Waypoint [&BNcGAAA=] | The Minstrel/1 | 2313:5 | 
+  stop Pearl Islet | Pearl Islet Waypoint [&BNUGAAA=] | Meteorlogicus/1 | 2441:7 | 
+trip Queensdale
+  stop Lady in White | Garrison Waypoint [&BPEAAAA=] | Meteorlogicus/1 | 2441:4 | 
+trip The Silverwastes
+  stop Skritt Burglar | - - | The Minstrel/1 | 2313:2 | 
+trip Wayfarer Foothills
+  stop Ice Elemental | Crossroads Haven Waypoint [&BHkBAAA=] | Meteorlogicus/1 | 2441:12 | 
+  stop Alpine Skelk | Horncall Waypoint [&BHQBAAA=] | The Minstrel/1 | 2313:6 | 
+  stop Champion Svanir Shaman Chief | Vendrake's Homestead Waypoint [&BH4BAAA=] | Meteorlogicus/1 | 2441:9 | 
+trip Mount Maelstrom
+  stop Hidden Garden | Crucible of Eternity Waypoint [&BEIFAAA=] | Meteorlogicus/1 | 2441:3 | 
+  stop Keeper of Winds | Irwin Isle Waypoint [&BNICAAA=] | The Minstrel/1 | 2313:egg-of-winds | 
+trip Blazeridge Steppes
+  stop Chicken | Expanse Waypoint [&BP4BAAA=] | The Minstrel/1 | 2313:4 | 
+trip Iron Marches
+  stop Chaos Crystal Cavern | Old Piken Ruins Waypoint [&BOQBAAA=] | Meteorlogicus/1 | 2441:6 | 
+trip Malchor's Leap
+  stop Risen Chicken | Doric's Waypoint [&BKcCAAA=] | The Minstrel/1 | 2313:0 | 
+trip Plains of Ashford
+  stop Drottot Lashtail | Greysteel Armory Waypoint [&BIEBAAA=] | The Minstrel/1 | 2313:10 | 
+trip Fractals of the Mists
+  stop Urban Battleground Fractal | - - | The Minstrel/1 | 2313:3 | 
+trip Wayfarer Foothills
+  finish The Minstrel/1 | 2313:12 2313:14 | Craft: Swiftly Scrambled Eggs, Egg in a Cloud
+  finish The Minstrel/2 | 2213:0 2213:2 2213:3 2213:4 2213:5 2213:9 2213:10 2213:11 | Craft: Basic Elder Focus Requisition, Polished Focus Core, The Art of Woodworking: Focus Casing Edition, Balanced Focus Casing · Get: Desert Magics: Focus Edition (Requires 1000 Bandit Crests), Stabilizing Magics: Focus Edition (Requires 25 Stabilizing Matrices) · Buy: The Minstrel Vol. 2 · Craft, then salvage: The Bard Experiment
+  stop Burrisson the Blue | Zelechor Hot Springs Waypoint [&BHcBAAA=] | The Minstrel/3 | 2242:27 | 
+trip Dry Top
+  stop Song of the Zephyrites | - - | The Minstrel/3 | 2242:28 | 
+trip Frostgorge Sound
+  stop Shattered Ice Ruins | Ice Floe Waypoint [&BH4CAAA=] | The Minstrel/3 | 2242:7 | 
+trip Gendarran Fields
+  stop Wiley Pirate | Almuten Waypoint [&BJQBAAA=] | The Minstrel/3 | 2242:19 | 
+  stop Jackdaw Pirate | Brigantine Waypoint [&BM0DAAA=] | The Minstrel/3 | 2242:18 | 
+trip Mount Maelstrom
+  stop Dierdre's Steps | Crucible of Eternity Waypoint [&BEIFAAA=] | The Minstrel/3 | 2242:1 2242:2 | Cantle of Sky, Cantle of Sun
+trip Divinity's Reach
+  stop Serra Birdsong | Kormir Waypoint [&BCUDAAA=] | The Minstrel/3 | 2242:16 | 
+trip Cursed Shore
+  stop Maklain the Minstrel | Meddler's Waypoint [&BB4DAAA=] | The Minstrel/3 | 2242:9 | 
+  stop Buried Archives | Shipwreck Rock Waypoint [&BOQGAAA=] | The Minstrel/3 | 2242:3 | 
+  stop Cathedral of Verdance | Verdance Waypoint [&BBsDAAA=] | Meteorlogicus/1 | 2441:14 | 
+  stop Risen High Wizard | Arah Waypoint [&BCADAAA=] | The Minstrel/3 | 2242:11 | Learn the Minstrel's Song
+trip Caledon Forest
+  stop Ruins of the Unseen | Caledon Haven Waypoint [&BDwBAAA=] | The Minstrel/3 | 2242:13 | Learn the Minstrel's Song
+  stop Soggorsort | Hamlet of Annwen Waypoint [&BD8BAAA=] | The Minstrel/3 | 2242:0 | 
+  stop Locate and kill the transformed krait witch | Sperrins Waypoint [&BDkBAAA=] | Meteorlogicus/3 | 2449:22 | 
+  stop Morgan's Spiral | Spiral Waypoint [&BDUBAAA=] | The Minstrel/3 | 2242:14 | The Minstrel's Song, Marriner's Horn (buy), Musical Harp (buy), Musical Lute (buy), Musical Verdarach (buy), Unbreakable Choir Bell, Learn the Minstrel's Song
+trip Diessa Plateau
+  stop Put on a cow disguise and demonstrate techniques to the cows | Charradis Estate Waypoint [&BGABAAA=] | Meteorlogicus/3 | 2449:14 | 
+  stop Disguise yourself as a Flame Legion soldier and attack the Separatist camp | Nageling Waypoint [&BN0AAAA=] | Meteorlogicus/3 | 2449:20 | 
+  stop Anya Fairmind | Nolan Waypoint [&BN4AAAA=] | The Minstrel/3 | 2242:22 | 
+trip Timberline Falls
+  stop Champion Frainn | Ogduk Waypoint [&BE0CAAA=] | Meteorlogicus/3 | 2449:11 | 
+  stop Coddler's Cove | Okarinoo Waypoint [&BEYCAAA=] | The Minstrel/3 | 2242:21 | 
+trip Cursed Shore
+  stop Temple of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | Meteorlogicus/3 | 2449:24 | 
+  stop Cathedral of Verdance | Verdance Waypoint [&BBsDAAA=] | Meteorlogicus/3 | 2449:7 | 
+trip Malchor's Leap
+  stop Cathedral of Zephyrs | Tempest Waypoint [&BLACAAA=] | Meteorlogicus/3, The Minstrel/3 | 2449:23 2242:5 | 
+trip Dredgehaunt Cliffs
+  stop Forsaken Halls | Nottowr Fault Waypoint [&BGACAAA=] | Meteorlogicus/3 | 2449:10 | 
+trip Fractals of the Mists
+  stop Volcanic Fractal | - - | Meteorlogicus/3 | 2449:8 | 
+  stop Cliffside Fractal | - - | Meteorlogicus/3 | 2449:9 | 
+  stop Captain Mai Trin Boss Fractal | - - | The Minstrel/3 | 2242:10 | The Minstrel's Song, Learn the Minstrel's Song
+trip Sparkfly Fen
+  stop Hexfoundry Unhinged | Darkweather Waypoint [&BM0BAAA=] | Meteorlogicus/3 | 2449:19 | 
+trip Rata Sum
+  stop Intrusion Incarceration | - - | Meteorlogicus/3 | 2449:1 | 
+trip Iron Marches
+  stop Defeat Bria to rescue the captured cubs | Hellion Waypoint [&BOYBAAA=] | Meteorlogicus/3 | 2449:18 | 
+trip Bloodtide Coast
+  stop Captain Penzan | Remanda Waypoint [&BKcBAAA=] | The Minstrel/3 | 2242:20 | 
+  stop Professor Portmatt's Lab | Sorrowful Waypoint [&BKQBAAA=] | Meteorlogicus/3 | 2449:5 | 
+trip Blazeridge Steppes
+  stop Rescue Wark from the infatuated harpy matriarch | Brokentooth Maw Waypoint [&BAICAAA=] | Meteorlogicus/3 | 2449:26 | 
+trip Plains of Ashford
+  stop Human's Lament | Watchcrag Tower Waypoint [&BIgBAAA=] | The Minstrel/3 | 2242:12 | Learn the Minstrel's Song
+end Meteorlogicus/3 | 2449:28 | Craft, then salvage: Perfected Scepter
+end Ad Infinitum/4 | 9989:forge | Mystic Forge: Ad Infinitum (Unbound, Gift of Infinity, Gift of Fortune and Gift of Ascension)

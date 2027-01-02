@@ -114,12 +114,13 @@ namespace LegendaryPlanner {
             try {
                 var achievements = await api.Gw2ApiClient.V2.Account.Achievements.GetAsync();
                 var masteries = await ReadMasteries();
+                int? fractalLevel = await ReadFractalLevel();
                 var entries = achievements.Select(a => new AchievementProgress { Id = a.Id, Done = a.Done, Bits = a.Bits?.ToList(), Unlocked = a.Unlocked == true, Current = a.Current }).ToList();
                 OnUiThread(() => {
                     _reading = false;
                     if (!_useProgress.Value) return; // switched off meanwhile
                     // Later automatic reads don't reshuffle a route you are in the middle of.
-                    _session.SetProgress(entries, asked || !_readOnce, masteries);
+                    _session.SetProgress(entries, asked || !_readOnce, masteries, fractalLevel);
                     _readOnce = true;
                 });
             } catch (Exception e) {
@@ -138,6 +139,15 @@ namespace LegendaryPlanner {
                 return masteries.Select(m => AchievementProgress.OfMastery(m.Id, m.Level)).ToList();
             } catch (Exception e) {
                 Logger.Warn(e, "Couldn't read account masteries.");
+                return null;
+            }
+        }
+
+        private async Task<int?> ReadFractalLevel() {
+            try {
+                return (await ModuleParameters.Gw2ApiManager.Gw2ApiClient.V2.Account.GetAsync()).FractalLevel;
+            } catch (Exception e) {
+                Logger.Warn(e, "Couldn't read the personal fractal level.");
                 return null;
             }
         }

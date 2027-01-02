@@ -1,0 +1,87 @@
+{"weapons":["Ad Infinitum"],"progress":[],"ticks":[],"off":[],"runs":60}
+summary weapons=1 stops=48/48 minimum=25 trips=15/11
+trip Fractals of the Mists
+  stop Kelvei, the Legendary Observer | - - | Ad Infinitum/1 | 2351:kelvei | 
+  stop BUY-2046 PFR | - - | Ad Infinitum/1 | 2351:0 | 
+  stop Aquatic Ruins Fractal | - - | Ad Infinitum/1 | 2351:3 | 
+  stop Urban Battleground Fractal | - - | Ad Infinitum/1 | 2351:5 | Fractal Journal
+trip Wayfarer Foothills
+  stop Champion Svanir Shaman Chief | Vendrake's Homestead Waypoint [&BH4BAAA=] | Ad Infinitum/1 | 2351:core | 
+trip Fractals of the Mists
+  make Ad Infinitum/1 | -5:0 | Train: Follows Advice (Fractal Attunement mastery, level 1)
+  make Ad Infinitum/1 | 2351:infusion | Craft or buy: +4 Agony Infusion (Artificer 100)
+  make Ad Infinitum/1 | -1020:level | Reach: personal fractal level 20
+  make Ad Infinitum/1 | 2351:balls | Salvage: 2 Balls of Dark Energy
+  stop BUY-4373 | - - | Ad Infinitum/1 | 2351:1 2351:8 | 
+  stop Swampland Fractal | - - | Ad Infinitum/1 | 2351:2 2351:9 2351:moss | +4 Agony Infusion
+  stop Solid Ocean Fractal | - - | Ad Infinitum/1 | 2351:4 | 
+  stop Captain Mai Trin Boss Fractal | - - | Ad Infinitum/1 | 2351:10 | Ball of Dark Energy
+  stop Volcanic Fractal | - - | Ad Infinitum/1 | 2351:6 | Gigantic Ice Elemental Core
+trip Metrica Province
+  stop The Opticalium | Jeztar Falls Waypoint [&BEEAAAA=] | Ad Infinitum/1 | 2351:7 | Clump of Swamp Moss
+trip Fractals of the Mists
+  finish Ad Infinitum/1 | -5:1 -1027:level | Train: Agony Channeler (Fractal Attunement mastery, level 2) · Reach: personal fractal level 27
+  make Ad Infinitum/2 | 2557:craft | Craft: Finite Result (any armor or weapon discipline, level 500)
+  stop Kelvei, the Legendary Observer | - - | Ad Infinitum/2 | 2557:kelvei | 
+  stop BUY-2046 PFR | - - | Ad Infinitum/2 | 2557:0 | 
+  stop BUY-4373 | - - | Ad Infinitum/2 | 2557:1 2557:gifts | 
+  stop Snowblind Fractal | - - | Ad Infinitum/2 | 2557:3 2557:core | 
+  stop Thaumanova Reactor Fractal | - - | Ad Infinitum/2 | 2557:4 | 
+  stop Molten Boss Fractal | - - | Ad Infinitum/2 | 2557:5 | Fractal Journal
+trip The Silverwastes
+  stop Mordrem Vinewrath | Drydock Grotto Waypoint [&BLoHAAA=] | Ad Infinitum/2 | 2557:tendril | 
+  stop The Breach | Hidden Depths Waypoint [&BKwHAAA=] | Ad Infinitum/2 | 2557:7 | Ice Elemental Core
+trip Fractals of the Mists
+  make Ad Infinitum/2 | -1036:level | Reach: personal fractal level 36
+  make Ad Infinitum/2 | 2557:infusion | Craft or buy: +6 Agony Infusion (Artificer 100)
+  make Ad Infinitum/2 | 2557:salvage | Salvage: the Finite Result
+  stop Uncategorized Fractal | - - | Ad Infinitum/2 | 2557:2 | 
+  stop Molten Furnace Fractal | - - | Ad Infinitum/2 | 2557:9 | +6 Agony Infusion
+  stop Captain Mai Trin Boss Fractal | - - | Ad Infinitum/2 | 2557:10 | 2 Balls of Dark Energy
+  stop Solid Ocean Fractal | - - | Ad Infinitum/2 | 2557:6 | Vinewrath Tendril
+trip Fractals of the Mists
+  finish Ad Infinitum/2 | 2557:ascended 2557:8 | Mystic Forge: Prototype Fractal Capacitor (Ascended), Beta Fractal Capacitor (Infused)
+  make Ad Infinitum/3 | 2368:craft | Craft: Upper Bound (any armor or weapon discipline, level 500)
+  stop Kelvei, the Legendary Observer | - - | Ad Infinitum/3 | 2368:kelvei | 
+  stop BUY-2046 PFR | - - | Ad Infinitum/3 | 2368:0 | 
+  stop BUY-4373 | - - | Ad Infinitum/3 | 2368:1 2368:gifts | 
+  stop Molten Boss Fractal | - - | Ad Infinitum/3 | 2368:4 | 
+  stop Thaumanova Reactor Fractal | - - | Ad Infinitum/3 | 2368:5 | Fractal Journal
+  stop Underground Facility Fractal | - - | Ad Infinitum/3 | 2368:key | 
+trip Fireheart Rise
+  stop Vexa's Lab | Vidius Castrum Waypoint [&BBwCAAA=] | Ad Infinitum/3 | 2368:reader | 
+trip Dredgehaunt Cliffs
+  stop Rabsovich's Locker | Dociu Waypoint [&BFgCAAA=] | Ad Infinitum/3 | 2368:7 | Rabsovich's Locker Key
+trip Fractals of the Mists
+  make Ad Infinitum/3 | -1046:level | Reach: personal fractal level 46
+  make Ad Infinitum/3 | 2368:infusion | Craft or buy: +8 Agony Infusion (Artificer 100)
+  make Ad Infinitum/3 | 2368:salvage | Salvage: the Upper Bound
+  stop Volcanic Fractal | - - | Ad Infinitum/3 | 2368:2 | 
+  stop Cliffside Fractal | - - | Ad Infinitum/3 | 2368:3 | 
+  stop Snowblind Fractal | - - | Ad Infinitum/3 | 2368:9 | +8 Agony Infusion
+  stop Captain Mai Trin Boss Fractal | - - | Ad Infinitum/3 | 2368:10 | 3 Balls of Dark Energy
+  stop Uncategorized Fractal | - - | Ad Infinitum/3 | 2368:6 | Vexa's Golem Diagnostic Reader
+trip Fractals of the Mists
+  finish Ad Infinitum/3 | 2368:8 | Mystic Forge: Fractal Capacitor (Infused)
+  make Ad Infinitum/4 | 2295:craft | Craft: Unbound (any armor or weapon discipline, level 500)
+  stop Kelvei, the Legendary Observer | - - | Ad Infinitum/4 | 2295:12 | 
+  stop BUY-2046 PFR | - - | Ad Infinitum/4 | 2295:0 | 
+  stop BUY-4373 | - - | Ad Infinitum/4 | 2295:1 | 
+trip Caledon Forest
+  stop Twilight Arbor | Twilight Arbor Waypoint [&BEEFAAA=] | Ad Infinitum/4 | 2295:egg | 
+trip Fractals of the Mists
+  make Ad Infinitum/4 | -1090:level | Reach: personal fractal level 90
+  make Ad Infinitum/4 | 2295:ball | Salvage: the Fractal Capacitor (Infused)
+  make Ad Infinitum/4 | 2295:infusion | Craft or buy: +10 Agony Infusion (Artificer 100)
+  make Ad Infinitum/4 | 2295:wood | Craft: Gift of Wood (Huntsman 400)
+  make Ad Infinitum/4 | 2295:metal | Craft: Gift of Metal (Weaponsmith 400)
+  stop Underground Facility Fractal | - - | Ad Infinitum/4 | 2295:2 | 
+  stop Aetherblade Fractal | - - | Ad Infinitum/4 | 2295:3 | 
+  stop Captain Mai Trin Boss Fractal | - - | Ad Infinitum/4 | 2295:4 2295:5 2295:9 | Fractal Journal, 3 Balls of Dark Energy
+  stop Cliffside Fractal | - - | Ad Infinitum/4 | 2295:8 2295:mallet | +10 Agony Infusion
+  stop Urban Battleground Fractal | - - | Ad Infinitum/4 | 2295:10 | Gift of Wood
+  stop Molten Furnace Fractal | - - | Ad Infinitum/4 | 2295:11 | Gift of Metal
+  stop Swampland Fractal | - - | Ad Infinitum/4 | 2295:6 | Jungle Wurm Egg
+trip Metrica Province
+  stop Thaumanova Reactor | Muridian Waypoint [&BEcAAAA=] | Ad Infinitum/4 | 2295:7 | Archdiviner's Mallet
+end Ad Infinitum/4 | 9989:forge | Mystic Forge: Ad Infinitum (Unbound, Gift of Infinity, Gift of Fortune and Gift of Ascension)

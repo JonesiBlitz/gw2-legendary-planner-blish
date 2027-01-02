@@ -126,8 +126,11 @@ function someAccessoryProgress(accessory, much) {
     for (const s of c.steps) if (random() < much / 4) ticks.push(`${c.achievementId}:${s.bit}`);
   }
   const entry = (key) => Number(key.split(":")[0]);
-  for (const id of new Set(accessory.groups.map((g) => g.done).filter((done) => done?.startsWith("-")).map(entry)))
+  for (const id of new Set(accessory.groups.map((g) => g.done).filter((done) => done?.startsWith("-")).map(entry).filter((id) => id > -1000)))
     if (random() < much) progress.push({ id, done: false, bits: random() < 0.5 ? [0] : [0, 1, 2, 3, 4] });
+  // The personal fractal level: whoever reached one has the lower ones too.
+  const levels = accessory.collections.map((c) => c.achievementId).filter((id) => id <= -1000).sort((a, b) => b - a);
+  if (levels.length) progress.push(...levels.slice(0, Math.floor(random() * (levels.length + 1))).map((id) => ({ id, done: true })));
   // What can say a step is done while its own collection isn't open yet.
   for (const key of accessory.collections.flatMap((c) => c.steps.map((s) => s.doneBy)).filter(Boolean))
     if (entry(key) !== accessory.made && !progress.some((p) => p.id === entry(key)) && random() < much / 2) progress.push({ id: entry(key), done: true });
@@ -135,7 +138,7 @@ function someAccessoryProgress(accessory, much) {
 }
 
 const all = data.weapons.filter((w) => w.gen).map((w) => w.weapon);
-const [vision, aurora] = accessories;
+const [vision, aurora, infinitum] = accessories;
 const fresh = { progress: [], ticks: [] };
 const cases = all.map((w) => ({ name: `one ${w}`, weapons: [w], ...fresh, runs: 60 }));
 for (let i = 1; i <= 12; i++) {
@@ -163,8 +166,15 @@ for (let i = 1; i <= 4; i++) {
 }
 // Both, for somebody who has Vision, and for somebody half way.
 cases.push({ name: "both, vision made", weapons: [vision.weapon, aurora.weapon], progress: [{ id: vision.made, done: true }], ticks: [], off: [], runs: 40 });
-const half = accessories.map((a) => someAccessoryProgress(a, 0.5));
+const half = [vision, aurora].map((a) => someAccessoryProgress(a, 0.5));
 cases.push({ name: "both", weapons: [vision.weapon, aurora.weapon], progress: half.flatMap((h) => h.progress), ticks: half.flatMap((h) => h.ticks), off: half.flatMap((h) => h.off), runs: 30 });
+cases.push({ name: "infinitum", weapons: [infinitum.weapon], ...fresh, off: [], runs: 60 });
+for (let i = 1; i <= 4; i++) {
+  const weapons = all.filter(() => random() < 0.15);
+  const mine = someProgress(weapons);
+  const its = someAccessoryProgress(infinitum, i * 0.15);
+  cases.push({ name: `infinitum ${i}`, weapons: [...weapons, infinitum.weapon], progress: [...mine.progress, ...its.progress], ticks: [...mine.ticks, ...its.ticks], off: its.off, runs: 40 });
+}
 // The one the module really runs for "Select all": same number of tries as the website.
 cases.push({ name: "everything", weapons: all, ...fresh, runs: 600 });
 

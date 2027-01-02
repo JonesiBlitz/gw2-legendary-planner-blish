@@ -24,7 +24,7 @@ namespace LegendaryPlanner.Core {
     public sealed class Session : IDisposable {
         private const int Tries = 1000; // a second or less, about three with every weapon
         private const int LookTries = 10000; // in the background
-        private const int ProgressVersion = 3; // 2: counts and masteries, for Vision; 3: what Aurora needs
+        private const int ProgressVersion = 4; // 2: counts and masteries, for Vision; 3: what Aurora needs; 4: the fractal level, for Ad Infinitum
 
         private readonly Action<Action> _onUiThread;
         private readonly Action<SavedState> _save;
@@ -132,7 +132,7 @@ namespace LegendaryPlanner.Core {
         /// <summary>The account was read with what the accessories need in it.</summary>
         public bool IsChecked => State.ProgressAt != null && State.ProgressVersion >= ProgressVersion;
         /// <summary>The account was read, but the game gave no answer about this one.</summary>
-        public bool IsUnknown(AccessoryGroup group) => IsChecked && State.MasteriesUnknown && group.IsMastery;
+        public bool IsUnknown(AccessoryGroup group) => IsChecked && ((State.MasteriesUnknown && group.IsMastery) || (State.FractalLevelUnknown && group.IsFractalLevel));
 
         /// <summary>Puts a prerequisite of an accessory in the route, or leaves it out.</summary>
         public void Include(string group, bool on) {
@@ -174,14 +174,18 @@ namespace LegendaryPlanner.Core {
 
         /// <param name="entries">The whole of /v2/account/achievements, or null to forget it.</param>
         /// <param name="masteries">From <see cref="AchievementProgress.OfMastery"/>, or null when the game gave no answer.</param>
+        /// <param name="fractalLevel">The personal one, or null when the game gave no answer.</param>
         /// <param name="rebuild">False to leave the route as it is and only mark it out of date.</param>
-        public void SetProgress(IEnumerable<AchievementProgress> entries, bool rebuild, IEnumerable<AchievementProgress> masteries = null) {
+        public void SetProgress(IEnumerable<AchievementProgress> entries, bool rebuild, IEnumerable<AchievementProgress> masteries = null, int? fractalLevel = null) {
             var wanted = new HashSet<int>(Route.Weapons.SelectMany(w => w.Collections).Select(c => c.AchievementId).Concat(Route.Accessories.SelectMany(a => a.Achievements)));
-            // A trained mastery stays trained, so without an answer the last one still holds.
-            var trained = (masteries ?? State.Progress.Where(a => a.Id < 0)).ToList();
-            // One read by an older version may miss tracks that are looked at now.
-            State.MasteriesUnknown = entries != null && masteries == null && (trained.Count == 0 || State.MasteriesUnknown || State.ProgressVersion < ProgressVersion);
-            State.Progress = entries?.Concat(trained).Where(a => wanted.Contains(a.Id)).ToList() ?? new List<AchievementProgress>();
+            // A trained mastery stays trained and a level stays reached, so without an answer the last one still holds.
+            var trained = (masteries ?? State.Progress.Where(a => a.Id < 0 && a.Id > AchievementProgress.FractalLevels)).ToList();
+            var reached = (fractalLevel is int level ? AchievementProgress.OfFractalLevel(level) : State.Progress.Where(a => a.Id < AchievementProgress.FractalLevels)).ToList();
+            // One read by an older version may miss what is looked at now.
+            bool Unknown(bool answered, int known, bool before) => entries != null && !answered && (known == 0 || before || State.ProgressVersion < ProgressVersion);
+            State.MasteriesUnknown = Unknown(masteries != null, trained.Count, State.MasteriesUnknown);
+            State.FractalLevelUnknown = Unknown(fractalLevel != null, reached.Count, State.FractalLevelUnknown);
+            State.Progress = entries?.Concat(trained).Concat(reached).Where(a => wanted.Contains(a.Id)).ToList() ?? new List<AchievementProgress>();
             State.ProgressVersion = ProgressVersion;
             State.ProgressAt = entries == null ? null : DateTime.UtcNow;
             ProgressMessage = null;

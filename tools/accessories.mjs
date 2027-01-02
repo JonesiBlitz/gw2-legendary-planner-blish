@@ -1,12 +1,12 @@
-// The legendary accessories, from the website's vision-data.js and aurora-data.js, each as one more
-// "weapon" with two stages: what wakes it up with everything that needs, and the insights with the
-// Mystic Forge.
+// The legendary accessories and the backpack Ad Infinitum, from the website's vision-data.js,
+// aurora-data.js and infinitum-data.js, each as one more "weapon". Its stages are what has to come
+// one after the other, and the last ends in the Mystic Forge.
 import { readData } from "./website.mjs";
 
 const list = (x) => (x === undefined ? [] : [].concat(x));
 
 /** The website's data with a number for every id, so that step keys are the same everywhere. */
-export const readAccessories = (folder) => ["vision", "aurora"].map((name) => read(folder, name));
+export const readAccessories = (folder) => ["vision", "aurora", "infinitum"].map((name) => read(folder, name));
 
 function read(folder, name) {
   const accessory = readData(folder, `${name}-data.js`);

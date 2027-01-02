@@ -108,6 +108,7 @@ namespace LegendaryPlanner {
 
                 await Vision();
                 await Aurora();
+                await AdInfinitum();
                 await Open("Weapons");
                 await OnMain(() => Click(Find<StandardButton>(b => b.Text == "Select all weapons")));
                 var watch = System.Diagnostics.Stopwatch.StartNew();
@@ -205,6 +206,29 @@ namespace LegendaryPlanner {
             await Planned();
         }
 
+        /// <summary>The same for the backpack Ad Infinitum. Leaves only the weapons picked.</summary>
+        private async Task AdInfinitum() {
+            var picked = _session.State.Weapons.ToList();
+            await Open("Ad Infinitum");
+            await OnMain(() => _session.Choose(new[] { "Ad Infinitum" }));
+            await Planned();
+            Say($"Ad Infinitum: {_session.Plan.Summary.Trips} trips, {_session.Plan.Summary.Stops} stops, {Order().Count} steps");
+            await Picture("9q-ad-infinitum");
+            await OnMain(() => ScrollTo(Find<FormattedLabel>(l => l.Parent is FlowPanel p && p.Parent is UI.ScrollColumn && p.Top > 300)));
+            await Picture("9r-ad-infinitum-scrolled");
+            await Open("Route");
+            int salvage = _session.Plan.Trips.FindIndex(t => t.Make.Any(m => m.Steps.Any(s => s.Key == "2557:salvage")));
+            await OnMain(() => Click(Find<MenuItem>(m => m.Text.StartsWith($"{salvage + 1}. "))));
+            await Picture("9s-ad-infinitum-salvage");
+            await Open("Ad Infinitum");
+            await OnMain(() => _session.SetProgress(new[] { new Core.AchievementProgress { Id = 2351, Done = true }, new Core.AchievementProgress { Id = 2557, Unlocked = true } }, true, new[] { Core.AchievementProgress.OfMastery(5, 1) }, 50));
+            await Planned();
+            await Picture("9t-ad-infinitum-checked");
+            await OnMain(() => _session.SetProgress(null, true));
+            await OnMain(() => _session.Choose(picked));
+            await Planned();
+        }
+
         /// <summary>Drags the window through a few sizes, and checks that the text stays where it was scrolled to.</summary>
         private async Task Resizing() {
             var full = _window.Size;
@@ -237,9 +261,9 @@ namespace LegendaryPlanner {
                     if (bar.Height != bar.AssociatedContainer.ContentRegion.Height - 20) throw new InvalidOperationException("A scroll bar has the wrong height");
                 await Picture(name);
             }
-            if (_window.Size != full || _window.Tabs.Count != 7 || _window.SelectedTab.Name != "Route") throw new InvalidOperationException("The window didn't come back as it was");
+            if (_window.Size != full || _window.Tabs.Count != 8 || _window.SelectedTab.Name != "Route") throw new InvalidOperationException("The window didn't come back as it was");
 
-            foreach (string tab in new[] { "Weapons", "On this map", "Crafted weapons", "Vision", "Aurora", "About" }) {
+            foreach (string tab in new[] { "Weapons", "On this map", "Crafted weapons", "Vision", "Aurora", "Ad Infinitum", "About" }) {
                 await Open(tab);
                 await OnMain(() => Drag(new Point(420, 420)));
                 await Picture("17-small-" + tab.ToLowerInvariant().Replace(' ', '-'));

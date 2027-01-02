@@ -240,6 +240,26 @@ namespace LegendaryPlanner.Tests {
         }
 
         [Fact]
+        public void TheFractalLevelIsAskedForOnlyWhenItIsNotKnown() {
+            var infinitum = TestData.Accessory("Ad Infinitum");
+            AccessoryGroup Group(string id) => infinitum.Groups.Single(g => g.Id == id);
+            GroupState Level() => _session.StatusOf(infinitum).Groups.Single(g => g.Group.Id == "level").State;
+            _session.SetProgress(NoAchievements, true, NoAchievements);
+            Assert.True(_session.IsUnknown(Group("level")));
+            Assert.False(_session.IsUnknown(Group("mastery")));
+            _session.SetProgress(NoAchievements, true, null, 30);
+            Assert.False(_session.IsUnknown(Group("level")));
+            Assert.True(_session.IsUnknown(Group("mastery")));
+            Assert.Equal(GroupState.InRoute, Level());
+            Assert.Equal(new[] { -1020, -1027 }, _state.Progress.Select(a => a.Id)); // only the levels that matter are kept
+            _session.SetProgress(NoAchievements, true, NoAchievements, 100);
+            Assert.Equal(GroupState.Done, Level());
+            _session.SetProgress(NoAchievements, true); // no answer this time
+            Assert.Equal(GroupState.Done, Level());
+            Assert.False(_session.IsUnknown(Group("level")));
+        }
+
+        [Fact]
         public void ProgressFromAnOlderVersionIsNotCalledChecked() {
             var gliding = TestData.Accessory("Aurora").Groups.Single(g => g.Id == "gliding");
             _state.ProgressAt = DateTime.UtcNow;

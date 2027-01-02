@@ -32,7 +32,7 @@ namespace LegendaryPlanner.UI {
             Group(page, width, "Generation 1", Session.Route.Weapons.Where(w => w.Gen == 1).Select(w => (w.Name, Left(w))));
             Group(page, width, "Generation 2", Session.Route.Weapons.Where(w => w.Gen == 2).Select(w => (w.Name, Left(w))));
             Group(page, width, "Generation 2, crafted: a checklist instead of a route", Session.Crafted.Weapons.Select(w => (w.Name, LeftToCraft(w))));
-            Group(page, width, "Accessories: with everything they need first, see their own tabs", Session.Route.Weapons.Where(w => w.IsAccessory).Select(w => (w.Name, Left(w))));
+            Group(page, width, "Accessories and backpack: with everything they need first, see their own tabs", Session.Route.Weapons.Where(w => w.IsAccessory).Select(w => (w.Name, Left(w))));
             var all = Ui.Row(page, width);
             Ui.Button(all, "Select all weapons", () => Session.Choose(Session.AllWeapons.Concat(Session.ChosenAccessories.Select(a => a.Name)).ToList()), 170);
             Ui.Button(all, "Clear", () => Session.Choose(Enumerable.Empty<string>()));

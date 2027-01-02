@@ -22,7 +22,7 @@ namespace LegendaryPlanner.UI {
             Ui.Write(Page, width, _accessory.Text.Intro);
             Section(Pick, true);
             Section(Switches);
-            Section(Episodes);
+            if (_accessory.Counted.Count > 0) Section(Episodes);
             Section(Days);
             Section(SecondStage);
             Section(Materials);

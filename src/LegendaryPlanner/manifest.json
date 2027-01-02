@@ -1,10 +1,10 @@
 {
   "name": "Legendary Precursor Planner",
-  "version": "0.1.12",
+  "version": "0.1.13",
   "namespace": "jonesiblitz.legendaryplanner",
   "package": "LegendaryPlanner.dll",
   "manifest_version": 1,
-  "description": "Unofficial fan module. Lines up the legendary precursor collections so one boss, event or map trip counts for as many weapons as possible, routes the accessory Vision with everything it needs, and shows what to do on the map you are on. Steps and notes come from the Guild Wars 2 Wiki (GFDL).",
+  "description": "Unofficial fan module. Lines up the legendary precursor collections so one boss, event or map trip counts for as many weapons as possible, routes the accessories Vision and Aurora and the backpack Ad Infinitum with everything they need, and shows what to do on the map you are on. Steps and notes come from the Guild Wars 2 Wiki (GFDL).",
   "dependencies": {
     "bh.blishhud": ">=1.3.0"
   },
@@ -20,7 +20,7 @@
     },
     "progression": {
       "optional": true,
-      "details": "Reads which collection steps and masteries you have finished, so they drop out of the route. Without it, tick steps off by hand."
+      "details": "Reads which collection steps and masteries you have finished, and your fractal level, so they drop out of the route. Without it, tick steps off by hand."
     }
   }
 }

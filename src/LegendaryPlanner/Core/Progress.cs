@@ -16,6 +16,10 @@ namespace LegendaryPlanner.Core {
         /// <summary>A mastery track gets its id below zero, and a finished step for every level that is trained.</summary>
         /// <param name="level">As /v2/account/masteries has it: 0 when the first one is trained.</param>
         public static AchievementProgress OfMastery(int id, int level) => new() { Id = -id, Bits = Enumerable.Range(0, level + 1).ToList() };
+
+        /// <summary>Reaching personal fractal level N is the "achievement" -1000 - N.</summary>
+        public static IEnumerable<AchievementProgress> OfFractalLevel(int level) => Enumerable.Range(1, Math.Max(0, level)).Select(n => new AchievementProgress { Id = FractalLevels - n, Done = true });
+        public const int FractalLevels = -1000;
     }
 
     /// <summary>What is still to do: account progress plus the steps ticked by hand.</summary>

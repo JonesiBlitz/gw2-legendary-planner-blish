@@ -62,6 +62,13 @@ New-Icon 'tab-aurora.png' { param($g)
     $g.DrawLine((Pen $gold 2.5), 5, 10, 8, 13)
     $g.DrawLine((Pen $gold 2.5), 27, 10, 24, 13)
 }
+# The sign for infinity.
+New-Icon 'tab-ad-infinitum.png' { param($g)
+    $g.DrawBezier((Pen $gold 3), 16, 16, 9, 6, 3, 8, 3, 16)
+    $g.DrawBezier((Pen $gold 3), 3, 16, 3, 24, 9, 26, 16, 16)
+    $g.DrawBezier((Pen $pale 3), 16, 16, 23, 6, 29, 8, 29, 16)
+    $g.DrawBezier((Pen $pale 3), 29, 16, 29, 24, 23, 26, 16, 16)
+}
 New-Icon 'tab-about.png' { param($g)
     $g.DrawEllipse((Pen $pale 2.5), 5, 5, 22, 22)
     $g.DrawLine((Pen $gold 3), 16, 15, 16, 22)
