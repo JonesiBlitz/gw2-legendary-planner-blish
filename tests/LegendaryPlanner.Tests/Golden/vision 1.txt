@@ -1,0 +1,490 @@
+{"weapons":["Sunrise","The Flameseeker Prophecies","The Juggernaut","Vision"],"progress":[{"id":2253,"done":false,"bits":[0,2,3,4,7,10,11,12,13],"unlocked":true},{"id":2278,"done":false,"unlocked":true},{"id":2438,"done":false,"bits":[1,2,5,7,8,9,10,11,14,15,22,27,28],"unlocked":true},{"id":2468,"done":false,"bits":[4,7,9,11,14,15,17,18,19,23,24,25,26,30,31],"unlocked":true},{"id":4774,"done":false,"bits":[0,4],"unlocked":true,"current":1},{"id":4770,"done":false,"bits":[6],"unlocked":false,"current":0},{"id":4359,"done":true},{"id":4000,"done":false,"bits":[],"unlocked":true,"current":1},{"id":4376,"done":false,"bits":[1,3,8],"unlocked":true,"current":1},{"id":4708,"done":false,"bits":[5,11],"unlocked":true,"current":0},{"id":4715,"done":false,"bits":[],"unlocked":true,"current":2},{"id":4714,"done":false,"bits":[],"unlocked":true,"current":1},{"id":4719,"done":false,"bits":[0],"unlocked":false,"current":2},{"id":4667,"done":false,"bits":[12],"unlocked":false,"current":0},{"id":4724,"done":false,"bits":[4],"unlocked":false,"current":1},{"id":4684,"done":false,"bits":[0],"unlocked":false,"current":1},{"id":4695,"done":false,"bits":[3],"unlocked":true,"current":2},{"id":4678,"done":false,"bits":[],"unlocked":false,"current":1},{"id":4711,"done":false,"bits":[],"unlocked":true,"current":1},{"id":4665,"done":true},{"id":4704,"done":false,"bits":[],"unlocked":true,"current":2},{"id":4730,"done":false,"bits":[1,2],"unlocked":true,"current":0},{"id":4693,"done":false,"bits":[],"unlocked":true,"current":2},{"id":4671,"done":false,"bits":[6,7,12],"unlocked":false,"current":0},{"id":4675,"done":true},{"id":4710,"done":false,"bits":[0],"unlocked":false,"current":1},{"id":4662,"done":false,"bits":[],"unlocked":false,"current":2},{"id":4745,"done":false,"bits":[0],"unlocked":false,"current":0},{"id":4709,"done":false,"bits":[1,4],"unlocked":true,"current":1},{"id":4668,"done":false,"bits":[2,15,21],"unlocked":true,"current":1}],"ticks":["2253:2","2278:6","2278:8","2278:9","2630:4","2630:8","2630:12","2630:15","2630:22","2479:1","2479:3","2390:4","2536:16","2536:27","2536:31","2438:8","2438:13","2438:15","2438:18","2241:2","2241:6","2241:7","2241:9","2241:12","2241:15","2468:0","2468:9","2468:25","4765:1","4764:0","4376:17","4667:1","4667:9","4666:10","4666:13","4711:1","4730:1","4733:buy-1","4692:14","4668:1","4668:23","4771:k16"],"off":["rift","astral"],"runs":40}
+summary weapons=4 stops=358/357 minimum=356 trips=115/115
+trip Crystal Desert, wherever Elisa is this week
+  stop Priory Historian Elisa | - - | Vision/1 | 4709:0 | 
+trip Wayfarer Foothills
+  make The Flameseeker Prophecies/1 | 2479:0 | Buy the recipe and craft: Anthology of Villains
+  stop Champion Svanir Shaman Chief | Vendrake's Homestead Waypoint [&BH4BAAA=] | The Flameseeker Prophecies/1 | 2479:12 | Anthology of Villains
+trip Timberline Falls
+  stop Champion Frainn | Ogduk Waypoint [&BE0CAAA=] | The Flameseeker Prophecies/1 | 2479:13 | Anthology of Villains
+  stop The Great Oouo | Ogduk Waypoint [&BE0CAAA=] | The Juggernaut/1 | 2438:0 | 
+  stop Coddler's Cove | Okarinoo Waypoint [&BEYCAAA=] | Vision/1 | 4692:11 | 
+trip Caledon Forest
+  stop Wychmire Swamp | Falias Thorp Waypoint [&BD4BAAA=] | The Juggernaut/1 | 2438:3 | 
+  stop Spelunker's Delve | Sleive's Waypoint [&BP4FAAA=] | Vision/1 | 4692:4 | 
+trip Lion's Arch
+  stop Wreckage of the Breachmaker | Claw Island Portage Waypoint [&BA8EAAA=] | The Flameseeker Prophecies/1 | 2479:6 | Anthology of Villains
+  stop Field of the Fallen | Western Ward Waypoint [&BC4EAAA=] | The Juggernaut/1 | 2438:17 | 
+trip Domain of Kourna
+  stop Vision of Dragons: Aurene (Kourna) | Allied Encampment Waypoint [&BFcLAAA=] | Vision/1 | 4760:1 | 
+  stop Vision of Allies: Blish | Allied Encampment Waypoint [&BFcLAAA=] | Vision/1 | 4760:2 | 
+  stop Lady Camilla | Allied Encampment Waypoint [&BFcLAAA=] | Vision/1 | 4760:recipe | 
+  stop Skyscale Lost—Loyalist Warren | Allied Encampment Waypoint [&BFcLAAA=] | Vision/1 | 4692:1 | 
+  stop Nalar | Allied Encampment Waypoint [&BFcLAAA=] | Vision/1 | 4709:3 | 
+  stop Troopmarshal Olori Ogun | Apizmic Grounds Waypoint [&BFALAAA=] | Vision/1 | 4760:3 | Memory Essence Encapsulator (buy from a Volatile Magic vendor)
+  stop Dance with the choya to assist Tebb's research | Apizmic Grounds Waypoint [&BFALAAA=] | Vision/1 | 4760:6 | 
+trip Queensdale
+  stop Minister Caudecus | Beetletun Waypoint [&BPoAAAA=] | The Juggernaut/1 | 2438:6 | 
+  stop Temple of the Ages | Godslost Waypoint [&BPwAAAA=] | The Juggernaut/1 | 2438:4 | 
+trip Brisban Wildlands
+  stop Champion Demagogue | Triforge Point Waypoint [&BGQAAAA=] | The Flameseeker Prophecies/1 | 2479:9 | Anthology of Villains
+  stop Zinder Slope | Watchful Source Waypoint [&BFwAAAA=] | Sunrise/1 | 2253:6 | 
+trip Kessex Hills
+  stop Help Aria Venom slay Draithor the Drill | Delanian Waypoint [&BAgAAAA=] | The Flameseeker Prophecies/1 | 2479:7 | Anthology of Villains
+  stop Viathan Lake | Ireko Tradecamp Waypoint [&BAoAAAA=] | Sunrise/1 | 2253:5 | 
+  stop The Blood Witch | Ireko Tradecamp Waypoint [&BAoAAAA=] | The Flameseeker Prophecies/1 | 2479:8 | Anthology of Villains
+trip Diessa Plateau
+  stop Defeat the giant assaulting the Town of Nageling | Nageling Waypoint [&BN0AAAA=] | The Juggernaut/1 | 2438:25 | 
+trip Thunderhead Peaks
+  stop Vision of Allies: Caithe | History's End Waypoint [&BLsLAAA=] | Vision/1 | 4764:2 | 
+  stop Wrathbringer | History's End Waypoint [&BLsLAAA=] | Vision/1 | 4764:3 | Memory Essence Encapsulator (buy from a Volatile Magic vendor)
+  stop Defend the Zephyrites from the Branded | Moorage Waypoint [&BLoLAAA=] | Vision/1 | 4764:6 | 
+  stop Vision of Dragons: Aurene (Thunderhead Peaks) | Observation Deck Waypoint [&BLkLAAA=] | Vision/1 | 4764:1 | 
+  stop Forge Master Hilina | Observation Deck Waypoint [&BLkLAAA=] | Vision/1 | 4764:recipe | 
+  stop Kynon | Observation Deck Waypoint [&BLkLAAA=] | Vision/1 | 4709:5 | 
+trip Mount Maelstrom
+  stop Champion Infinity Coil Commander | - - | The Flameseeker Prophecies/1 | 2479:11 | Anthology of Villains
+  stop Champion Terror-Seven Krewe Leader | Judgment Waypoint [&BNUCAAA=] | The Flameseeker Prophecies/1 | 2479:10 | Anthology of Villains
+  stop Inquest Golem Mark II | Old Sledge Site Waypoint [&BNQCAAA=] | Vision/1 | 4692:12 | 
+trip Domain of Istan
+  stop Yasna | Astralarium Waypoint [&BPoKAAA=] | Vision/1 | 4765:5 | 
+  stop Vision of Allies: Taimi | Chalon Docks Waypoint [&BAkLAAA=] | Vision/1 | 4765:2 | 
+  stop Warden Amala | Chalon Docks Waypoint [&BAkLAAA=] | Vision/1 | 4765:3 | Memory Essence Encapsulator (buy from a Volatile Magic vendor)
+  stop Intercept the corpse caravan | Champion's Dawn Waypoint [&BBoLAAA=] | Vision/1 | 4765:6 | 
+trip Black Citadel
+  stop Ponder Ofela Soulcleave | Memorial Waypoint [&BKYDAAA=] | The Juggernaut/1 | 2438:12 | 
+trip Harathi Hinterlands
+  stop Champion Kol Skullsmasher | Barricade Camp Waypoint [&BK0AAAA=] | The Juggernaut/1 | 2438:26 | 
+  stop Protect Fen as he makes his way into the Bonerattler Caverns | Demetra Waypoint [&BKsAAAA=] | The Juggernaut/1 | 2438:29 | 
+trip Sparkfly Fen
+  stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | Sunrise/1 | 2253:1 | 
+  stop Zintl Holy Grounds | Zintl Holy Grounds Waypoint [&BMgBAAA=] | Sunrise/1 | 2253:9 | 
+trip Fireheart Rise
+  stop Rebel's Seclusion | Breaktooth's Waypoint [&BBoCAAA=] | Vision/1 | 4692:9 | 
+trip Malchor's Leap
+  stop Cathedral of Eternal Radiance | Lyssa Waypoint [&BK0CAAA=] | The Juggernaut/1 | 2438:21 | 
+trip Sandswept Isles
+  stop Olmakhan Songbook | Anniogel Encampment Waypoint [&BCULAAA=] | Vision/1 | 4144:5 | 
+  stop Skyscale Lost—Eastern Complex | Anniogel Encampment Waypoint [&BCULAAA=] | Vision/1 | 4692:2 | 
+  stop Vision of Dragons: Aurene (Sandswept Isles) | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4774:1 | 
+  stop Vision of Allies: Rox | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4774:2 | 
+  stop Catch as many fish as you can! | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4774:6 | 
+  stop Lorekeeper Rhosan | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4144:2 | 
+  stop Marlen | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4144:3 | 
+  stop Ewyn's Retreat | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4144:4 | 
+  stop Efi | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4144:1 4106:1 | 
+  stop Researcher Thale | Anniogel Encampment Waypoint [&BCULAAA=] | Vision/1 | 4106:8 | 
+  stop Old Stonehoof | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4106:2 | 
+  stop Ironshell | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4106:3 | 
+  stop Spirit of the Storm | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4106:4 | 
+  stop Defeat the rampaging elementals! | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4106:5 | 
+  stop Eerie Driftwood | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4106:6 | 
+  stop Nakis and Zohaqan's Tree | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4106:7 | 
+  stop Specimen Chamber | Anniogel Encampment Waypoint [&BCULAAA=] | Vision/1 | 4774:3 4112:4 4112:6 | Memory Essence Encapsulator (buy from a Volatile Magic vendor)
+  stop Seneb the Desecrated | Anniogel Encampment Waypoint [&BCULAAA=] | Vision/1 | 4112:3 | 
+  stop Starcaller | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4112:2 | 
+  stop Efi (return) | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4112:1 4112:7 | 
+trip Crystal Oasis
+  stop Skyscale Lost—Glint's Legacy | Destiny's Gorge Waypoint [&BJMKAAA=] | Vision/1 | 4692:16 | 
+  stop Skyscale Lost—Sanctum of Nabkha | Destiny's Gorge Waypoint [&BJMKAAA=] | Vision/1 | 4692:17 | 
+  stop Skyscale Lost—Maculate Fringe | Temple of Kormir Waypoint [&BEAKAAA=] | Vision/1 | 4692:15 | 
+trip Frostgorge Sound
+  stop Shattered Ice Ruins | Ice Floe Waypoint [&BH4CAAA=] | Vision/1 | 4692:8 | 
+trip Elon Riverlands
+  stop Skyscale Lost—Hall of Ascension | Augury's Shadow Waypoint [&BFMKAAA=] | Vision/1 | 4692:18 | 
+  stop Zohaqan's Letter | Olishar's Oasis Camp Waypoint [&BCgKAAA=] | Vision/1 | 4112:5 | 
+  stop Skyscale Lost—Skimshallow Cove Spire | Skimmer Ranch Waypoint [&BGcKAAA=] | Vision/1 | 4692:19 | 
+trip Sandswept Isles
+  stop Ethall | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4774:5 4709:2 | 
+trip Divinity's Reach
+  stop Rurikton | Rurikton Waypoint [&BCsDAAA=] | The Juggernaut/1 | 2438:16 | 
+trip Cursed Shore
+  stop Temple of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | The Juggernaut/1 | 2438:24 | 
+  stop Buried Archives | Shipwreck Rock Waypoint [&BOQGAAA=] | Vision/1 | 4692:3 | 
+  stop Cathedral of Verdance | Verdance Waypoint [&BBsDAAA=] | The Juggernaut/1 | 2438:23 | 
+trip Fields of Ruin
+  stop Halkor Meadows | Rosko's Campsite Waypoint [&BNgAAAA=] | Sunrise/1 | 2253:8 | 
+trip Iron Marches
+  stop Champion Drakin Cinderspire | Gladefall Waypoint [&BO4BAAA=] | The Flameseeker Prophecies/1 | 2479:5 | Anthology of Villains
+trip Southsun Cove
+  stop Legendary Karka Queen | Camp Karka Waypoint [&BNcGAAA=] | Sunrise/1 | 2253:14 | 
+trip Dragonfall
+  stop Putting Out Fires | Burning Forest Waypoint [&BOYLAAA=] | Vision/1 | 4740:all | 
+  stop Collect resources for the war effort | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4757:6 | 
+  stop Verdance Falls, in the heart of Melandru's Chalice. | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4686:0 | 
+  stop The Mosswood, where Howling is heard on the wind. | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4686:6 | 
+  stop In Melandru's Chalice, an inlet betwixt great roots. | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4686:7 | 
+  stop A hidden grove in Melandru's Chalice. | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4686:8 | 
+  stop Champion Nature Elemental | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4708:6 | 
+  stop Cutting Weeds | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4715:all | 
+  stop Vision of Dragons: Aurene (Dragonfall) | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4757:1 | 
+  stop Vision of Allies: Zafirah | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4757:2 | 
+  stop Ley-infused champions, after the meta | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4757:3 4708:0 4708:1 4708:2 4708:3 4708:4 4708:8 4708:9 4708:10 | Memory Essence Encapsulator (buy from a Volatile Magic vendor)
+  stop West of a lost wing. | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4686:1 | 
+  stop A mystical grotto in the Skein. | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4686:2 | 
+  stop Near the Pact, protected by three pairs of fangs. | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4686:3 | 
+  stop Near Pact and Skein, guarded by the trees. | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4686:4 | 
+  stop The Gnarlgrove, where Melandru sleeps. | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4686:5 | 
+  stop My Beautiful Infrastructure | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4687:all | 
+  stop Arbiter of the Dead | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4708:7 | 
+  stop Life in the Underworld | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4723:all | 
+  stop Gorrik (Dragonfall) | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4714:0 | 
+  stop Skyscale Scales 12 | Burning Forest Waypoint [&BOYLAAA=] | Vision/1 | 4707:11 | 
+  stop Skyscale Scales 13 | Burning Forest Waypoint [&BOYLAAA=] | Vision/1 | 4707:12 | 
+  stop Skyscale Scales 14 | Burning Forest Waypoint [&BOYLAAA=] | Vision/1 | 4707:13 | 
+  stop Skyscale Scales 15 | Burning Forest Waypoint [&BOYLAAA=] | Vision/1 | 4707:14 | 
+  stop Skyscale Scales 4 | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4707:3 | 
+  stop Skyscale Scales 5 | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4707:4 | 
+  stop Skyscale Scales 6 | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4707:5 | 
+  stop Skyscale Scales 7 | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4707:6 | 
+  stop Skyscale Scales 19 | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4707:18 | 
+  stop Mist Warden Quartermaster | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4719:2 | 
+  stop Traveling Elonian Trader | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4757:5 4719:3 4719:4 4709:6 | 
+  stop Skyscale Scales 2 | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4707:1 | 
+  stop Skyscale Scales 3 | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4707:2 | 
+  stop Skyscale Scales 17 | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4707:16 | 
+  stop Skyscale Scales 18 | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4707:17 | 
+  stop Skyscale Scales 21 | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4707:20 | 
+  stop Skyscale Scales 1 | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4707:0 | 
+  stop Skyscale Scales 8 | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4707:7 | 
+  stop Skyscale Scales 9 | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4707:8 | 
+  stop Skyscale Scales 10 | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4707:9 | 
+  stop Skyscale Scales 11 | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4707:10 | 
+  stop Skyscale Scales 16 | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4707:15 | 
+  stop Skyscale Scales 20 | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4707:19 | 
+  stop Olmakhan Quartermaster | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4719:1 | 
+  stop Gorrik (Dragonfall) (return) | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4714:3 | 
+  stop Skyscale 5 | Burning Forest Waypoint [&BOYLAAA=] | Vision/1 | 4667:4 | 
+  stop Skyscale 6 | Burning Forest Waypoint [&BOYLAAA=] | Vision/1 | 4667:5 | 
+  stop Skyscale 7 | Burning Forest Waypoint [&BOYLAAA=] | Vision/1 | 4667:6 | 
+  stop Skyscale 8 | Burning Forest Waypoint [&BOYLAAA=] | Vision/1 | 4667:7 | 
+  stop Skyscale 12 | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4667:11 | 
+  stop Skyscale 14 | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4667:13 | 
+  stop Skyscale 9 | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4667:8 | 
+  stop Skyscale 11 | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4667:10 | 
+  stop Skyscale 1 | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4667:0 | 
+  stop Skyscale 3 | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4667:2 | 
+  stop Skyscale 4 | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4667:3 | 
+  stop Gorrik (Dragonfall) (return) | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4714:5 | 
+  stop Skyscale Egg 4 | Burning Forest Waypoint [&BOYLAAA=] | Vision/1 | 4666:3 | 
+  stop Skyscale Egg 5 | Burning Forest Waypoint [&BOYLAAA=] | Vision/1 | 4666:4 | 
+  stop Skyscale Egg 6 | Burning Forest Waypoint [&BOYLAAA=] | Vision/1 | 4666:5 | 
+  stop Skyscale Egg 7 | Burning Forest Waypoint [&BOYLAAA=] | Vision/1 | 4666:6 | 
+  stop Skyscale Egg 8 | Burning Forest Waypoint [&BOYLAAA=] | Vision/1 | 4666:7 | 
+  stop Skyscale Egg 9 | Burning Forest Waypoint [&BOYLAAA=] | Vision/1 | 4666:8 | 
+  stop Skyscale Egg 15 | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4666:14 | 
+  stop Skyscale Egg 16 | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4666:15 | 
+  stop Skyscale Egg 17 | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4666:16 | 
+  stop Skyscale Egg 18 | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4666:17 | 
+  stop Skyscale Egg 19 | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4666:18 | 
+  stop Skyscale Egg 20 | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4666:19 | 
+  stop Skyscale Egg 10 | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4666:9 | 
+  stop Skyscale Egg 12 | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4666:11 | 
+  stop Skyscale Egg 13 | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4666:12 | 
+  stop Skyscale Egg 1 | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4666:0 | 
+  stop Skyscale Egg 2 | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4666:1 | 
+  stop Skyscale Egg 3 | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4666:2 | 
+  stop Skyscale Egg 21 | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4666:20 | 
+  stop Gorrik (Dragonfall) (return) | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4714:7 | 
+trip Jahai Bluffs
+  make Vision/1 | 4712:wait | Wait for: Gorrik's letter (2 hours after finishing Newborn Skyscales)
+  stop Second Spear Riyid | Reclaimed Chantry Waypoint [&BJkLAAA=] | Vision/1 | 4376:4 4376:5 | 
+  stop Vision of Dragons: Aurene (Jahai) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4770:1 | 
+  stop Vision of Allies: Braham | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4770:2 | 
+  stop Death-Branded Shatterer | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4770:3 | Memory Essence Encapsulator (buy from a Volatile Magic vendor)
+  stop Amira (Sun's Refuge) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:0 4376:9 4376:buy-10 | 20 Orichalcum Ingots
+  stop Eladaar (Venta Pass) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:2 | 
+  stop Hide-and-seek (Sun's Refuge) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4710:1 4710:2 | 
+  stop Catch (Sun's Refuge) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4662:0 4662:1 4662:2 | 
+  stop Gorrik (Sun's Refuge) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4712:0 | 
+  stop Trader Hyacinth | Yatendi Village Waypoint [&BH4LAAA=] | Vision/1 | 4770:0 | 
+  stop Skyscale Lost—Displaced Tower | Yatendi Village Waypoint [&BH4LAAA=] | Vision/1 | 4692:0 | 
+  stop Gorrik (Fortress of Jahai) | Yatendi Village Waypoint [&BH4LAAA=] | Vision/1 | 4745:2 | 
+  stop Flying Lesson—Jahai Bluffs | Reclaimed Chantry Waypoint [&BJkLAAA=] | Vision/1 | 4668:0 | 
+  stop Ruined Memorial (Wurmhaven) | Soul's Vendetta Waypoint [&BIMLAAA=] | Vision/1 | 4376:10 | Awakened Memorial 1 of 7
+  stop Eladaar's house | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:6 4376:7 | 
+  stop Amira (Sun's Refuge) (return) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:buy-11 | 20 Cured Hardened Leather Squares
+  stop Ruined Memorial (Yatendi Village) | Yatendi Village Waypoint [&BH4LAAA=] | Vision/1 | 4376:11 | Awakened Memorial 2 of 7
+  stop Amira (Sun's Refuge) (return) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:buy-12 | 20 Bolts of Gossamer
+  stop Ruined Memorial (Crescent's Prosperity) | Reclaimed Chantry Waypoint [&BJkLAAA=] | Vision/1 | 4376:12 | Awakened Memorial 3 of 7
+  stop Amira (Sun's Refuge) (return) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:buy-13 | 20 Ancient Wood Planks
+  stop Ruined Memorial (Reclaimed Chantry) | Reclaimed Chantry Waypoint [&BJkLAAA=] | Vision/1 | 4376:13 | Awakened Memorial 4 of 7
+  stop Amira (Sun's Refuge) (return) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:buy-14 | 20 Orichalcum Ingots
+  stop Ruined Memorial (Almorra's Stand) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:14 | Awakened Memorial 5 of 7
+  stop Amira (Sun's Refuge) (return) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:buy-15 | 20 Cured Hardened Leather Squares
+  stop Ruined Memorial (Central Brand Scar) | Yatendi Village Waypoint [&BH4LAAA=] | Vision/1 | 4376:15 | Awakened Memorial 6 of 7
+  stop Amira (Sun's Refuge) (return) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:buy-16 | 20 Bolts of Gossamer
+  stop Ruined Memorial (Venta Pass) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:16 4376:18 | Awakened Memorial 7 of 7
+  stop Amira (Sun's Refuge) (return) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4770:5 4376:19 | 
+trip Timberline Falls
+  stop Flying Lesson—Timberline Falls | Iron Veil Waypoint [&BFMCAAA=] | Vision/1 | 4668:19 | 
+trip Diessa Plateau
+  stop Flying Lesson—Diessa Plateau | Redreave Mill Waypoint [&BMYDAAA=] | Vision/1 | 4668:13 | 
+trip The Silverwastes
+  stop Flying Lesson—The Silverwastes | Camp Resolve Waypoint [&BH8HAAA=] | Vision/1 | 4668:11 | 
+trip Sparkfly Fen
+  finish Sunrise/2 | 2278:0 2278:1 2278:2 2278:3 2278:4 2278:5 2278:7 2278:10 2278:11 2278:12 2278:13 2278:14 2278:15 | Craft: Basic Mithril Daysword Requisition, The Art of Forging: Daysword Blade Edition, Mithril Daysword Blade Requisition, Weighted Daysword Blade, The Art of Forging: Daysword Hilt Edition, Mithril Daysword Hilt Requisition, Superior Daysword Forging Tools · Get: Old World Magics: Daysword Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Daysword Edition (Requires 100 Karka Shells), Herbal Magics: Daysword Edition (Requires 25 Passion Flowers), Stabilizing Magics: Daysword Edition (Requires 25 Stabilizing Matrices) · Buy: Sunrise Vol. 2 · Craft, then salvage: Dawn Experiment
+  stop Flying Lesson—Sparkfly Fen | Forvar's Waypoint [&BMoBAAA=] | Vision/1 | 4668:20 | 
+  stop Cuadinti | Zintl Holy Grounds Waypoint [&BMgBAAA=] | Sunrise/3 | 2630:sun-bead | 
+trip Malchor's Leap
+  make Sunrise/3 | 2630:0 | Craft: Illuminator
+  stop Flying Lesson—Malchor's Leap | Colonnade Waypoint [&BKkCAAA=] | Vision/1 | 4668:27 | 
+  stop Cathedral of Zephyrs | Tempest Waypoint [&BLACAAA=] | Sunrise/3 | 2630:18 | Illuminator
+trip Lion's Arch
+  stop Phoenix Roost | Claw Island Portage Waypoint [&BA8EAAA=] | Sunrise/3 | 2630:3 | Illuminator
+trip Sparkfly Fen
+  stop Veteran Captain Ferrine | Fort Cadence Waypoint [&BMUBAAA=] | Sunrise/3 | 2630:24 | Illuminator
+trip The Grove
+  stop The House of Aife | Ronan's Waypoint [&BLwEAAA=] | Sunrise/3 | 2630:19 | Illuminator
+  stop Omphalos Chamber | Upper Commons Waypoint [&BLoEAAA=] | Vision/1 | 4711:0 | 
+trip Gendarran Fields
+  stop Janusian Caves | Junction Haven Waypoint [&BO0AAAA=] | Sunrise/3 | 2630:31 | Illuminator
+trip Brisban Wildlands
+  stop Amaranda the Lonesome | Mrot Boru Waypoint [&BHUAAAA=] | Vision/1 | 4724:0 | 
+  stop Aurora's Remains | Triforge Point Waypoint [&BGQAAAA=] | Sunrise/3 | 2630:29 | Illuminator
+trip Metrica Province
+  stop Goemm's Lab | Cuatl Waypoint [&BLIEAAA=] | Vision/1 | 4692:5 | 
+  stop Luminates Plant | Hexane Regrade Waypoint [&BEUAAAA=] | Sunrise/3 | 2630:28 | Illuminator
+  stop Veteran Crazy Inquest Researcher | Jeztar Falls Waypoint [&BEEAAAA=] | Sunrise/3 | 2630:27 | Illuminator
+trip Straits of Devastation
+  stop Flying Lesson—Straits of Devastation | Fort Trinity Waypoint [&BO4CAAA=] | Vision/1 | 4668:25 | 
+  stop Lightfoot Passage | Fort Trinity Waypoint [&BO4CAAA=] | Sunrise/3 | 2630:25 | Illuminator
+  stop Cathedral of Glorious Victory | Glorious Victory Waypoint [&BPoCAAA=] | The Juggernaut/1 | 2438:20 | 
+trip Frostgorge Sound
+  stop Frigid Paw | Blue Ice Shining Waypoint [&BIUCAAA=] | Vision/1 | 4678:0 | 
+  stop Flying Lesson—Frostgorge Sound | Ridgerock Camp Waypoint [&BIMCAAA=] | Vision/1 | 4668:16 | 
+trip Dry Top
+  stop Cavern of the Shining Lights | Repair Station Waypoint [&BJcHAAA=] | Sunrise/3 | 2630:16 | Illuminator
+  stop Flying Lesson—Drytop | Vine Bridge Waypoint [&BIYHAAA=] | Vision/1 | 4668:9 | 
+trip The Desolation
+  stop Flying Lesson—The Desolation | Bonestrand Waypoint [&BNwKAAA=] | Vision/1 | 4668:4 | 
+  stop Growth of Carrots | Bonestrand Waypoint [&BNwKAAA=] | Vision/1 | 4711:4 | 
+trip Divinity's Reach
+  stop Priestess of Dwayna | Dwayna Waypoint [&BCMDAAA=] | Vision/1 | 4730:0 | 
+  stop Revive 18 allies under Dwayna's Directive | Dwayna Waypoint [&BCMDAAA=] | Vision/1 | 4730:3 | 
+trip Lornar's Pass
+  stop Orson | Demon's Maw Waypoint [&BOYAAAA=] | Vision/1 | 4736:0 | 
+  stop Griffonrook Run | False Lake Waypoint [&BOgAAAA=] | Sunrise/3, Vision/1 | 2630:17 4692:10 | Illuminator
+  stop Flying Lesson—Lornar's Pass | Pinnacle Enclave Waypoint [&BJgBAAA=] | Vision/1 | 4668:18 | 
+  stop Tomtom | Stonescatter Waypoint [&BJcBAAA=] | The Juggernaut/1 | 2438:30 | 
+trip Fields of Ruin
+  stop Alektorophobia | Fallen Angels Garrison Waypoint [&BFEBAAA=] | Vision/1 | 4736:3 | 
+  stop Branded Mine | Tenaebron Waypoint [&BNcAAAA=] | Sunrise/3 | 2630:10 | Illuminator
+trip Domain of Vabbi
+  stop Branded Ley-Line Anomaly | Market Ruins Waypoint [&BHQKAAA=] | Vision/1 | 4692:20 | 
+  stop Grandmaster Elder Djinn Emine | Market Ruins Waypoint [&BHQKAAA=] | Vision/1 | 4680:0 4694:0 4746:0 4704:0 | 
+  stop Astraphobia | Market Ruins Waypoint [&BHQKAAA=] | Vision/1 | 4736:1 | 
+  stop Sister Lissa | Necropolis Waypoint [&BEoKAAA=] | Vision/1 | 4695:0 | 
+  stop Growth of Artichokes | Necropolis Waypoint [&BEoKAAA=] | Vision/1 | 4711:2 | 
+  stop Glossophobia | Vehtendi Academy Waypoint [&BA8KAAA=] | Vision/1 | 4736:2 | 
+  stop Winds of the Waste | Cragged Vale Waypoint [&BKUKAAA=] | Vision/1 | 4746:1 | 
+  stop Sands of Vabbi | Necropolis Waypoint [&BEoKAAA=] | Vision/1 | 4680:4 | 
+  stop Fires of a God | Necropolis Waypoint [&BEoKAAA=] | Vision/1 | 4694:3 | 
+trip Black Citadel
+  stop Fires of the Legion | Junker's Waypoint [&BDcEAAA=] | Vision/1 | 4694:1 | 
+trip Bloodtide Coast
+  stop Waters of Castavall | Castavall Waypoint [&BK4BAAA=] | Vision/1 | 4704:2 | 
+  stop Admiral Taidha Covington | Laughing Gull Waypoint [&BKgBAAA=] | The Flameseeker Prophecies/1 | 2479:4 | Anthology of Villains
+  stop Flying Lesson—Bloodtide Coast | Stormbluff Waypoint [&BKUBAAA=] | Vision/1 | 4668:22 | 
+trip Elon Riverlands
+  stop Death of the Exile | Olishar's Oasis Camp Waypoint [&BCgKAAA=] | Vision/1 | 4695:1 | 
+  stop Growth of Cauliflower | Olishar's Oasis Camp Waypoint [&BCgKAAA=] | Vision/1 | 4711:3 | 
+  stop Flying Lesson—Elon Riverlands | Skimmer Ranch Waypoint [&BGcKAAA=] | Vision/1 | 4668:7 | 
+  stop Spirit of the Hero | Skimmer Ranch Waypoint [&BGcKAAA=] | Vision/1 | 4724:3 | 
+  stop Sands of the Riverlands | Skimmer Ranch Waypoint [&BGcKAAA=] | Vision/1 | 4680:3 | 
+trip Desert Highlands
+  stop Flying Lesson—Desert Highlands | Brightwater Waypoint [&BJEKAAA=] | Vision/1 | 4668:24 | 
+  stop Ice of the Land | Derelict Delve Waypoint [&BKQKAAA=] | Vision/1 | 4678:1 | 
+  stop Fires of the Depths | Derelict Delve Waypoint [&BKQKAAA=] | Vision/1 | 4694:4 | 
+  stop Waters of Derelict Delve | Derelict Delve Waypoint [&BKQKAAA=] | Vision/1 | 4704:3 | 
+  stop Skyscale Lost—Highjump Ranch Spire | Highjump Ranch Waypoint [&BJ0KAAA=] | Vision/1 | 4692:13 | 
+trip Mount Maelstrom
+  stop Hidden Garden | Crucible of Eternity Waypoint [&BEIFAAA=] | Sunrise/3, Vision/1 | 2630:1 4746:2 | Illuminator
+  stop Unguent Den | Gauntlet Waypoint [&BNMCAAA=] | Sunrise/3 | 2630:26 | Illuminator
+  stop Fires of the Mountain | Maelstrom's Waypoint [&BM0CAAA=] | Vision/1 | 4694:2 | 
+trip Dry Top
+  stop Sands of Prosperity | Prosperity Waypoint [&BHoHAAA=] | Vision/1 | 4680:2 | 
+trip The Desolation
+  stop Death of the Conquered | Joko's Domain Waypoint [&BAsKAAA=] | Vision/1 | 4695:2 | 
+trip Fireheart Rise
+  stop Flying Lesson—Fireheart Rise | Simurgh Waypoint [&BCUCAAA=] | Vision/1 | 4668:14 | 
+trip Thunderhead Peaks
+  make Vision/1 | 4764:craft | Craft: 6 different Dragonsblood weapons
+  stop Forge Master Hilina (return) | Observation Deck Waypoint [&BLkLAAA=] | Vision/1 | 4764:5 | 
+  stop Flying Lesson—Thunderhead Peaks | Revolution's Heart Waypoint [&BKYLAAA=] | Vision/1 | 4668:6 | 
+  stop Ice of the Sea | Revolution's Heart Waypoint [&BKYLAAA=] | Vision/1 | 4678:2 | 
+trip Blazeridge Steppes
+  stop Flying Lesson—Blazeridge Steppes | Lowland Burns Waypoint [&BE4DAAA=] | Vision/1 | 4668:12 | 
+  stop Acrophobia | Lowland Burns Waypoint [&BE4DAAA=] | Vision/1 | 4736:4 | 
+trip Domain of Kourna
+  stop Flying Lesson—Domain of Kourna | Allied Encampment Waypoint [&BFcLAAA=] | Vision/1 | 4668:3 | 
+  stop Waters of Ntouka | Allied Encampment Waypoint [&BFcLAAA=] | Vision/1 | 4704:1 | 
+trip Southsun Cove
+  stop Skipping Stones | Lion Point Waypoint [&BNAGAAA=] | Sunrise/3 | 2630:20 | Illuminator
+trip Harathi Hinterlands
+  stop Fawcett's Bounty | Seraph's Landing Waypoint [&BKcAAAA=] | Sunrise/3, Vision/1 | 2630:14 4692:7 | Illuminator
+trip Iron Marches
+  stop Chaos Crystal Cavern | Old Piken Ruins Waypoint [&BOQBAAA=] | Sunrise/3 | 2630:11 | Illuminator
+trip Dredgehaunt Cliffs
+  stop Flying Lesson—Dredgehaunt Cliffs | Wyrmblood Waypoint [&BGUCAAA=] | Vision/1 | 4668:17 | 
+trip Kessex Hills
+  stop The Collapsed Observatory | Cereboth Waypoint [&BBIAAAA=] | Sunrise/3 | 2630:13 | Illuminator
+trip Cursed Shore
+  stop Flying Lesson—Cursed Shore | Gavbeorn's Waypoint [&BBoDAAA=] | Vision/1 | 4668:26 | 
+  stop The Wreck of the Golden Vanity | Meddler's Waypoint [&BB4DAAA=] | Sunrise/3 | 2630:5 | Illuminator
+trip Dragonfall
+  stop Flying Lesson—Dragonfall | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4668:8 | 
+  stop Defeat 150 foes under Almorra's Directive | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4684:1 4684:2 4684:3 | 
+trip Fractals of the Mists
+  stop Captain Mai Trin Boss Fractal | - - | Sunrise/3, The Flameseeker Prophecies/1 | 2630:9 2479:2 | Illuminator, Anthology of Villains
+  stop Aetherblade Fractal | - - | Sunrise/3 | 2630:32 | Illuminator
+trip Kessex Hills
+  finish The Flameseeker Prophecies/2 | 2390:0 2390:1 2390:2 2390:3 2390:5 2390:6 2390:7 2390:8 2390:9 2390:10 2390:11 2390:12 | Craft: The Art of Forging: Shield Boss Edition, Weighted Shield Boss, The Art of Forging: Shield Backing Edition, Balanced Shield Backing · Get: Desert Magics: Shield Edition (Requires 1000 Bandit Crests), Jungle Magics: Shield Edition (Requires 400 Geodes), Old World Magics: Shield Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Shield Edition (Requires 100 Karka Shells), Herbal Magics: Shield Edition (Requires 25 Passion Flowers), Stabilizing Magics: Shield Edition (Requires 25 Stabilizing Matrices) · Buy: The Flameseeker Prophecies Vol. 2 · Craft, then salvage: The Chosen Experiment
+  stop Fort Salma | Fort Salma Waypoint [&BAMAAAA=] | The Flameseeker Prophecies/3 | 2536:13 | Anthology of Heroes (buy)
+  stop Tower of Nightmares | Viathan Waypoint [&BBAAAAA=] | The Flameseeker Prophecies/3 | 2536:12 | Anthology of Heroes (buy)
+trip Frostgorge Sound
+  stop Claw of Jormag | Watchful Waypoint [&BH0CAAA=] | The Flameseeker Prophecies/3, Vision/1 | 2536:15 4678:3 | Anthology of Heroes (buy)
+trip Harathi Hinterlands
+  stop Ruins of Holy Demetra | Demetra Waypoint [&BKsAAAA=] | Sunrise/3, The Flameseeker Prophecies/3 | 2630:21 2536:14 | Illuminator, Anthology of Heroes (buy)
+  stop Gargantula | Faun's Waypoint [&BKUAAAA=] | The Flameseeker Prophecies/3 | 2536:25 | Anthology of Heroes (buy)
+trip Straits of Devastation
+  stop Eye of Zhaitan | Glorious Victory Waypoint [&BPoCAAA=] | The Flameseeker Prophecies/3 | 2536:22 | Anthology of Heroes (buy)
+trip Fields of Ruin
+  stop Stronghold of Ebonhawke | Hawkgates Waypoint [&BNMAAAA=] | The Flameseeker Prophecies/3, The Juggernaut/1 | 2536:0 2438:19 | Anthology of Heroes (buy)
+trip Mount Maelstrom
+  stop Megadestroyer | Maelstrom's Waypoint [&BM0CAAA=] | The Flameseeker Prophecies/3 | 2536:18 | Anthology of Heroes (buy)
+trip Plains of Ashford
+  stop Destroy the effigy before it reaches the Victory Cenotaph | Adorea Waypoint [&BIUBAAA=] | The Flameseeker Prophecies/3 | 2536:29 | Anthology of Heroes (buy)
+  stop Siegemaster Lormar | Ascalon City Waypoint [&BIcBAAA=] | The Flameseeker Prophecies/3 | 2536:3 | Anthology of Heroes (buy)
+  stop Loreclaw Expanse | Loreclaw Waypoint [&BMcDAAA=] | Sunrise/3 | 2630:23 | Illuminator
+  stop Battle in the Vault | Temperus Point Waypoint [&BIMBAAA=] | The Flameseeker Prophecies/3 | 2536:2 | Anthology of Heroes (buy)
+trip Metrica Province
+  stop Fire Elemental | Muridian Waypoint [&BEcAAAA=] | Sunrise/3, The Flameseeker Prophecies/3 | 2630:30 2536:17 | Illuminator, Matrix Cube Key, Anthology of Heroes (buy)
+trip Dry Top
+  stop Legendary Sand Giant | Vine Bridge Waypoint [&BIYHAAA=] | The Flameseeker Prophecies/3 | 2536:24 | Anthology of Heroes (buy)
+trip Iron Marches
+  stop Kill the Flame Legion before they complete their ritual | Dewclaw Waypoint [&BOIBAAA=] | The Flameseeker Prophecies/3 | 2536:6 | Anthology of Heroes (buy)
+  stop Scholar Aimee Testibrie | Hellion Waypoint [&BOYBAAA=] | The Flameseeker Prophecies/3 | 2536:7 | Anthology of Heroes (buy)
+trip Blazeridge Steppes
+  stop Defeat the angry spirit of Kendrick Redstaff | Kinar Fort Waypoint [&BFADAAA=] | The Flameseeker Prophecies/3 | 2536:8 | Anthology of Heroes (buy)
+  stop The Shatterer | Lowland Burns Waypoint [&BE4DAAA=] | The Flameseeker Prophecies/3 | 2536:21 | Anthology of Heroes (buy)
+  stop The Hero Rashenna's Story | Refuge Sanctum Waypoint [&BAUCAAA=] | The Flameseeker Prophecies/3 | 2536:5 | Anthology of Heroes (buy)
+trip Lornar's Pass
+  stop Ogden Stonehealer | Durmand Priory Waypoint [&BOkAAAA=] | The Flameseeker Prophecies/3 | 2536:4 | Anthology of Heroes (buy)
+  stop Frostmaw | Stonescatter Waypoint [&BJcBAAA=] | The Flameseeker Prophecies/3 | 2536:26 | Anthology of Heroes (buy)
+trip Southsun Cove
+  stop Legendary Karka Queen | Camp Karka Waypoint [&BNcGAAA=] | The Flameseeker Prophecies/3 | 2536:19 | Anthology of Heroes (buy)
+trip Dredgehaunt Cliffs
+  stop Granite Citadel | Granite Citadel Waypoint [&BO4EAAA=] | The Flameseeker Prophecies/3 | 2536:1 | Anthology of Heroes (buy)
+trip Fractals of the Mists
+  stop Cliffside Fractal | - - | Sunrise/3, The Flameseeker Prophecies/3, The Juggernaut/1 | 2630:2 2536:10 2438:31 | Illuminator, Anthology of Heroes (buy)
+  stop Urban Battleground Fractal | - - | The Flameseeker Prophecies/3 | 2536:9 | Anthology of Heroes (buy)
+  stop Volcanic Fractal | - - | The Flameseeker Prophecies/3 | 2536:11 | Anthology of Heroes (buy)
+trip Fireheart Rise
+  finish The Juggernaut/2 | 2241:0 2241:1 2241:3 2241:4 2241:5 2241:8 2241:10 2241:11 2241:13 2241:14 | Craft: Basic Mithril Hammer Requisition, The Art of Forging: Hammer Head Edition, Weighted Hammer Head, The Art of Woodworking: Hammer Haft Edition, Elder Hammer Haft Requisition · Get: Desert Magics: Hammer Edition, Old World Magics: Hammer Edition, Ancient Water Magics: Hammer Edition, Stabilizing Magics: Hammer Edition · Buy: The Juggernaut Vol. 2
+  stop Red Ooze | - - | The Juggernaut/3 | 2468:3 | Ooze Terrarium (craft), Tiny Red Ooze
+trip Bloodtide Coast
+  stop Blood Ooze | Firthside Vigil Waypoint [&BKoBAAA=] | The Juggernaut/3 | 2468:1 | Ooze Terrarium (craft), Tiny Blood Ooze
+trip Queensdale
+  stop Translucent Ooze | - - | The Juggernaut/3 | 2468:5 | Ooze Terrarium (craft), Tiny Translucent Ooze
+  stop Shadow Behemoth | Swamplost Haven Waypoint [&BPcAAAA=] | The Flameseeker Prophecies/3, Vision/1 | 2536:20 4692:6 | Anthology of Heroes (buy)
+trip Cursed Shore
+  stop Blue Ooze | - - | The Juggernaut/3 | 2468:2 | Ooze Terrarium (craft), Tiny Blue Ooze
+  stop Yellow Ooze | - - | The Juggernaut/3 | 2468:6 | Ooze Terrarium (craft), Tiny Yellow Ooze
+  stop Ensure that the Pact holds the Gates of Arah | Arah Waypoint [&BCADAAA=] | The Flameseeker Prophecies/3 | 2536:23 | Anthology of Heroes (buy)
+  stop Defeat the ooze king | Meddler's Waypoint [&BB4DAAA=] | The Flameseeker Prophecies/3 | 2536:28 | Anthology of Heroes (buy)
+trip Dredgehaunt Cliffs
+  make The Juggernaut/3 | 2468:8 | Craft: Tiny Chromatic Ooze
+  stop Murellow | Sorrow's Embrace Waypoint [&BD8FAAA=] | The Juggernaut/3 | 2468:13 | Murrellow Stimulant Snack (buy), Tiny Chromatic Ooze
+trip Blazeridge Steppes
+  stop Chieftain Seegor | Expanse Waypoint [&BP4BAAA=] | The Juggernaut/3 | 2468:10 | Growth Tonic (buy), Tiny Chromatic Ooze
+trip Rata Sum
+  stop Gastronome Plikk | - - | The Juggernaut/3 | 2468:12 | Petri Dish Delight (buy), Tiny Chromatic Ooze
+trip Fractals of the Mists
+  make The Juggernaut/3 | 2468:16 | Craft: Mystic Chromatic Ooze
+  stop Aquatic Ruins Fractal | - - | Sunrise/3, The Juggernaut/3 | 2630:6 2468:21 | Illuminator, Mystic Chromatic Ooze
+  stop Thaumanova Reactor Fractal | - - | Sunrise/3, The Juggernaut/3 | 2630:7 2468:22 | Illuminator, Mystic Chromatic Ooze
+  stop Molten Furnace Fractal | - - | The Juggernaut/3 | 2468:20 | Mystic Chromatic Ooze
+trip Caledon Forest
+  stop Spekks's Laboratory | Gleaner's Cove Waypoint [&BDcBAAA=] | The Juggernaut/3 | 2468:29 | Mystic Chromatic Ooze
+trip Cursed Shore
+  stop Temple of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | The Juggernaut/3 | 2468:27 | Mystic Chromatic Ooze
+trip Domain of Istan
+  stop Flying Lesson—Domain of Istan | Chalon Docks Waypoint [&BAkLAAA=] | Vision/1 | 4668:5 | 
+  stop Death of the Oppressed | Champion's Dawn Waypoint [&BBoLAAA=] | Vision/1 | 4695:4 | 
+trip Jahai Bluffs
+  stop Winds of the Storm | Soul's Vendetta Waypoint [&BIMLAAA=] | Vision/1 | 4746:3 | 
+  stop Spirit of the Centaurs | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4724:2 | 
+  stop Spirit of the Lich King | Yatendi Village Waypoint [&BH4LAAA=] | Vision/1 | 4724:1 | 
+trip Crystal Oasis
+  stop Sands of Sifuri | Amnoon Waypoint [&BLsKAAA=] | Vision/1 | 4680:1 | 
+  stop Flying Lesson—Crystal Oasis | Temple of Kormir Waypoint [&BEAKAAA=] | Vision/1 | 4668:10 | 
+trip Dragonfall
+  stop Vision of Landscapes: Dragonfall | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4757:4 | 
+trip Domain of Istan
+  stop Vision of Landscapes: Domain of Istan | Astralarium Waypoint [&BPoKAAA=] | Vision/1 | 4765:4 | 
+trip Domain of Kourna
+  stop Vision of Landscapes: Domain of Kourna | Allied Encampment Waypoint [&BFcLAAA=] | Vision/1 | 4760:4 | 
+trip Thunderhead Peaks
+  stop Vision of Landscapes: Thunderhead Peaks | Revolution's Heart Waypoint [&BKYLAAA=] | Vision/1 | 4764:4 | 
+trip Jahai Bluffs
+  stop Gorrik (Sun's Refuge) (return) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4712:13 4693:0 4693:1 | 
+  stop Vision of Landscapes: Jahai Bluffs | Yatendi Village Waypoint [&BH4LAAA=] | Vision/1 | 4770:4 | 
+  stop Feed your hatchling, 12 times (Sun's Refuge) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4671:0 4671:1 4671:2 4671:3 4671:4 4671:5 4671:8 4671:9 4671:10 4671:11 | 12 Pieces of Skyscale Food (buy, or make in the Mystic Forge)
+trip The Desolation
+  stop Skale (The Bonestrand) | Bonestrand Waypoint [&BNwKAAA=] | Vision/1 | 4725:drop-9 | 
+trip Domain of Vabbi
+  stop Jannat | Vehtendi Academy Waypoint [&BA8KAAA=] | Vision/1 | 4733:buy-0 | 
+trip Southsun Cove
+  stop Karka | Camp Karka Waypoint [&BNcGAAA=] | Vision/1 | 4725:drop-0 | 
+trip Crystal Oasis
+  stop Desert insects | Amnoon Waypoint [&BLsKAAA=] | Vision/1 | 4725:drop-3 | 
+  stop Sand Shark | Amnoon Waypoint [&BLsKAAA=] | Vision/1 | 4725:drop-7 | 
+  stop Sand Lion | Temple of Kormir Waypoint [&BEAKAAA=] | Vision/1 | 4725:drop-1 | 
+  stop Iboga | Temple of Kormir Waypoint [&BEAKAAA=] | Vision/1 | 4725:drop-2 | 
+  stop Jacaranda | Temple of Kormir Waypoint [&BEAKAAA=] | Vision/1 | 4725:drop-4 | 
+  stop Sand Eel | Temple of Kormir Waypoint [&BEAKAAA=] | Vision/1 | 4725:drop-5 | 
+  stop Rock Gazelle | Temple of Kormir Waypoint [&BEAKAAA=] | Vision/1 | 4725:drop-6 | 
+trip Elon Riverlands
+  stop Bats (Sandwallow Retreat) | Skimmer Ranch Waypoint [&BGcKAAA=] | Vision/1 | 4725:drop-8 | 
+  stop Wyverns (Skimshallow Cove) | Skimmer Ranch Waypoint [&BGcKAAA=] | Vision/1 | 4725:drop-13 | 
+trip Desert Highlands
+  stop Skelk (Windchill Pass) | Derelict Delve Waypoint [&BKQKAAA=] | Vision/1 | 4725:drop-10 | 
+  stop Spiders (Overreach Chasm) | Derelict Delve Waypoint [&BKQKAAA=] | Vision/1 | 4725:drop-11 | 
+  stop Minotaurs (Desert Highlands) | Derelict Delve Waypoint [&BKQKAAA=] | Vision/1 | 4725:drop-12 | 
+trip Lornar's Pass
+  stop Herder Lyot | Stonescatter Waypoint [&BJcBAAA=] | Vision/1 | 4733:buy-2 | 
+trip Jahai Bluffs
+  make Vision/1 | 4733:buy-3 | Buy or craft: Grow Lamp
+  stop Your skyscale (Sun's Refuge) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4725:0 4725:1 4725:2 4725:3 4725:4 4725:5 4725:6 4725:7 4725:8 4725:9 4725:10 4725:11 4725:12 4725:13 4733:0 4733:1 4733:2 4733:3 | Tasty Karka Leg, Tasty Dried Cat's Paw, Tasty Dried Flower, Tasty Dried Carapace, Tasty Dried Bark, Tasty Dried Eel, Tasty Dried Hoof, Tasty Dried Shark, Tasty Bat Wing, Tasty Skale Fin, Tasty Skelk Liver, Tasty Spider Leg, Tasty Minotaur Flank, Tasty Wyvern Wing, Hardy Ball, Bird Whistle, Heavy-Duty Dolyak Blanket, Grow Lamp
+trip Jahai Bluffs
+  stop Gorrik (Sun's Refuge) (return) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4693:5 | 
+trip Jahai Bluffs
+  finish Vision/1 | 4765:0 4760:0 4760:5 4757:0 | Get: Heavy Corsair Turban (the "Daybreak" Mastery achievement, or the Domain of Istan Reward Track in PvP or WvW), Heavy Corsair Jerkin (the "Long Live the Lich" Mastery achievement, or the Domain of Kourna Reward Track in PvP or WvW), Heavy Corsair Boots (the "War Eternal" Mastery achievement, or the Dragonfall Reward Track in PvP or WvW) · Craft: Banner of the Commander (Armorsmith, Leatherworker or Tailor 500)
+  stop Jahai Insight: Crescent's Prosperity | Reclaimed Chantry Waypoint [&BJkLAAA=] | Vision/2 | 4771:k6 | 
+  stop Jahai Insight: Harpy Rock | Reclaimed Chantry Waypoint [&BJkLAAA=] | Vision/2 | 4771:k7 | 
+  stop Jahai Insight: Fang of the Dragon | Soul's Vendetta Waypoint [&BIMLAAA=] | Vision/2 | 4771:k8 | 
+  stop Jahai Insight: Scar Overlook | Venta Pass Waypoint [&BJMLAAA=] | Vision/2 | 4771:k9 | 
+  stop Jahai Insight: Talon of the Dragon | Yatendi Village Waypoint [&BH4LAAA=] | Vision/2 | 4771:k10 | 
+trip Domain of Istan
+  stop Istan Insight: The Wobbling Skies | Astralarium Waypoint [&BPoKAAA=] | Vision/2 | 4771:k2 | 
+  stop Istan Insight: Pillar of the Faithless | Champion's Dawn Waypoint [&BBoLAAA=] | Vision/2 | 4771:k0 | 
+  stop Istan Insight: Colossus of Palawadan | Champion's Dawn Waypoint [&BBoLAAA=] | Vision/2 | 4771:k1 | 
+trip Dragonfall
+  stop Dragonfall Insight: Scorched Cliffs Treetop | Burning Forest Waypoint [&BOYLAAA=] | Vision/2 | 4771:k15 | 
+  stop Dragonfall Insight: Gnarlgrove Overlook | Pact Command Waypoint [&BN4LAAA=] | Vision/2 | 4771:k18 | 
+  stop Dragonfall Insight: Dragon's Snare | Pact Command Waypoint [&BN4LAAA=] | Vision/2 | 4771:k19 | 
+  stop Dragonfall Insight: Skyscale Eyrie | The Underworld Waypoint [&BNELAAA=] | Vision/2 | 4771:k17 | 
+trip Thunderhead Peaks
+  stop Thunderhead Peaks Insight: Brechnar's Gauntlet | History's End Waypoint [&BLsLAAA=] | Vision/2 | 4771:k14 | 
+  stop Thunderhead Peaks Insight: Ironhammer Crossing | Observation Deck Waypoint [&BLkLAAA=] | Vision/2 | 4771:k11 | 
+  stop Thunderhead Peaks Insight: Shattered Bay | Revolution's Heart Waypoint [&BKYLAAA=] | Vision/2 | 4771:k12 | 
+  stop Niles | Revolution's Heart Waypoint [&BKYLAAA=] | Vision/2 | 4771:k13 | 
+trip Domain of Kourna
+  stop Domain of Kourna Insight: Allied Encampment | Allied Encampment Waypoint [&BFcLAAA=] | Vision/2 | 4771:k3 | 
+  stop Domain of Kourna Insight: Dabiji Hollows | Allied Encampment Waypoint [&BFcLAAA=] | Vision/2 | 4771:k4 | 
+  stop Domain of Kourna Insight: Bokoss Prison Ruins | Allied Encampment Waypoint [&BFcLAAA=] | Vision/2 | 4771:k5 | 
+end Sunrise/3 | 2630:33 2630:34 | Buy: Sunrise Vol. 3 · Craft, then salvage: Perfected Daysword
+end The Flameseeker Prophecies/3 | 2536:30 | Buy: The Flameseeker Prophecies Vol. 3
+end The Juggernaut/3 | 2468:28 | Get: Aerated Ooze
+end Vision/2 | 0:forge | Mystic Forge: Vision (Glimpse, Mystic Tribute, Gift of Prescience and Gift of Arid Mastery)

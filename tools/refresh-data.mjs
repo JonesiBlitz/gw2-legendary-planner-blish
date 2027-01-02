@@ -9,6 +9,7 @@ import { join } from "node:path";
 import { addNeeds, nameCrafts } from "./more-needs.mjs";
 import { movePlaces } from "./more-places.mjs";
 import { addStops } from "./more-stops.mjs";
+import { addVision, readVision } from "./vision.mjs";
 import { REPO, readData, websiteFolder } from "./website.mjs";
 
 const folder = websiteFolder();
@@ -19,6 +20,7 @@ console.log(`Added ${addNeeds(legendary.weapons)} things steps need first (more-
 console.log(`Corrected ${movePlaces(legendary)} places (more-places.mjs).`);
 const crafted = readData(folder, "crafted-data.js");
 console.log(`Said "craft" instead of "buy" for: ${nameCrafts(legendary.weapons, notes).join(", ") || "nothing"}.`);
+addVision(legendary, notes, readVision(folder));
 
 // ── Waypoint order ──────────────────────────────────────────────────────────
 // The JavaScript planner sorts stops with localeCompare. .NET Framework collates
@@ -30,7 +32,7 @@ for (let i = 1; i < waypointOrder.length; i++)
 
 // ── Map ids ─────────────────────────────────────────────────────────────────
 // The route knows maps by name; Blish HUD reports the current map's id.
-const NOT_A_MAP = "Instances and other places";
+const NOT_A_MAP = ["Instances and other places", "Crystal Desert, wherever Elisa is this week"];
 const res = await fetch("https://api.guildwars2.com/v2/maps?ids=all");
 if (!res.ok) throw new Error(`The Guild Wars 2 API answered ${res.status} for the map list. Nothing was changed; try again later.`);
 const maps = await res.json();
@@ -44,14 +46,14 @@ function idsFor(name) {
 }
 
 const areas = [...new Set([...Object.values(legendary.places).map((p) => p.area), ...crafted.vendors.flatMap((v) => v.zones)])].sort();
-const mapIds = Object.fromEntries(areas.filter((a) => a !== NOT_A_MAP).map((a) => [a, idsFor(a)]));
+const mapIds = Object.fromEntries(areas.filter((a) => !NOT_A_MAP.includes(a)).map((a) => [a, idsFor(a)]));
 const unknown = Object.keys(mapIds).filter((a) => !mapIds[a].length);
 if (unknown.length) throw new Error(`No map id for: ${unknown.join(", ")}`);
 
 // Stops without a map of their own, where the stop itself is one (Obsidian Sanctum).
 const targetMapIds = {};
 for (const [target, place] of Object.entries(legendary.places)) {
-  const ids = place.area === NOT_A_MAP ? idsFor(target) : [];
+  const ids = NOT_A_MAP.includes(place.area) ? idsFor(target) : [];
   if (ids.length) targetMapIds[target] = ids;
 }
 
@@ -114,10 +116,10 @@ if (lost.length) throw new Error(`No place for: ${lost.map((s) => s.target).join
 const silent = steps.filter((s) => !notes[s.key]);
 if (silent.length) console.warn(`${silent.length} steps have no note, e.g. ${silent[0].name}. Did the website's build:notes run after build:legendary?`);
 
-const route = { generatedAt: legendary.generatedAt, weapons: legendary.weapons, places: legendary.places, waypointOrder, mapIds, targetMapIds };
+const route = { generatedAt: legendary.generatedAt, weapons: legendary.weapons, vision: legendary.vision, places: legendary.places, waypointOrder, mapIds, targetMapIds };
 for (const [file, content] of [["route.json", route], ["notes.json", notes], ["crafted.json", slimCrafted]]) {
   const text = JSON.stringify(content);
   writeFileSync(join(REPO, "src", "LegendaryPlanner", "ref", file), text + "\n");
   console.log(`${file}: ${(text.length / 1024).toFixed(0)} KB`);
 }
-console.log(`${legendary.weapons.length} weapons with collections (${steps.length} steps), ${crafted.weapons.length} crafted, ${areas.length} maps. Website data from ${legendary.generatedAt}.`);
+console.log(`${legendary.weapons.length - 1} weapons with collections and Vision (${steps.length} steps), ${crafted.weapons.length} crafted, ${areas.length} maps. Website data from ${legendary.generatedAt}.`);

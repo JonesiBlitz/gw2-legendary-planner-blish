@@ -9,9 +9,9 @@ namespace LegendaryPlanner.UI {
             int width = NewPage(10);
 
             Ui.Title(Page, width, "How it works");
-            Ui.Write(Page, width, "Lines up the precursor collections so one boss or event counts for as many weapons as possible, and each trip to a map does everything it can there. Fewest stops come first, then fewest trips. Work through the trips from top to bottom, doing what is under \"Before you go\" first.");
+            Ui.Write(Page, width, "Lines up the precursor collections so one boss or event counts for as many weapons as possible, and each trip to a map does everything it can there. The accessory Vision is routed with everything it needs first, such as the Season 4 skyscale. Work through the trips from top to bottom, doing what is under \"Before you go\" first.");
             Ui.Write(Page, width, "Click a [&…] code to copy it, paste it in chat and click it there to open the map. Orange names open the wiki in your browser.");
-            Ui.Write(Page, width, "Boss timers and daily limits aren't considered, and a few ordering rules may be missing, so check a stop's wiki page if it looks out of order. You also need the Legendary Crafting mastery for each collection, unlocked from Grandmaster Craftsman Hobbs in Lion's Arch.");
+            Ui.Write(Page, width, "Boss timers and daily limits aren't considered, and a few ordering rules may be missing, so check a stop's wiki page if it looks out of order. For the weapons you also need the Legendary Crafting mastery for each collection, unlocked from Grandmaster Craftsman Hobbs in Lion's Arch.");
 
             Ui.Title(Page, width, "Version");
             if (Session.NewVersion != null) Ui.NewVersion(Page, width, Session.NewVersion);

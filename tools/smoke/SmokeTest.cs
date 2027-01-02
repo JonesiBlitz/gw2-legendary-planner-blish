@@ -105,8 +105,9 @@ namespace LegendaryPlanner {
                 await Open("About");
                 await Picture("9c-new-version-about");
 
+                await Vision();
                 await Open("Weapons");
-                await OnMain(() => Click(Find<StandardButton>(b => b.Text == "Select all")));
+                await OnMain(() => Click(Find<StandardButton>(b => b.Text == "Select all weapons")));
                 var watch = System.Diagnostics.Stopwatch.StartNew();
                 await Planned();
                 Say($"everything planned in {watch.ElapsedMilliseconds} ms: {_session.Plan.Summary.Trips} trips, {_session.Plan.Summary.Stops} stops");
@@ -136,6 +137,44 @@ namespace LegendaryPlanner {
             } catch (Exception e) {
                 Say("FAILED " + e);
             }
+        }
+
+        /// <summary>The accessory Vision: its tab, a switch, and its route. Leaves only the weapons picked.</summary>
+        private async Task Vision() {
+            await Open("Vision");
+            await Picture("9d-vision-not-picked");
+            var picked = _session.State.Weapons.ToList();
+            await OnMain(() => Click(Find<StandardButton>(b => b.Text == "Add Vision to my route")));
+            var watch = System.Diagnostics.Stopwatch.StartNew();
+            await Planned();
+            int all = Order().Count;
+            Say($"Vision planned in {watch.ElapsedMilliseconds} ms: {_session.Plan.Summary.Trips} trips, {_session.Plan.Summary.Stops} stops");
+            await Picture("9e-vision");
+            await OnMain(() => Click(Find<Checkbox>(c => c.BasicTooltipText?.Contains("skyscale") == true)));
+            await Planned();
+            Say($"without the skyscale: {_session.Plan.Summary.Trips} trips, {Order().Count} of {all} steps");
+            if (Order().Count >= all) throw new InvalidOperationException("The switch did nothing");
+            await Picture("9f-vision-no-skyscale");
+            await OnMain(() => ScrollTo(Find<FormattedLabel>(l => l.Parent is FlowPanel p && p.Parent is UI.ScrollColumn && p.Top > 300)));
+            await Picture("9g-vision-scrolled");
+            // An account with the skyscale, where the masteries couldn't be read.
+            await OnMain(() => _session.SetProgress(new[] { new Core.AchievementProgress { Id = 4745, Done = true }, new Core.AchievementProgress { Id = 3988, Current = 12 }, new Core.AchievementProgress { Id = 4771, Current = 7 } }, true));
+            await Planned();
+            await Picture("9g2-vision-checked");
+            await OnMain(() => _session.SetProgress(null, true));
+            await OnMain(() => _session.Choose(new[] { Core.VisionData.Name }));
+            await Planned();
+            await Open("Route");
+            await Picture("9h-vision-route");
+            int buy = _session.Plan.Trips.FindIndex(t => t.Stops.Any(s => s.Fetches.Any()));
+            await OnMain(() => Click(Find<MenuItem>(m => m.Text.StartsWith($"{buy + 1}. "))));
+            await Picture("9i-vision-fetch");
+            await OnMain(() => Click(Find<MenuItem>(m => m.Text == "Finish up")));
+            await Picture("9j-vision-finish");
+            await Open("Weapons");
+            await Picture("9k-vision-picked");
+            await OnMain(() => _session.Choose(picked));
+            await Planned();
         }
 
         /// <summary>Drags the window through a few sizes, and checks that the text stays where it was scrolled to.</summary>
@@ -170,9 +209,9 @@ namespace LegendaryPlanner {
                     if (bar.Height != bar.AssociatedContainer.ContentRegion.Height - 20) throw new InvalidOperationException("A scroll bar has the wrong height");
                 await Picture(name);
             }
-            if (_window.Size != full || _window.Tabs.Count != 5 || _window.SelectedTab.Name != "Route") throw new InvalidOperationException("The window didn't come back as it was");
+            if (_window.Size != full || _window.Tabs.Count != 6 || _window.SelectedTab.Name != "Route") throw new InvalidOperationException("The window didn't come back as it was");
 
-            foreach (string tab in new[] { "Weapons", "On this map", "Crafted weapons", "About" }) {
+            foreach (string tab in new[] { "Weapons", "On this map", "Crafted weapons", "Vision", "About" }) {
                 await Open(tab);
                 await OnMain(() => Drag(new Point(420, 420)));
                 await Picture("17-small-" + tab.ToLowerInvariant().Replace(' ', '-'));

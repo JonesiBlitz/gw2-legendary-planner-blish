@@ -1,0 +1,140 @@
+{"weapons":["Vision"],"progress":[{"id":4745,"done":true},{"id":-21,"done":false,"bits":[0,1]}],"ticks":[],"off":[],"runs":60}
+summary weapons=1 stops=114/100 minimum=114 trips=18/12
+trip Dragonfall
+  make Vision/1 | 4762:trance | Buy: Trance Stone (100 Volatile Magic, from a Volatile Magic vendor in any Season 4 map)
+  stop Putting Out Fires | Burning Forest Waypoint [&BOYLAAA=] | Vision/1 | 4740:all | 
+  stop Collect resources for the war effort | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4757:6 | 
+  stop Verdance Falls, in the heart of Melandru's Chalice. | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4686:0 | 
+  stop The Mosswood, where Howling is heard on the wind. | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4686:6 | 
+  stop In Melandru's Chalice, an inlet betwixt great roots. | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4686:7 | 
+  stop A hidden grove in Melandru's Chalice. | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4686:8 | 
+  stop Champion Nature Elemental | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4708:6 | 
+  stop Cutting Weeds | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4715:all | 
+  stop Vision of Dragons: Aurene (Dragonfall) | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4757:1 | 
+  stop Vision of Allies: Zafirah | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4757:2 | 
+  stop Ley-infused champions, after the meta | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4757:3 4708:0 4708:1 4708:2 4708:3 4708:4 4708:8 4708:9 4708:10 4708:11 | Memory Essence Encapsulator (buy from a Volatile Magic vendor)
+  stop West of a lost wing. | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4686:1 | 
+  stop A mystical grotto in the Skein. | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4686:2 | 
+  stop Near the Pact, protected by three pairs of fangs. | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4686:3 | 
+  stop Near Pact and Skein, guarded by the trees. | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4686:4 | 
+  stop The Gnarlgrove, where Melandru sleeps. | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4686:5 | 
+  stop My Beautiful Infrastructure | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4687:all | 
+  stop Vision of Landscapes: Dragonfall | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4757:4 | 
+  stop Champion Abyssal | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4708:5 | 
+  stop Arbiter of the Dead | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4708:7 | 
+  stop Life in the Underworld | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4723:all | 
+trip Domain of Kourna
+  stop Vision of Dragons: Aurene (Kourna) | Allied Encampment Waypoint [&BFcLAAA=] | Vision/1 | 4760:1 | 
+  stop Vision of Allies: Blish | Allied Encampment Waypoint [&BFcLAAA=] | Vision/1 | 4760:2 | 
+  stop Vision of Landscapes: Domain of Kourna | Allied Encampment Waypoint [&BFcLAAA=] | Vision/1 | 4760:4 | 
+  stop Lady Camilla | Allied Encampment Waypoint [&BFcLAAA=] | Vision/1 | 4760:recipe | 
+  stop Troopmarshal Olori Ogun | Apizmic Grounds Waypoint [&BFALAAA=] | Vision/1 | 4760:3 | Memory Essence Encapsulator (buy from a Volatile Magic vendor)
+  stop Dance with the choya to assist Tebb's research | Apizmic Grounds Waypoint [&BFALAAA=] | Vision/1 | 4760:6 | 
+trip Domain of Istan
+  stop Vision of Landscapes: Domain of Istan | Astralarium Waypoint [&BPoKAAA=] | Vision/1 | 4765:4 | 
+  stop Yasna | Astralarium Waypoint [&BPoKAAA=] | Vision/1 | 4000:0 4000:1 4000:2 4000:3 4000:4 4000:5 4000:6 | 20 Kralkatite Ore, 10 Branded Residue, 15 Powdered Rose Quartz
+  stop Vision of Dragons: Aurene (Istan) | Chalon Docks Waypoint [&BAkLAAA=] | Vision/1 | 4765:1 | 
+  stop Vision of Allies: Taimi | Chalon Docks Waypoint [&BAkLAAA=] | Vision/1 | 4765:2 | 
+  stop Warden Amala | Chalon Docks Waypoint [&BAkLAAA=] | Vision/1 | 4765:3 | Memory Essence Encapsulator (buy from a Volatile Magic vendor)
+  stop Intercept the corpse caravan | Champion's Dawn Waypoint [&BBoLAAA=] | Vision/1 | 4765:6 | 
+trip Thunderhead Peaks
+  stop Vision of Allies: Caithe | History's End Waypoint [&BLsLAAA=] | Vision/1 | 4764:2 | 
+  stop Wrathbringer | History's End Waypoint [&BLsLAAA=] | Vision/1 | 4764:3 | Memory Essence Encapsulator (buy from a Volatile Magic vendor)
+  stop Defend the Zephyrites from the Branded | Moorage Waypoint [&BLoLAAA=] | Vision/1 | 4764:6 | 
+  stop Vision of Dragons: Aurene (Thunderhead Peaks) | Observation Deck Waypoint [&BLkLAAA=] | Vision/1 | 4764:1 | 
+  stop Forge Master Hilina | Observation Deck Waypoint [&BLkLAAA=] | Vision/1 | 4764:recipe | 
+  stop Vision of Landscapes: Thunderhead Peaks | Revolution's Heart Waypoint [&BKYLAAA=] | Vision/1 | 4764:4 | 
+trip Thunderhead Peaks
+  make Vision/1 | 4764:craft | Craft: 6 different Dragonsblood weapons
+  stop Forge Master Hilina (return) | Observation Deck Waypoint [&BLkLAAA=] | Vision/1 | 4764:5 | 
+trip Sandswept Isles
+  stop Olmakhan Songbook | Anniogel Encampment Waypoint [&BCULAAA=] | Vision/1 | 4144:5 | 
+  stop Vision of Dragons: Aurene (Sandswept Isles) | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4774:1 | 
+  stop Vision of Allies: Rox | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4774:2 | 
+  stop Vision of Landscapes: Sandswept Isles | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4774:4 | 
+  stop Catch as many fish as you can! | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4774:6 | 
+  stop Lorekeeper Rhosan | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4144:2 | 
+  stop Marlen | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4144:3 | 
+  stop Ewyn's Retreat | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4144:4 | 
+  stop Efi | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4144:1 4106:1 | 
+  stop Researcher Thale | Anniogel Encampment Waypoint [&BCULAAA=] | Vision/1 | 4106:8 | 
+  stop Old Stonehoof | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4106:2 | 
+  stop Ironshell | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4106:3 | 
+  stop Spirit of the Storm | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4106:4 | 
+  stop Defeat the rampaging elementals! | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4106:5 | 
+  stop Eerie Driftwood | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4106:6 | 
+  stop Nakis and Zohaqan's Tree | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4106:7 | 
+  stop Seneb the Desecrated | Anniogel Encampment Waypoint [&BCULAAA=] | Vision/1 | 4112:3 | 
+  stop Starcaller | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4112:2 | 
+trip Elon Riverlands
+  stop Zohaqan's Letter | Olishar's Oasis Camp Waypoint [&BCgKAAA=] | Vision/1 | 4112:5 | 
+trip Domain of Istan
+  make Vision/1 | 4765:craft | Craft: 6 different Astral weapons
+  stop Yasna (return) | Astralarium Waypoint [&BPoKAAA=] | Vision/1 | 4765:5 | 
+trip Sandswept Isles
+  stop Specimen Chamber | Anniogel Encampment Waypoint [&BCULAAA=] | Vision/1 | 4774:3 4112:4 4112:6 | Memory Essence Encapsulator (buy from a Volatile Magic vendor)
+  stop Efi (return) | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4112:1 4112:7 | 
+trip Sandswept Isles
+  stop Ethall | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4774:5 | 
+trip Jahai Bluffs
+  make Vision/1 | 4359:all | Finish: "A Star to Guide Us" Mastery (38 achievements)
+  stop Stop "Joko" from recruiting the Awakened! | Soul's Vendetta Waypoint [&BIMLAAA=] | Vision/1 | 4770:6 | 
+  stop Vision of Dragons: Aurene (Jahai) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4770:1 | 
+  stop Vision of Allies: Braham | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4770:2 | 
+  stop Death-Branded Shatterer | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4770:3 | Memory Essence Encapsulator (buy from a Volatile Magic vendor)
+  stop Amira (Sun's Refuge) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:0 | 
+  stop Trader Hyacinth | Yatendi Village Waypoint [&BH4LAAA=] | Vision/1 | 4770:0 | 
+  stop Vision of Landscapes: Jahai Bluffs | Yatendi Village Waypoint [&BH4LAAA=] | Vision/1 | 4770:4 | 
+  stop Ruined Memorial (Venta Pass) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:1 | 
+  stop Eladaar (Venta Pass) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:2 | 
+  stop Amira (Sun's Refuge) (return) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:3 | 
+  stop Second Spear Riyid | Reclaimed Chantry Waypoint [&BJkLAAA=] | Vision/1 | 4376:4 4376:5 | 
+  stop Eladaar's house | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:6 4376:7 | 
+  stop Eladaar (Mirza's Rest) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:8 | 
+  stop Amira (Sun's Refuge) (return) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:9 4376:buy-10 | 20 Orichalcum Ingots
+  stop Ruined Memorial (Wurmhaven) | Soul's Vendetta Waypoint [&BIMLAAA=] | Vision/1 | 4376:10 | Awakened Memorial 1 of 7
+  stop Amira (Sun's Refuge) (return) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:buy-11 | 20 Cured Hardened Leather Squares
+  stop Ruined Memorial (Yatendi Village) | Yatendi Village Waypoint [&BH4LAAA=] | Vision/1 | 4376:11 | Awakened Memorial 2 of 7
+  stop Amira (Sun's Refuge) (return) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:buy-12 | 20 Bolts of Gossamer
+  stop Ruined Memorial (Crescent's Prosperity) | Reclaimed Chantry Waypoint [&BJkLAAA=] | Vision/1 | 4376:12 | Awakened Memorial 3 of 7
+  stop Amira (Sun's Refuge) (return) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:buy-13 | 20 Ancient Wood Planks
+  stop Ruined Memorial (Reclaimed Chantry) | Reclaimed Chantry Waypoint [&BJkLAAA=] | Vision/1 | 4376:13 | Awakened Memorial 4 of 7
+  stop Amira (Sun's Refuge) (return) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:buy-14 | 20 Orichalcum Ingots
+  stop Ruined Memorial (Almorra's Stand) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:14 | Awakened Memorial 5 of 7
+  stop Amira (Sun's Refuge) (return) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:buy-15 | 20 Cured Hardened Leather Squares
+  stop Ruined Memorial (Central Brand Scar) | Yatendi Village Waypoint [&BH4LAAA=] | Vision/1 | 4376:15 | Awakened Memorial 6 of 7
+  stop Amira (Sun's Refuge) (return) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:buy-16 | 20 Bolts of Gossamer
+  stop Ruined Memorial (Venta Pass) (return) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:16 | Awakened Memorial 7 of 7
+  stop Eladaar (Soul's Vendetta) | Soul's Vendetta Waypoint [&BIMLAAA=] | Vision/1 | 4376:17 | 
+  stop Ruined Memorial (Venta Pass) (return) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4376:18 | 
+trip Jahai Bluffs
+  stop Amira (Sun's Refuge) (return) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4770:5 4376:19 | 
+trip Dragonfall
+  stop Traveling Elonian Trader | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4757:5 | 
+trip Domain of Istan
+  finish Vision/1 | 4765:0 4774:0 4760:0 4760:5 4764:0 4757:0 | Get: Heavy Corsair Turban (the "Daybreak" Mastery achievement, or the Domain of Istan Reward Track in PvP or WvW), Olmakhan Mantle (the "A Bug in the System" Mastery achievement, or the Sandswept Isles Reward Track in PvP or WvW), Heavy Corsair Jerkin (the "Long Live the Lich" Mastery achievement, or the Domain of Kourna Reward Track in PvP or WvW), Heavy Corsair Leggings (the "All or Nothing" Mastery achievement, or the Thunderhead Peaks Reward Track in PvP or WvW), Heavy Corsair Boots (the "War Eternal" Mastery achievement, or the Dragonfall Reward Track in PvP or WvW) · Craft: Banner of the Commander (Armorsmith, Leatherworker or Tailor 500)
+  stop Istan Insight: The Wobbling Skies | Astralarium Waypoint [&BPoKAAA=] | Vision/2 | 4771:k2 | 
+  stop Istan Insight: Pillar of the Faithless | Champion's Dawn Waypoint [&BBoLAAA=] | Vision/2 | 4771:k0 | 
+  stop Istan Insight: Colossus of Palawadan | Champion's Dawn Waypoint [&BBoLAAA=] | Vision/2 | 4771:k1 | 
+trip Domain of Kourna
+  stop Domain of Kourna Insight: Allied Encampment | Allied Encampment Waypoint [&BFcLAAA=] | Vision/2 | 4771:k3 | 
+  stop Domain of Kourna Insight: Dabiji Hollows | Allied Encampment Waypoint [&BFcLAAA=] | Vision/2 | 4771:k4 | 
+  stop Domain of Kourna Insight: Bokoss Prison Ruins | Allied Encampment Waypoint [&BFcLAAA=] | Vision/2 | 4771:k5 | 
+trip Thunderhead Peaks
+  stop Thunderhead Peaks Insight: Brechnar's Gauntlet | History's End Waypoint [&BLsLAAA=] | Vision/2 | 4771:k14 | 
+  stop Thunderhead Peaks Insight: Ironhammer Crossing | Observation Deck Waypoint [&BLkLAAA=] | Vision/2 | 4771:k11 | 
+  stop Thunderhead Peaks Insight: Shattered Bay | Revolution's Heart Waypoint [&BKYLAAA=] | Vision/2 | 4771:k12 | 
+  stop Niles | Revolution's Heart Waypoint [&BKYLAAA=] | Vision/2 | 4771:k13 | 
+trip Dragonfall
+  stop Dragonfall Insight: Scorched Cliffs Treetop | Burning Forest Waypoint [&BOYLAAA=] | Vision/2 | 4771:k15 | 
+  stop Dragonfall Insight: Gnarlgrove Overlook | Pact Command Waypoint [&BN4LAAA=] | Vision/2 | 4771:k18 | 
+  stop Dragonfall Insight: Dragon's Snare | Pact Command Waypoint [&BN4LAAA=] | Vision/2 | 4771:k19 | 
+  stop Dragonfall Insight: Grenth's Teeth Coastline | The Underworld Waypoint [&BNELAAA=] | Vision/2 | 4771:k16 | 
+  stop Dragonfall Insight: Skyscale Eyrie | The Underworld Waypoint [&BNELAAA=] | Vision/2 | 4771:k17 | 
+trip Jahai Bluffs
+  stop Jahai Insight: Crescent's Prosperity | Reclaimed Chantry Waypoint [&BJkLAAA=] | Vision/2 | 4771:k6 | 
+  stop Jahai Insight: Harpy Rock | Reclaimed Chantry Waypoint [&BJkLAAA=] | Vision/2 | 4771:k7 | 
+  stop Jahai Insight: Fang of the Dragon | Soul's Vendetta Waypoint [&BIMLAAA=] | Vision/2 | 4771:k8 | 
+  stop Jahai Insight: Scar Overlook | Venta Pass Waypoint [&BJMLAAA=] | Vision/2 | 4771:k9 | 
+  stop Jahai Insight: Talon of the Dragon | Yatendi Village Waypoint [&BH4LAAA=] | Vision/2 | 4771:k10 | 
+end Vision/2 | 0:forge | Mystic Forge: Vision (Glimpse, Mystic Tribute, Gift of Prescience and Gift of Arid Mastery)

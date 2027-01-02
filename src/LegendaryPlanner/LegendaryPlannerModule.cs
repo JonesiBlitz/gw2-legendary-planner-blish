@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.ComponentModel.Composition;
 using System.IO;
 using System.Linq;
@@ -72,7 +73,7 @@ namespace LegendaryPlanner {
 
         protected override void OnModuleLoaded(EventArgs e) {
             _window = new PlannerWindow(_session, ModuleParameters.ContentsManager, () => ReadProgress(true));
-            _icon = new CornerIcon(_iconTexture, "Legendary precursor planner");
+            _icon = new CornerIcon(_iconTexture, "Legendary planner");
             _icon.Click += (_, _) => _window.ToggleWindow();
 
             ModuleParameters.Gw2ApiManager.SubtokenUpdated += OnSubtokenUpdated;
@@ -89,7 +90,7 @@ namespace LegendaryPlanner {
 
         // ── Account progress ─────────────────────────────────────────────────
 
-        private void OnSubtokenUpdated(object sender, ValueEventArgs<System.Collections.Generic.IEnumerable<TokenPermission>> e) => OnUiThread(() => ReadProgress(false));
+        private void OnSubtokenUpdated(object sender, ValueEventArgs<IEnumerable<TokenPermission>> e) => OnUiThread(() => ReadProgress(false));
 
         private void OnUseProgressChanged(object sender, ValueChangedEventArgs<bool> e) => OnUiThread(() => {
             if (e.NewValue) ReadProgress(true);
@@ -112,12 +113,13 @@ namespace LegendaryPlanner {
             _session.SetProgressMessage("Reading your progress…");
             try {
                 var achievements = await api.Gw2ApiClient.V2.Account.Achievements.GetAsync();
-                var entries = achievements.Select(a => new AchievementProgress { Id = a.Id, Done = a.Done, Bits = a.Bits?.ToList(), Unlocked = a.Unlocked == true }).ToList();
+                var masteries = await ReadMasteries();
+                var entries = achievements.Select(a => new AchievementProgress { Id = a.Id, Done = a.Done, Bits = a.Bits?.ToList(), Unlocked = a.Unlocked == true, Current = a.Current }).ToList();
                 OnUiThread(() => {
                     _reading = false;
                     if (!_useProgress.Value) return; // switched off meanwhile
                     // Later automatic reads don't reshuffle a route you are in the middle of.
-                    _session.SetProgress(entries, asked || !_readOnce);
+                    _session.SetProgress(entries, asked || !_readOnce, masteries);
                     _readOnce = true;
                 });
             } catch (Exception e) {
@@ -126,6 +128,17 @@ namespace LegendaryPlanner {
                     _reading = false;
                     _session.SetProgressMessage("Couldn't read your progress from the Guild Wars 2 API. Try again in a moment.");
                 });
+            }
+        }
+
+        /// <summary>Only Vision needs them, so without an answer the rest is still worth having.</summary>
+        private async Task<List<AchievementProgress>> ReadMasteries() {
+            try {
+                var masteries = await ModuleParameters.Gw2ApiManager.Gw2ApiClient.V2.Account.Masteries.GetAsync();
+                return masteries.Select(m => AchievementProgress.OfMastery(m.Id, m.Level)).ToList();
+            } catch (Exception e) {
+                Logger.Warn(e, "Couldn't read account masteries.");
+                return null;
             }
         }
 

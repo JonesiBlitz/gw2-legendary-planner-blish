@@ -40,7 +40,7 @@ namespace LegendaryPlanner.UI {
             }
 
             if (Session.Plan == null) {
-                Ui.Write(Page, width, Session.IsPlanning ? "Working out your route…" : "There is no route yet. Pick weapons in the Weapons tab.");
+                Ui.Write(Page, width, Session.IsPlanning ? "Working out your route…" : "There is no route yet. Pick legendaries in the Weapons tab.");
                 return;
             }
 
@@ -61,7 +61,7 @@ namespace LegendaryPlanner.UI {
             if (later.Count == 0) return;
             Ui.Write(Page, width, Ui.Strong("Later on this map", Ui.Heading));
             foreach (var s in later)
-                Ui.Write(Page, width, TripLink(s), "  ", Ui.Wiki(Text.PageOf(s.Stop.Target), s.Stop.Target), Ui.Fine($"  Waits for: {Text.Some(s.WaitingFor)}"));
+                Ui.Write(Page, width, TripLink(s), "  ", Ui.Wiki(Session.Route.PageOf(s.Stop.Target), s.Stop.Target), Ui.Fine($"  Waits for: {Text.Some(s.WaitingFor)}"));
         }
 
         private void Add(int width, StopHere here) {

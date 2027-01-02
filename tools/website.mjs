@@ -21,4 +21,5 @@ export function readData(folder, file) {
   return JSON.parse(text.slice(text.indexOf("export default ") + 15).trim().replace(/;$/, ""));
 }
 
-export const importCore = (folder) => import(pathToFileURL(join(folder, "web", "legendary-core.js")).href);
+export const importWeb = (folder, file) => import(pathToFileURL(join(folder, "web", file)).href);
+export const importCore = (folder) => importWeb(folder, "legendary-core.js");

@@ -1,0 +1,157 @@
+{"weapons":["Kraitkin","The Flameseeker Prophecies","The Minstrel","The Moot","Vision"],"progress":[{"id":2296,"done":false,"bits":[0,4,5,8,9,14,16,17,19,20],"unlocked":true},{"id":2479,"done":false,"bits":[0,2,3,8,10,11],"unlocked":true},{"id":2390,"done":false,"bits":[2,5,7,11],"unlocked":true},{"id":2536,"done":true},{"id":2313,"done":true},{"id":2213,"done":false,"bits":[2,5,6,11]},{"id":2242,"done":false,"bits":[2,3,4,5,6,8,10,11,18,20,26,29,30,31,32],"unlocked":true},{"id":2177,"done":false,"unlocked":true},{"id":2291,"done":false,"bits":[1,3,8,9,10],"unlocked":true},{"id":2374,"done":false,"bits":[5,10,12,13,14,15,19,21,28,30,34],"unlocked":true},{"id":4762,"done":false,"bits":[],"unlocked":true,"current":1},{"id":4760,"done":false,"bits":[3,4,5,6],"unlocked":true,"current":2},{"id":4770,"done":true},{"id":4764,"done":true},{"id":4106,"done":true},{"id":4112,"done":true},{"id":4376,"done":true},{"id":4708,"done":true},{"id":4715,"done":false,"bits":[],"unlocked":true,"current":1},{"id":4714,"done":true},{"id":4707,"done":true},{"id":4719,"done":true},{"id":4667,"done":false,"bits":[0,3,6,11,13],"unlocked":true,"current":0},{"id":4712,"done":true},{"id":4724,"done":false,"bits":[0,2,3,4],"unlocked":true,"current":1},{"id":4684,"done":false,"bits":[1,2,3],"unlocked":true,"current":1},{"id":4695,"done":true},{"id":4711,"done":true},{"id":4694,"done":false,"bits":[0,1,2,4],"unlocked":false,"current":1},{"id":4733,"done":true},{"id":4675,"done":true},{"id":4692,"done":true},{"id":4745,"done":true}],"ticks":["2483:3","2483:4","2522:5","2296:2","2296:8","2479:2","2390:2","2390:5","2390:10","2536:0","2536:7","2536:11","2536:31","2313:10","2213:8","2213:10","2242:13","2242:16","2242:20","2291:2","2374:0","2374:2","2374:24","4760:2","4760:5","4760:recipe","4770:1","4764:5","4000:4","4000:5","4106:5","4376:3","4376:12","4376:13","4376:18","4708:6","4708:11","4714:3","4707:1","4707:3","4707:9","4707:10","4719:0","4719:3","4667:0","4667:1","4667:2","4666:8","4666:9","4684:0","4684:1","4746:1","4704:0","4693:1","4671:7","4671:9","4671:10","4725:11","4725:13","4725:drop-7","4725:drop-11","4733:0","4675:wait","4692:3","4692:4","4710:1","4710:2","4662:1","4662:2","4668:4","4668:13","4771:k2","4771:k7","4771:k10"],"off":["astral","elegy","mist"],"runs":40}
+summary weapons=5 stops=102/103 minimum=101 trips=44/63
+trip Dry Top
+  finish The Minstrel/2 | 2213:0 2213:1 2213:3 2213:4 2213:7 2213:9 | Craft: Basic Elder Focus Requisition, The Art of Woodworking: Focus Core Edition, The Art of Woodworking: Focus Casing Edition, Balanced Focus Casing · Get: Old World Magics: Focus Edition (Requires 100 Obsidian Shards), Stabilizing Magics: Focus Edition (Requires 25 Stabilizing Matrices)
+  stop Song of the Zephyrites | - - | The Minstrel/3 | 2242:28 | 
+  stop Colocal | - - | The Moot/1 | 2177:1 | 
+  stop Dune Soarer | Restoration Refuge Waypoint [&BIgHAAA=] | Kraitkin/1 | 2483:2 | 
+trip Lion's Arch
+  stop Wreckage of the Breachmaker | Claw Island Portage Waypoint [&BA8EAAA=] | The Flameseeker Prophecies/1 | 2479:6 | Anthology of Villains (craft)
+  stop Peneloopee | Claw Island Portage Waypoint [&BA8EAAA=] | The Minstrel/3 | 2242:23 | 
+trip Fireheart Rise
+  stop Ice Drake Broodmother | Rustbowl Waypoint [&BB4CAAA=] | The Moot/1 | 2177:7 | 
+trip Fields of Ruin
+  stop River Drake Broodmother | Fangfury Watch Waypoint [&BEwBAAA=] | The Moot/1 | 2177:11 | 
+  stop Veteran Giant Devourer | Thunderbreak Waypoint [&BD4EAAA=] | The Moot/1 | 2177:2 | 
+trip Instances and other places
+  stop Breeze Rider | - - | Kraitkin/1 | 2483:1 | 
+  stop Jellyfish | - - | Kraitkin/1 | 2483:5 | 
+  stop Ice Wurm | - - | The Moot/1 | 2177:4 | 
+trip Timberline Falls
+  stop Champion Frainn | Ogduk Waypoint [&BE0CAAA=] | The Flameseeker Prophecies/1 | 2479:13 | Anthology of Villains (craft)
+  stop Coddler's Cove | Okarinoo Waypoint [&BEYCAAA=] | The Minstrel/3 | 2242:21 | 
+trip Sandswept Isles
+  make Vision/1 | -21:1 | Train: Rift Repair (Skyscale mastery, level 2)
+  stop Specimen Chamber | Anniogel Encampment Waypoint [&BCULAAA=] | Vision/1 | 4774:3 | Memory Essence Encapsulator (buy from a Volatile Magic vendor)
+  stop Vision of Dragons: Aurene (Sandswept Isles) | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4774:1 | 
+  stop Vision of Allies: Rox | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4774:2 | 
+  stop Vision of Landscapes: Sandswept Isles | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4774:4 | 
+  stop Ethall | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4774:5 | 
+  stop Catch as many fish as you can! | Atholma Waypoint [&BEMLAAA=] | Vision/1 | 4774:6 | 
+trip Blazeridge Steppes
+  stop Salamander Drake Broodmother | Brandview Waypoint [&BAQCAAA=] | The Moot/1 | 2177:13 | 
+  stop Cave Troll | Expanse Waypoint [&BP4BAAA=] | The Moot/1 | 2177:0 | 
+trip Mount Maelstrom
+  stop Dierdre's Steps | Crucible of Eternity Waypoint [&BEIFAAA=] | The Minstrel/3 | 2242:1 | Cantle of Sky
+trip Straits of Devastation
+  stop Champion Risen Drake Broodmother | Underbelly Waypoint [&BFkGAAA=] | The Moot/1 | 2177:10 | 
+trip Wayfarer Foothills
+  stop Champion Svanir Shaman Chief | Vendrake's Homestead Waypoint [&BH4BAAA=] | The Flameseeker Prophecies/1 | 2479:12 | Anthology of Villains (craft)
+  stop Burrisson the Blue | Zelechor Hot Springs Waypoint [&BHcBAAA=] | The Minstrel/3 | 2242:27 | 
+trip Iron Marches
+  stop Champion Drakin Cinderspire | Gladefall Waypoint [&BO4BAAA=] | The Flameseeker Prophecies/1 | 2479:5 | Anthology of Villains (craft)
+trip Gendarran Fields
+  stop Wiley Pirate | Almuten Waypoint [&BJQBAAA=] | The Minstrel/3 | 2242:19 | 
+trip Southsun Cove
+  stop Reef Rider | - - | Kraitkin/1 | 2483:0 | 
+  stop Reef Drake Broodmother | - - | The Moot/1 | 2177:9 | 
+  stop Legendary Karka Queen | Camp Karka Waypoint [&BNcGAAA=] | The Moot/1 | 2177:6 | 
+  stop Champion Reef Shark | Pearl Islet Waypoint [&BNUGAAA=] | The Moot/1 | 2177:3 | 
+trip Domain of Istan
+  stop Vision of Landscapes: Domain of Istan | Astralarium Waypoint [&BPoKAAA=] | Vision/1 | 4765:4 | 
+  stop Yasna | Astralarium Waypoint [&BPoKAAA=] | Vision/1 | 4765:5 | 
+  stop Vision of Dragons: Aurene (Istan) | Chalon Docks Waypoint [&BAkLAAA=] | Vision/1 | 4765:1 | 
+  stop Vision of Allies: Taimi | Chalon Docks Waypoint [&BAkLAAA=] | Vision/1 | 4765:2 | 
+  stop Warden Amala | Chalon Docks Waypoint [&BAkLAAA=] | Vision/1 | 4765:3 | Memory Essence Encapsulator (buy from a Volatile Magic vendor)
+  stop Intercept the corpse caravan | Champion's Dawn Waypoint [&BBoLAAA=] | Vision/1 | 4765:6 | 
+trip Frostgorge Sound
+  stop Arctic Jellyfish | - - | Kraitkin/1 | 2483:6 | 
+  stop Shattered Ice Ruins | Ice Floe Waypoint [&BH4CAAA=] | The Minstrel/3 | 2242:7 | 
+trip Kessex Hills
+  finish Kraitkin/2 | 2522:0 2522:1 2522:2 2522:3 2522:4 2522:6 2522:7 2522:8 | Craft: Weighted Trident Head, Balanced Trident Shaft · Get: Desert Magics: Trident Edition, Jungle Magics: Trident Edition, Old World Magics: Trident Edition, Stabilizing Magics: Trident Edition · Buy: Kraitkin Vol. 2 · Craft, then salvage: Venom Experiment
+  make Kraitkin/3 | 2296:1 | Craft: Krait Focusing Crystal
+  stop Help Aria Venom slay Draithor the Drill | Delanian Waypoint [&BAgAAAA=] | The Flameseeker Prophecies/1 | 2479:7 | Anthology of Villains (craft)
+  stop The Blood Witch | Ireko Tradecamp Waypoint [&BAoAAAA=] | Kraitkin/3 | 2296:15 | 
+  stop Krait's Larder | Overlake Haven Waypoint [&BBMAAAA=] | Kraitkin/3 | 2296:3 | Krait Focusing Crystal
+trip Fractals of the Mists
+  stop Molten Boss Fractal | - - | The Flameseeker Prophecies/1 | 2479:1 | Anthology of Villains (craft)
+  stop Underground Facility Fractal | - - | The Minstrel/3 | 2242:24 | 
+  stop Aquatic Ruins Fractal | - - | Kraitkin/3, The Moot/1 | 2296:12 2177:5 | Krait Focusing Crystal
+trip Bloodtide Coast
+  stop Covington's Sea Song | Archen Foreland Waypoint [&BKMBAAA=] | The Minstrel/3 | 2242:17 | 
+  stop Flooded Castavall | Castavall Waypoint [&BK4BAAA=] | Kraitkin/3 | 2296:11 | Krait Focusing Crystal
+  stop Admiral Taidha Covington | Laughing Gull Waypoint [&BKgBAAA=] | The Flameseeker Prophecies/1 | 2479:4 | Anthology of Villains (craft)
+trip Sparkfly Fen
+  stop Splintered Coast | Brooloonu Waypoint [&BNEBAAA=] | Kraitkin/3 | 2296:18 | 
+trip Caledon Forest
+  stop Soggorsort | Hamlet of Annwen Waypoint [&BD8BAAA=] | The Minstrel/3 | 2242:0 | 
+  stop Quetzal Bay | Kraitbane Haven Waypoint [&BEABAAA=] | Kraitkin/3 | 2296:6 | Krait Focusing Crystal
+  stop Locate and kill the transformed krait witch | Sperrins Waypoint [&BDkBAAA=] | Kraitkin/3 | 2296:13 | 
+  stop Stormwreck Deeps | Titan's Staircase Waypoint [&BD0BAAA=] | Kraitkin/3 | 2296:7 | Krait Focusing Crystal
+trip Metrica Province
+  stop Marsh Drake Broodmother | Hydrone Unit Waypoint [&BPcEAAA=] | The Moot/1 | 2177:8 | 
+  stop Fisher's Beach Bend | Michotl Grounds Waypoint [&BLEEAAA=] | Kraitkin/3 | 2296:10 | Krait Focusing Crystal
+trip Cursed Shore
+  stop Maklain the Minstrel | Meddler's Waypoint [&BB4DAAA=] | The Minstrel/3 | 2242:9 | 
+trip Snowden Drifts
+  stop King Jalis's Refuge | Highpass Haven Waypoint [&BLUAAAA=] | The Minstrel/3 | 2242:15 | The Minstrel's Song, Marriner's Horn (buy), Musical Harp (buy), Musical Lute (buy), Musical Verdarach (buy), Unbreakable Choir Bell, Learn the Minstrel's Song
+trip Plains of Ashford
+  stop Rock Drake Broodmother | Feritas Waypoint [&BJcDAAA=] | The Moot/1 | 2177:12 | 
+  stop Human's Lament | Watchcrag Tower Waypoint [&BIgBAAA=] | The Minstrel/3 | 2242:12 | Learn the Minstrel's Song
+trip Brisban Wildlands
+  finish The Moot/2 | 2291:0 2291:4 2291:5 2291:6 2291:7 2291:11 2291:12 2291:13 | Craft: Basic Mithril Mace Requisition, Balanced Mace Haft · Get: Superior Mace Forging Tools, Desert Magics: Mace Edition (Requires 1000 Bandit Crests), Jungle Magics: Mace Edition (Requires 400 Geodes), Stabilizing Magics: Mace Edition (Requires 25 Stabilizing Matrices) · Buy: The Moot Vol. 2 · Craft, then salvage: The Energizer Experiment
+  stop Skritt King | East End Waypoint [&BGAAAAA=] | The Moot/3 | 2374:26 | 
+  stop Champion Demagogue | Triforge Point Waypoint [&BGQAAAA=] | The Flameseeker Prophecies/1 | 2479:9 | Anthology of Villains (craft)
+trip Southsun Cove
+  stop Legendary Karka Queen | Camp Karka Waypoint [&BNcGAAA=] | The Moot/3 | 2374:4 | 
+trip Metrica Province
+  stop Fire Elemental | Muridian Waypoint [&BEcAAAA=] | The Moot/3 | 2374:1 | 
+trip Hoelbrak
+  stop Lost Spirits' Hallow | Legends Waypoint [&BIwDAAA=] | The Moot/3 | 2374:17 | Draught of Hunter's Ale (buy)
+trip Malchor's Leap
+  stop Cathedral of Eternal Radiance | Lyssa Waypoint [&BK0CAAA=] | The Moot/3 | 2374:23 | 
+  stop Cathedral of Zephyrs | Tempest Waypoint [&BLACAAA=] | The Moot/3 | 2374:20 | 
+trip Frostgorge Sound
+  stop Jormag | Highpeaks Waypoint [&BIICAAA=] | The Moot/3 | 2374:32 | 
+trip Caledon Forest
+  stop Morgan's Spiral | Spiral Waypoint [&BDUBAAA=] | The Minstrel/3 | 2242:14 | The Minstrel's Song, Marriner's Horn (buy), Musical Harp (buy), Musical Lute (buy), Musical Verdarach (buy), Unbreakable Choir Bell, Learn the Minstrel's Song
+trip Divinity's Reach
+  stop Queen Jennah | Palace Waypoint [&BCkDAAA=] | The Moot/3 | 2374:25 | 
+  stop Seraph Headquarters | Palace Waypoint [&BCkDAAA=] | The Moot/3 | 2374:27 | 
+trip Harathi Hinterlands
+  stop Modniir Ulgoth | Cloven Hoof Waypoint [&BLEAAAA=] | The Moot/3 | 2374:3 | 
+trip Cursed Shore
+  stop Temple of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | The Moot/3 | 2374:22 | 
+trip Diessa Plateau
+  stop Oxnard Bonestrap | Butcher's Block Waypoint [&BF8BAAA=] | The Moot/3 | 2374:16 | 
+  stop Anya Fairmind | Nolan Waypoint [&BN4AAAA=] | The Minstrel/3 | 2242:22 | 
+trip Lornar's Pass
+  stop Ogden Stonehealer | Durmand Priory Waypoint [&BOkAAAA=] | The Minstrel/3 | 2242:25 | 
+  stop The Durmand Priory | Durmand Priory Waypoint [&BOkAAAA=] | The Moot/3 | 2374:18 | 
+  stop Ravenbeak Shrine | Mistriven Waypoint [&BJkBAAA=] | The Moot/3 | 2374:29 | Fireworks (buy)
+  stop Wolfpaw Shrine | Vanjir's Stead Waypoint [&BOUAAAA=] | The Moot/3 | 2374:31 | Fireworks (buy)
+trip Dragonfall
+  stop Collect resources for the war effort | Melandru's Lost Domain Waypoint [&BNILAAA=] | Vision/1 | 4757:6 | 
+  stop Vision of Dragons: Aurene (Dragonfall) | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4757:1 | 
+  stop Vision of Allies: Zafirah | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4757:2 | 
+  stop Ley-infused champions, after the meta | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4757:3 | Memory Essence Encapsulator (buy from a Volatile Magic vendor)
+  stop Traveling Elonian Trader | Pact Command Waypoint [&BN4LAAA=] | Vision/1 | 4757:5 | 
+  stop Vision of Landscapes: Dragonfall | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4757:4 | 
+trip Domain of Kourna
+  stop Vision of Dragons: Aurene (Kourna) | Allied Encampment Waypoint [&BFcLAAA=] | Vision/1 | 4760:1 | 
+trip Dragonfall
+  finish Vision/1 | 4765:0 4774:0 4760:0 4757:0 | Get: Heavy Corsair Turban (the "Daybreak" Mastery achievement, or the Domain of Istan Reward Track in PvP or WvW), Olmakhan Mantle (the "A Bug in the System" Mastery achievement, or the Sandswept Isles Reward Track in PvP or WvW), Heavy Corsair Jerkin (the "Long Live the Lich" Mastery achievement, or the Domain of Kourna Reward Track in PvP or WvW), Heavy Corsair Boots (the "War Eternal" Mastery achievement, or the Dragonfall Reward Track in PvP or WvW)
+  stop Dragonfall Insight: Scorched Cliffs Treetop | Burning Forest Waypoint [&BOYLAAA=] | Vision/2 | 4771:k15 | 
+  stop Dragonfall Insight: Gnarlgrove Overlook | Pact Command Waypoint [&BN4LAAA=] | Vision/2 | 4771:k18 | 
+  stop Dragonfall Insight: Dragon's Snare | Pact Command Waypoint [&BN4LAAA=] | Vision/2 | 4771:k19 | 
+  stop Dragonfall Insight: Grenth's Teeth Coastline | The Underworld Waypoint [&BNELAAA=] | Vision/2 | 4771:k16 | 
+  stop Dragonfall Insight: Skyscale Eyrie | The Underworld Waypoint [&BNELAAA=] | Vision/2 | 4771:k17 | 
+trip Thunderhead Peaks
+  stop Thunderhead Peaks Insight: Brechnar's Gauntlet | History's End Waypoint [&BLsLAAA=] | Vision/2 | 4771:k14 | 
+  stop Thunderhead Peaks Insight: Ironhammer Crossing | Observation Deck Waypoint [&BLkLAAA=] | Vision/2 | 4771:k11 | 
+  stop Thunderhead Peaks Insight: Shattered Bay | Revolution's Heart Waypoint [&BKYLAAA=] | Vision/2 | 4771:k12 | 
+  stop Niles | Revolution's Heart Waypoint [&BKYLAAA=] | Vision/2 | 4771:k13 | 
+trip Jahai Bluffs
+  stop Jahai Insight: Crescent's Prosperity | Reclaimed Chantry Waypoint [&BJkLAAA=] | Vision/2 | 4771:k6 | 
+  stop Jahai Insight: Fang of the Dragon | Soul's Vendetta Waypoint [&BIMLAAA=] | Vision/2 | 4771:k8 | 
+  stop Jahai Insight: Scar Overlook | Venta Pass Waypoint [&BJMLAAA=] | Vision/2 | 4771:k9 | 
+trip Domain of Kourna
+  stop Domain of Kourna Insight: Allied Encampment | Allied Encampment Waypoint [&BFcLAAA=] | Vision/2 | 4771:k3 | 
+  stop Domain of Kourna Insight: Dabiji Hollows | Allied Encampment Waypoint [&BFcLAAA=] | Vision/2 | 4771:k4 | 
+  stop Domain of Kourna Insight: Bokoss Prison Ruins | Allied Encampment Waypoint [&BFcLAAA=] | Vision/2 | 4771:k5 | 
+trip Domain of Istan
+  stop Istan Insight: Pillar of the Faithless | Champion's Dawn Waypoint [&BBoLAAA=] | Vision/2 | 4771:k0 | 
+  stop Istan Insight: Colossus of Palawadan | Champion's Dawn Waypoint [&BBoLAAA=] | Vision/2 | 4771:k1 | 
+end The Flameseeker Prophecies/2 | 2390:0 2390:1 2390:3 2390:4 2390:6 2390:8 2390:9 2390:12 | Craft: The Art of Forging: Shield Boss Edition, Weighted Shield Boss, Balanced Shield Backing, Superior Shield Forging Tools · Get: Jungle Magics: Shield Edition (Requires 400 Geodes), Ancient Water Magics: Shield Edition (Requires 100 Karka Shells), Herbal Magics: Shield Edition (Requires 25 Passion Flowers) · Craft, then salvage: The Chosen Experiment
+end The Moot/3 | 2374:6 2374:7 2374:8 2374:9 2374:11 2374:33 | Get: Honeypot Ant · Buy the recipe and craft: Indigo Mushroom Milkshake, Mashed Purple Potatoes, Plate of Mushrooms Yakkington, Piece of Undersea Wurm Sushi · Buy: The Moot Vol. 3
+end Vision/2 | 0:forge | Mystic Forge: Vision (Glimpse, Mystic Tribute, Gift of Prescience and Gift of Arid Mastery)

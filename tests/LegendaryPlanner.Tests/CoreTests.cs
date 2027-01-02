@@ -82,7 +82,7 @@ namespace LegendaryPlanner.Tests {
 
         [Fact]
         public void EveryMapHasAnId() {
-            foreach (var place in TestData.Route.Places.Values.Where(p => p.Area != "Instances and other places"))
+            foreach (var place in TestData.Route.Places.Values.Where(p => p.Area != "Instances and other places" && !p.Area.StartsWith("Crystal Desert, wherever")))
                 Assert.NotEmpty(TestData.Route.MapIds[place.Area]);
             foreach (string zone in TestData.Crafted.Vendors.SelectMany(v => v.Zones)) Assert.NotEmpty(TestData.Route.MapIds[zone]);
             Assert.Equal("Queensdale", Guide.NameOf(15));
@@ -183,8 +183,14 @@ namespace LegendaryPlanner.Tests {
         [Fact]
         public void WikiLinksAreEscaped() {
             Assert.Equal("https://wiki.guildwars2.com/wiki/Rising_Stars_%28trophy%29", Text.WikiUrl("Rising Stars (trophy)"));
-            Assert.Equal("Ice Elemental", Text.PageOf("Ice Elemental (Snowden Drifts)"));
-            Assert.All(TestData.Notes.Values.Where(n => n.Page != null), n => Assert.True(Uri.IsWellFormedUriString(Text.WikiUrl(n.Page), UriKind.Absolute)));
+            Assert.Equal("Ice Elemental", TestData.Route.PageOf("Ice Elemental (Snowden Drifts)"));
+            Assert.All(TestData.Notes.Values.Where(n => n.Page != null), n => {
+                // Not Uri.IsWellFormedUriString: it rejects an escaped dash together with an apostrophe, which is fine.
+                string url = Text.WikiUrl(n.Page);
+                Assert.Matches(@"^https://wiki\.guildwars2\.com/wiki/[\w%.'()!*~-]+$", url);
+                Assert.DoesNotMatch(@"[^\x21-\x7e]", url);
+                Assert.Equal(n.Page, Uri.UnescapeDataString(new Uri(url).AbsoluteUri.Substring("https://wiki.guildwars2.com/wiki/".Length)).Replace('_', ' '));
+            });
         }
 
         [Fact]

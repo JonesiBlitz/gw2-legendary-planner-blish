@@ -120,16 +120,16 @@ namespace LegendaryPlanner.UI {
         private Span Message() {
             if (Session.IsPlanning) return "Working out your route…";
             if (Session.PlanError != null) return $"Couldn't build the route: {Session.PlanError}";
-            if (Session.HasCollectionWeapon) return "Nothing left to do for the weapons you picked.";
+            if (Session.HasCollectionWeapon) return "Nothing left to do for what you picked.";
             return Session.State.Weapons.Count > 0
                 ? "The weapons you picked are crafted ones: see the Crafted weapons tab."
-                : "Pick one or more weapons in the Weapons tab to get a route.";
+                : "Pick one or more legendaries in the Weapons tab to get a route.";
         }
 
         private IEnumerable<Span> Summary(int room) {
             var s = Plan.Summary;
             yield return Ui.Strong($"{Text.Count(s.Trips, "map trip")}, {Text.Count(s.Stops, "stop")}");
-            if (room > 580 && s.Weapons > 1 && s.TripsSeparately > s.Trips) yield return Ui.Fine($"   One weapon at a time: {Text.Count(s.TripsSeparately, "trip")}, {Text.Count(s.StopsSeparately, "stop")}.");
+            if (room > 580 && s.Weapons > 1 && !Session.HasVision && s.TripsSeparately > s.Trips) yield return Ui.Fine($"   One weapon at a time: {Text.Count(s.TripsSeparately, "trip")}, {Text.Count(s.StopsSeparately, "stop")}.");
         }
 
         // ── One trip ─────────────────────────────────────────────────────────
@@ -157,7 +157,7 @@ namespace LegendaryPlanner.UI {
                 Ui.Write(_trip, width, Ui.Strong("Before you go", Ui.Heading));
                 foreach (var p in trip.Finish) Prepare(width, "Finish", p);
                 foreach (var stage in trip.Unlock) Unlock(width, stage);
-                foreach (var p in trip.Make) Prepare(width, "Make for", p);
+                foreach (var p in trip.Make) Prepare(width, p.Stage.Weapon == VisionData.Name ? "First, for" : "Make for", p); // also things to buy or wait for
                 Ui.Write(_trip, width, Ui.Strong("Then, on the map", Ui.Heading));
             }
             foreach (var stop in trip.Stops) _rows.Add(StopRow.Add(_trip, width, Session, stop));

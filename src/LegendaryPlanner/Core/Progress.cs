@@ -4,37 +4,84 @@ using System.Linq;
 
 namespace LegendaryPlanner.Core {
 
-    /// <summary>One entry of /v2/account/achievements.</summary>
+    /// <summary>One entry of /v2/account/achievements, or a mastery track written as if it were one.</summary>
     public sealed class AchievementProgress {
         public int Id { get; set; }
         public bool Done { get; set; }
         public List<int> Bits { get; set; }
         public bool Unlocked { get; set; }
+        /// <summary>How far along it is, for one that counts something.</summary>
+        public int Current { get; set; }
+
+        /// <summary>A mastery track gets its id below zero, and a finished step for every level that is trained.</summary>
+        /// <param name="level">As /v2/account/masteries has it: 0 when the first one is trained.</param>
+        public static AchievementProgress OfMastery(int id, int level) => new() { Id = -id, Bits = Enumerable.Range(0, level + 1).ToList() };
     }
 
     /// <summary>What is still to do: account progress plus the steps ticked by hand.</summary>
     public sealed class Progress {
-        private static readonly HashSet<string> Nothing = new();
-
         private readonly Dictionary<int, AchievementProgress> _account = new();
         private readonly Dictionary<int, HashSet<string>> _bits = new();
         private readonly HashSet<string> _ticks;
+        private readonly VisionData _vision;
+        private readonly Dictionary<string, GroupState> _groups = new();
 
         /// <param name="ticks">Copied, so the planner thread never sees a set that is being changed.</param>
-        public Progress(IEnumerable<AchievementProgress> account = null, IEnumerable<string> ticks = null) {
+        /// <param name="vision">Without it, every prerequisite of Vision is still to do.</param>
+        /// <param name="off">The prerequisites the player left out.</param>
+        public Progress(IEnumerable<AchievementProgress> account = null, IEnumerable<string> ticks = null, VisionData vision = null, ICollection<string> off = null) {
             foreach (var a in account ?? Enumerable.Empty<AchievementProgress>()) {
                 _account[a.Id] = a;
                 _bits[a.Id] = new HashSet<string>((a.Bits ?? new List<int>()).Select(b => b.ToString()));
             }
             _ticks = new HashSet<string>(ticks ?? Enumerable.Empty<string>());
+            _vision = vision ?? new VisionData();
+            foreach (var g in _vision.Groups)
+                _groups[g.Id] = g.Steps.All(Had) || (g.Done != null && Had(g.Done)) ? GroupState.Done : off?.Contains(g.Id) == true ? GroupState.LeftOut : GroupState.InRoute;
         }
+
+        /// <param name="key">"achievementId:bit", or only the id for all of it.</param>
+        private bool Had(string key) {
+            if (_ticks.Contains(key)) return true;
+            string[] parts = key.Split(':');
+            int id = int.Parse(parts[0]);
+            return (_account.TryGetValue(id, out var mine) && mine.Done) || (parts.Length > 1 && _bits.TryGetValue(id, out var bits) && bits.Contains(parts[1]));
+        }
+
+        private bool IsOpen(int id) => _account.TryGetValue(id, out var mine) && (mine.Unlocked || mine.Done || mine.Current > 0 || mine.Bits?.Count > 0);
+
+        /// <summary>Done, or only there for steps that are.</summary>
+        private bool IsOver(Collection c, Step s) =>
+            Had($"{c.AchievementId}:{s.Bit}") || s.For?.All(bit => Had($"{c.AchievementId}:{bit}")) == true || s.Gone?.Any(IsOpen) == true;
+
+        private bool IsInRoute(string group) => !_groups.TryGetValue(group, out var state) || state == GroupState.InRoute;
 
         /// <summary>The steps to do; an extra stop goes once everything that uses it is done.</summary>
         public List<Step> StepsLeft(Collection c) {
-            if (_account.TryGetValue(c.AchievementId, out var mine) && mine.Done) return new List<Step>();
-            var done = _bits.TryGetValue(c.AchievementId, out var bits) ? bits : Nothing;
-            bool Had(string bit) => done.Contains(bit) || _ticks.Contains($"{c.AchievementId}:{bit}");
-            return c.Steps.Where(s => !Had(s.Bit) && !(s.For != null && s.For.All(Had))).ToList();
+            var left = c.Steps.Where(s => s.Groups?.Any(IsInRoute) != false && !IsOver(c, s));
+            // The last ones in the list are only there to choose from.
+            if (c.Any is int any) left = left.Take(Math.Max(0, any - c.Steps.Count(s => Had($"{c.AchievementId}:{s.Bit}"))));
+            return left.ToList();
+        }
+
+        /// <summary>Where the player is with Vision.</summary>
+        public VisionStatus Vision(Weapon vision) {
+            var steps = vision.Collections.SelectMany(c => c.Steps.Select(s => (Collection: c, Step: s))).Where(x => x.Step.Groups != null).ToList();
+            var insights = vision.Collections.Single(c => c.Any != null);
+            _account.TryGetValue(insights.AchievementId, out var kneeled);
+            return new VisionStatus {
+                Groups = _vision.Groups.Where(g => g.Name != null).Select(g => {
+                    var all = steps.Where(x => x.Step.Groups.Contains(g.Id)).ToList();
+                    int left = all.Count(x => !IsOver(x.Collection, x.Step));
+                    // All ticked off is as good as done, whatever its switch says.
+                    return (g, left == 0 ? GroupState.Done : _groups[g.Id], left, all.Count);
+                }).ToList(),
+                Episodes = _vision.Counted.Select(m => {
+                    _account.TryGetValue(m.Id, out var mine);
+                    return (m, mine?.Current ?? 0, mine?.Done == true || Had(m.Step));
+                }).ToList(),
+                Insights = (kneeled?.Done == true ? insights.Any.Value : kneeled?.Current ?? 0, insights.Any.Value),
+            };
         }
 
         /// <summary>
@@ -60,7 +107,8 @@ namespace LegendaryPlanner.Core {
                 var left = new Weapon { Name = w.Name, Gen = w.Gen };
                 foreach (var c in w.Collections) {
                     var steps = StepsLeft(c);
-                    if (steps.Count < c.Steps.Count || IsUnlocked(c)) input.Started.Add(c.AchievementId);
+                    // Grandmaster Craftsman Hobbs, who unlocks the weapons' collections, has nothing to do with Vision.
+                    if (steps.Count < c.Steps.Count || IsUnlocked(c) || w.Name == VisionData.Name) input.Started.Add(c.AchievementId);
                     left.Collections.Add(new Collection { AchievementId = c.AchievementId, Part = c.Part, Name = c.Name, Steps = steps });
                 }
                 if (left.Collections.Any(c => c.Steps.Count > 0)) input.Weapons.Add(left);

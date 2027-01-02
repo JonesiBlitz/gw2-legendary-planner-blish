@@ -5,13 +5,19 @@ using Newtonsoft.Json;
 
 namespace LegendaryPlanner.Core {
 
-    /// <summary>Picked weapons, hand ticks and the last progress read, kept in one small file.</summary>
+    /// <summary>Picked weapons, hand ticks, switches and the last progress read, kept in one small file.</summary>
     public sealed class SavedState {
         public HashSet<string> Weapons { get; set; } = new();
         /// <summary>"achievementId:bit" for collection steps, "craft:weapon:item" for the crafted weapons.</summary>
         public HashSet<string> Ticks { get; set; } = new();
         public DateTime? ProgressAt { get; set; }
         public List<AchievementProgress> Progress { get; set; } = new();
+        /// <summary>Goes up when more of the account's progress is kept than before.</summary>
+        public int ProgressVersion { get; set; }
+        /// <summary>The game gave no answer about the masteries, so Rift Repair couldn't be checked.</summary>
+        public bool MasteriesUnknown { get; set; }
+        /// <summary>The prerequisites of Vision the player left out.</summary>
+        public HashSet<string> VisionOff { get; set; } = new();
         /// <summary>The route being followed; null until one is planned.</summary>
         public KeptRoute Route { get; set; }
 
@@ -26,6 +32,7 @@ namespace LegendaryPlanner.Core {
                 state.Weapons ??= new HashSet<string>();
                 state.Ticks ??= new HashSet<string>();
                 state.Progress ??= new List<AchievementProgress>();
+                state.VisionOff ??= new HashSet<string>();
                 if (state.Route?.IsWhole == false) state.Route = null;
                 return state;
             } catch (JsonException) {

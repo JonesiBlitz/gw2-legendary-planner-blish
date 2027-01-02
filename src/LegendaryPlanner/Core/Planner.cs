@@ -46,6 +46,7 @@ namespace LegendaryPlanner.Core {
         /// <summary>A step, with what the planner works out about it.</summary>
         private sealed class Node {
             public Step Step;
+            public Collection Collection;
             public List<Node> Deps = new();
             /// <summary>Every step needed before this one, earliest first.</summary>
             public List<Node> Ancestors;
@@ -75,7 +76,7 @@ namespace LegendaryPlanner.Core {
             public List<Node> Nodes;
             /// <summary>The stage's tasks in step order.</summary>
             public int[] Targets;
-            /// <summary>Task -> tasks of this stage that must be visited first.</summary>
+            /// <summary>Task -> tasks of this stage that must be visited right before it.</summary>
             public Dictionary<int, int[]> After = new();
             /// <summary>Tasks that need something made first.</summary>
             public HashSet<int> Made;
@@ -106,11 +107,13 @@ namespace LegendaryPlanner.Core {
         private static void Link(List<Node> nodes) {
             var byName = new Dictionary<string, Node>();
             foreach (var n in nodes) byName[n.Step.Name] = n;
+            // What `Waits` can name: one step, or all of a collection.
+            var byKey = nodes.Select(n => (Key: n.Step.Key, Node: n)).Concat(nodes.Select(n => (Key: n.Collection.AchievementId.ToString(), Node: n))).ToLookup(x => x.Key, x => x.Node);
             foreach (var n in nodes) {
                 var named = n.Step.Needs.Where(x => byName.ContainsKey(x.Name)).Select(x => byName[x.Name]).ToList();
                 foreach (var (step, waitsFor) in ProseOrder)
                     if (step.IsMatch(n.Step.Name)) named.AddRange(nodes.Where(o => waitsFor.IsMatch(o.Step.Name)));
-                n.Deps = named.Where(d => d != n && !d.Step.Name.StartsWith("Completed ", StringComparison.Ordinal)).Distinct().ToList();
+                n.Deps = named.Where(d => d != n && !d.Step.Name.StartsWith("Completed ", StringComparison.Ordinal)).Concat((n.Step.Waits ?? new List<string>()).SelectMany(w => byKey[w]).Where(d => d != n)).Distinct().ToList();
             }
 
             var finished = new Dictionary<Node, bool>(); // break loops: two steps that each mention the other
@@ -141,6 +144,19 @@ namespace LegendaryPlanner.Core {
             Collect(node);
             return node.Ancestors = found;
         }
+
+        /// <summary>
+        /// Whether something has to be made for a step, so that it can't follow right after another stop.
+        /// With <see cref="Step.Waits"/>, what an earlier stop was made ready with doesn't count again: that is
+        /// done by then. (Without, it does. It is stricter than it has to be, but the website does the same.)
+        /// </summary>
+        private static bool NeedsMaking(Node n) => (n.Step.Waits == null ? n.Ancestors : n.Deps).Any(d => d.Step.Target == null);
+
+        /// <summary>Only what has to come right before each task: whatever that waits for in turn goes without saying.</summary>
+        private static Dictionary<int, int[]> Directly(Dictionary<int, HashSet<int>> after) => after.ToDictionary(x => x.Key, x => {
+            var further = new HashSet<int>(x.Value.SelectMany(b => after[b]));
+            return x.Value.Where(t => !further.Contains(t)).ToArray();
+        });
 
         /// <summary>These steps with everything they need before them.</summary>
         private static List<Node> InOrder(IEnumerable<Node> nodes) => nodes.SelectMany(n => n.Ancestors.Concat(new[] { n })).Distinct().ToList();
@@ -179,8 +195,8 @@ namespace LegendaryPlanner.Core {
                 Part = part,
                 Nodes = nodes,
                 Targets = nodes.Where(n => n.Task >= 0).Select(n => n.Task).Distinct().ToArray(),
-                After = after.ToDictionary(x => x.Key, x => x.Value.ToArray()),
-                Made = new HashSet<int>(nodes.Where(n => n.Task >= 0 && n.Ancestors.Any(a => a.Step.Target == null)).Select(n => n.Task)),
+                After = Directly(after),
+                Made = new HashSet<int>(nodes.Where(n => n.Task >= 0 && NeedsMaking(n)).Select(n => n.Task)),
                 Started = started,
             };
         }
@@ -645,7 +661,7 @@ namespace LegendaryPlanner.Core {
                 var stages = new List<StageInfo>();
                 foreach (int part in w.Collections.Select(c => c.Part).Distinct().OrderBy(p => p)) {
                     var collections = w.Collections.Where(c => c.Part == part).ToList();
-                    var nodes = collections.SelectMany(c => c.Steps.Select(s => new Node { Step = s })).ToList();
+                    var nodes = collections.SelectMany(c => c.Steps.Select(s => new Node { Step = s, Collection = c })).ToList();
                     Link(nodes);
                     assign(nodes);
                     stages.Add(MakeStage(stageCount++, chains.Count, part, nodes, collections.All(c => input.Started.Contains(c.AchievementId))));
@@ -690,8 +706,9 @@ namespace LegendaryPlanner.Core {
                         Steps = v.Serves.SelectMany(s => s.Nodes.Where(n => n.Task == v.Task).Select(n => new CoveredStep {
                             Weapon = all[s.Weapon].Weapon,
                             Stage = new Stage(all[s.Weapon].Weapon, s.Part),
+                            Collection = n.Collection.Name,
                             Step = n.Step,
-                            UsedFor = n.Step.For == null ? null : s.Nodes.Where(u => n.Step.For.Contains(u.Step.Bit)).Select(u => u.Step.Name).ToList(),
+                            UsedFor = n.Step.For == null ? null : s.Nodes.Where(u => u.Collection == n.Collection && n.Step.For.Contains(u.Step.Bit)).Select(u => u.Step.Name).ToList(),
                         })).ToList(),
                     }).ToList(),
                 };

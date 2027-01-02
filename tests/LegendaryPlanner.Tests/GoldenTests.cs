@@ -18,6 +18,7 @@ namespace LegendaryPlanner.Tests {
             public List<string> Weapons { get; set; }
             public List<AchievementProgress> Progress { get; set; }
             public List<string> Ticks { get; set; }
+            public List<string> Off { get; set; }
             public int Runs { get; set; }
         }
 
@@ -29,10 +30,38 @@ namespace LegendaryPlanner.Tests {
             Assert.True(differences.Count == 0, string.Join("\n\n", differences));
         }
 
+        private sealed class VisionCase {
+            public sealed class Answer {
+                public int Left { get; set; }
+                public int Kneels { get; set; }
+                public List<string> Groups { get; set; }
+                public List<string> Materials { get; set; }
+            }
+            public List<AchievementProgress> Progress { get; set; }
+            public List<string> Ticks { get; set; }
+            public List<string> Off { get; set; }
+            public Answer Card { get; set; }
+        }
+
+        [Fact]
+        public void TheVisionTabSaysWhatTheWebsiteSays() {
+            var cases = JsonConvert.DeserializeObject<List<VisionCase>>(File.ReadAllText(Path.Combine(TestData.Folder, "Golden", "vision-cards.json")));
+            Assert.True(cases.Count >= 50);
+            var vision = TestData.Weapon(VisionData.Name);
+            var states = new Dictionary<GroupState, string> { [GroupState.Done] = "done", [GroupState.InRoute] = "on", [GroupState.LeftOut] = "off" };
+            foreach (var c in cases) {
+                var progress = new Progress(c.Progress, c.Ticks, TestData.Route.Vision, c.Off);
+                var status = progress.Vision(vision);
+                Assert.Equal(c.Card.Groups, status.Groups.Select(g => $"{g.Group.Id} {states[g.State]} {g.Left}/{g.Total}"));
+                Assert.Equal(c.Card.Materials, TestData.Route.Vision.MaterialsFor(status.InRoute).Select(m => $"{m.Count} {m.Name}"));
+                Assert.Equal((c.Card.Left, c.Card.Kneels), (progress.CountLeft(vision), status.Insights.Done));
+            }
+        }
+
         private static string Compare(string file) {
             var lines = File.ReadAllLines(file);
             var c = JsonConvert.DeserializeObject<Case>(lines[0]);
-            var input = new Progress(c.Progress, c.Ticks).Remaining(TestData.Route.Weapons, c.Weapons);
+            var input = new Progress(c.Progress, c.Ticks, TestData.Route.Vision, c.Off).Remaining(TestData.Route.Weapons, c.Weapons);
             var actual = Describe(Planner.Run(input, TestData.Route, c.Runs)).ToList();
             var expected = lines.Skip(1).ToList();
             for (int i = 0; i < System.Math.Max(actual.Count, expected.Count); i++) {

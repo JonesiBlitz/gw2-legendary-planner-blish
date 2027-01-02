@@ -24,6 +24,7 @@ namespace LegendaryPlanner.Core {
     public sealed class Session : IDisposable {
         private const int Tries = 1000; // a second or less, about three with every weapon
         private const int LookTries = 10000; // in the background
+        private const int ProgressVersion = 2; // 2: counts and masteries, for Vision
 
         private readonly Action<Action> _onUiThread;
         private readonly Action<SavedState> _save;
@@ -69,7 +70,8 @@ namespace LegendaryPlanner.Core {
 
         // ── Weapons ──────────────────────────────────────────────────────────
 
-        public IEnumerable<string> AllWeapons => Route.Weapons.Select(w => w.Name).Concat(Crafted.Weapons.Select(w => w.Name));
+        public IEnumerable<string> AllWeapons => Route.Weapons.Where(w => w.Name != VisionData.Name).Select(w => w.Name).Concat(Crafted.Weapons.Select(w => w.Name));
+        public bool HasVision => State.Weapons.Contains(VisionData.Name);
         public bool HasCollectionWeapon => Route.Weapons.Any(w => State.Weapons.Contains(w.Name));
         public List<CraftedWeapon> ChosenCrafted => Crafted.Weapons.Where(w => State.Weapons.Contains(w.Name)).ToList();
         public bool NeedsTributes => ChosenCrafted.Any(w => w.Left(State.Ticks).Count > 0);
@@ -87,7 +89,7 @@ namespace LegendaryPlanner.Core {
         // ── Steps ────────────────────────────────────────────────────────────
 
         private void Recount() {
-            _progress = new Progress(State.Progress, State.Ticks);
+            _progress = new Progress(State.Progress, State.Ticks, Route.Vision, State.VisionOff);
             _left = _progress.KeysLeft(Route.Weapons);
         }
 
@@ -119,6 +121,28 @@ namespace LegendaryPlanner.Core {
         public List<string> UnlockKeys(Stage stage) => CollectionsOf(stage).Select(Core.Progress.UnlockKey).ToList();
         public bool IsUnlocked(Stage stage) => CollectionsOf(stage).All(_progress.IsUnlocked);
 
+        /// <summary>What a stop ticks off. Vision has too many collections for "Vision I" to say much.</summary>
+        public List<string> TicksOff(Stop stop) =>
+            stop.TicksOff.Where(s => s.Weapon != VisionData.Name).Select(s => s.ToString())
+                .Concat(stop.Steps.Where(s => s.Weapon == VisionData.Name && s.UsedFor == null).Select(s => s.Collection).Distinct()).ToList();
+
+        // ── Vision ───────────────────────────────────────────────────────────
+
+        public VisionStatus Vision => _progress.Vision(Route.Weapons.Single(w => w.Name == VisionData.Name));
+        /// <summary>The account was read with what Vision needs in it.</summary>
+        public bool IsVisionChecked => State.ProgressAt != null && State.ProgressVersion >= ProgressVersion;
+        /// <summary>The account was read, but the game gave no answer about this one.</summary>
+        public bool IsUnknown(VisionGroup group) => IsVisionChecked && State.MasteriesUnknown && group.Done?.StartsWith($"-{VisionData.SkyscaleMastery}:", StringComparison.Ordinal) == true;
+
+        /// <summary>Puts a prerequisite of Vision in the route, or leaves it out.</summary>
+        public void Include(string group, bool on) {
+            if (on ? !State.VisionOff.Remove(group) : !State.VisionOff.Add(group)) return;
+            _save(State);
+            Recount();
+            StepsChanged?.Invoke();
+            if (HasVision) Rebuild();
+        }
+
         public void ClearTicks() {
             State.Ticks.Clear();
             _save(State);
@@ -149,10 +173,15 @@ namespace LegendaryPlanner.Core {
         }
 
         /// <param name="entries">The whole of /v2/account/achievements, or null to forget it.</param>
+        /// <param name="masteries">From <see cref="AchievementProgress.OfMastery"/>, or null when the game gave no answer.</param>
         /// <param name="rebuild">False to leave the route as it is and only mark it out of date.</param>
-        public void SetProgress(IEnumerable<AchievementProgress> entries, bool rebuild) {
-            var wanted = new HashSet<int>(Route.Weapons.SelectMany(w => w.Collections).Select(c => c.AchievementId));
-            State.Progress = entries?.Where(a => wanted.Contains(a.Id)).ToList() ?? new List<AchievementProgress>();
+        public void SetProgress(IEnumerable<AchievementProgress> entries, bool rebuild, IEnumerable<AchievementProgress> masteries = null) {
+            var wanted = new HashSet<int>(Route.Weapons.SelectMany(w => w.Collections).Select(c => c.AchievementId).Concat(Route.Vision.Counted.Select(m => m.Id)));
+            // A trained mastery stays trained, so without an answer the last one still holds.
+            var trained = (masteries ?? State.Progress.Where(a => a.Id < 0)).ToList();
+            State.MasteriesUnknown = entries != null && masteries == null && trained.Count == 0;
+            State.Progress = entries?.Concat(trained).Where(a => wanted.Contains(a.Id)).ToList() ?? new List<AchievementProgress>();
+            State.ProgressVersion = ProgressVersion;
             State.ProgressAt = entries == null ? null : DateTime.UtcNow;
             ProgressMessage = null;
             _save(State);

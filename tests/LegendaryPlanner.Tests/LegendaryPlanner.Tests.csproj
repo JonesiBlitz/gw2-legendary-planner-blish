@@ -24,7 +24,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\src\LegendaryPlanner\LegendaryPlanner.csproj" />
-    <None Include="Golden\*.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Golden\*.*" CopyToOutputDirectory="PreserveNewest" />
     <None Include="..\..\src\LegendaryPlanner\ref\*.json" LinkBase="ref" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 

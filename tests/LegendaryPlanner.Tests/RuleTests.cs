@@ -68,7 +68,8 @@ namespace LegendaryPlanner.Tests {
 
                 foreach (var steps in stages) {
                     var byName = steps.GroupBy(s => s.Name).ToDictionary(g => g.Key, g => g.Last());
-                    IEnumerable<Step> Needed(Step s) => s.Needs.Where(n => byName.ContainsKey(n.Name) && !n.Name.StartsWith("Completed ")).Select(n => byName[n.Name]);
+                    IEnumerable<Step> Needed(Step s) => s.Needs.Where(n => byName.ContainsKey(n.Name) && !n.Name.StartsWith("Completed ")).Select(n => byName[n.Name])
+                        .Concat(steps.Where(o => s.Waits?.Any(x => o.Key == x || o.Key.StartsWith(x + ":")) == true));
                     bool Reaches(Step from, Step to, HashSet<Step> seen) => seen.Add(from) && Needed(from).Any(n => n == to || Reaches(n, to, seen));
                     foreach (var s in steps)
                         foreach (var need in Needed(s).Where(n => n != s && !Reaches(n, s, new HashSet<Step>()))) // two steps that mention each other have no order
@@ -143,6 +144,11 @@ namespace LegendaryPlanner.Tests {
             "Notes on Heat Stone Usage", // its recipe
             "Moa Egg Omelet", "Salamander Drake Broodmother Scale", // on several maps
             "Agonized Ooze", // the fractal lobby
+            "Ice of the Air", // on either of two maps
+            // Found elsewhere, as their own stops say, and given to the skyscale in Sun's Refuge.
+            "Masticated Tasty Dried Cat's Paw", "Masticated Tasty Dried Bark", "Masticated Tasty Dried Eel", "Masticated Tasty Dried Hoof",
+            "Used Hardy Ball", "Used Bird Whistle", "Used Heavy-Duty Dolyak Blanket",
+            "Tasty Dried Cat's Paw", "Tasty Dried Bark", "Tasty Dried Eel", "Tasty Dried Hoof", // in front of the gate to the next map
         };
 
         [Fact]

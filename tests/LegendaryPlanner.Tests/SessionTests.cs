@@ -193,6 +193,59 @@ namespace LegendaryPlanner.Tests {
             Assert.Null(_session.Shorter);
         }
 
+        private static readonly AchievementProgress[] NoAchievements = new AchievementProgress[0];
+
+        private GroupState State(string group) => _session.Vision.Groups.Single(g => g.Group.Id == group).State;
+
+        [Fact]
+        public void SwitchingAPrerequisiteOffAndOnKeepsTheRoute() {
+            _session.Choose(VisionData.Name, true);
+            WaitForPlan();
+            var before = Order(_session);
+            _session.Include("skyscale", false);
+            Assert.False(_session.IsPlanning); // it only gets shorter
+            Assert.Equal(GroupState.LeftOut, State("skyscale"));
+            var without = Order(_session);
+            Assert.True(without.Count < before.Count);
+            Assert.Equal(before.Where(without.Contains), without);
+            _session.Include("skyscale", true);
+            Assert.False(_session.IsPlanning);
+            Assert.Equal(before, Order(_session));
+        }
+
+        [Fact]
+        public void MasteriesAreAskedForOnlyWhenNothingIsKnown() {
+            var rift = TestData.Route.Vision.Groups.Single(g => g.Id == "rift");
+            Assert.False(_session.IsVisionChecked);
+            Assert.False(_session.IsUnknown(rift));
+            _session.SetProgress(NoAchievements, true);
+            Assert.True(_session.IsVisionChecked);
+            Assert.True(_session.IsUnknown(rift));
+            Assert.False(_session.IsUnknown(TestData.Route.Vision.Groups.Single(g => g.Id == "skyscale")));
+            _session.SetProgress(NoAchievements, true, NoAchievements); // none trained is an answer too
+            Assert.False(_session.IsUnknown(rift));
+            Assert.Equal(GroupState.InRoute, State("rift"));
+
+            _session.SetProgress(NoAchievements, true, new[] { AchievementProgress.OfMastery(VisionData.SkyscaleMastery, 1), AchievementProgress.OfMastery(1, 5) });
+            Assert.Equal(GroupState.Done, State("rift"));
+            Assert.Single(_state.Progress); // other masteries aren't kept
+            _session.SetProgress(NoAchievements, true); // no answer this time
+            Assert.Equal(GroupState.Done, State("rift"));
+            Assert.False(_session.IsUnknown(rift));
+            _session.SetProgress(null, true);
+            Assert.Empty(_state.Progress);
+            Assert.False(_session.IsVisionChecked);
+        }
+
+        [Fact]
+        public void ProgressFromBeforeVisionIsNotCalledChecked() {
+            _state.ProgressAt = DateTime.UtcNow;
+            Assert.False(_session.IsVisionChecked);
+        }
+
+        [Fact]
+        public void AllWeaponsLeavesVisionAlone() => Assert.DoesNotContain(VisionData.Name, _session.AllWeapons);
+
         [Fact]
         public void NothingArrivesAfterDispose() {
             bool told = false;

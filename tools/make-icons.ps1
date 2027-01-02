@@ -48,6 +48,12 @@ New-Icon 'tab-crafted.png' { param($g)
     $g.DrawLine((Pen $pale 3), 8, 26, 18, 13)
     $g.DrawLine((Pen $gold 7), 13, 7, 24, 15)
 }
+# An eye.
+New-Icon 'tab-vision.png' { param($g)
+    $g.DrawBezier((Pen $pale 2.5), 3, 16, 10, 5, 22, 5, 29, 16)
+    $g.DrawBezier((Pen $pale 2.5), 3, 16, 10, 27, 22, 27, 29, 16)
+    $g.FillEllipse($goldBrush, 11, 11, 10, 10)
+}
 New-Icon 'tab-about.png' { param($g)
     $g.DrawEllipse((Pen $pale 2.5), 5, 5, 22, 22)
     $g.DrawLine((Pen $gold 3), 16, 15, 16, 22)

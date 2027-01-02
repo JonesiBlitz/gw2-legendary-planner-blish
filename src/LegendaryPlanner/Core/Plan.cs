@@ -33,6 +33,8 @@ namespace LegendaryPlanner.Core {
     public sealed class CoveredStep {
         public string Weapon { get; set; }
         public Stage Stage { get; set; }
+        /// <summary>The name of the collection it is in.</summary>
+        public string Collection { get; set; }
         public Step Step { get; set; }
         /// <summary>For something to fetch: the steps still left that use it. Null for a step on the game's own list.</summary>
         public List<string> UsedFor { get; set; }

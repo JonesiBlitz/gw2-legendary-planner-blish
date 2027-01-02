@@ -19,7 +19,7 @@ namespace LegendaryPlanner.UI {
         /// <summary>Below this the window is small: see <see cref="IsSmall"/>.</summary>
         private const int FullWidth = 700;
         /// <summary>The tabs need this much height.</summary>
-        private const int FullHeight = 370;
+        private const int FullHeight = 422;
 
         private readonly List<AsyncTexture2D> _icons = new();
         private readonly List<Tab> _tabs = new();
@@ -61,6 +61,7 @@ namespace LegendaryPlanner.UI {
             _route = Add("tab-route.png", "Route", () => new RouteView(session, this));
             Add("tab-here.png", "On this map", () => new HereView(session, this));
             Add("tab-crafted.png", "Crafted weapons", () => new CraftedView(session));
+            Add("tab-vision.png", "Vision", () => new VisionView(session));
             Add("tab-about.png", "About", () => new AboutView(session));
 
             Plan shown = null;
@@ -123,7 +124,7 @@ namespace LegendaryPlanner.UI {
         }
 
         private void ShowTitle() {
-            Title = IsSmall ? SelectedTab?.Name : "Legendary precursors";
+            Title = IsSmall ? SelectedTab?.Name : "Legendary planner";
             Subtitle = IsSmall ? null : SelectedTab?.Name;
         }
 
