@@ -61,7 +61,7 @@ namespace LegendaryPlanner.UI {
             _route = Add("tab-route.png", "Route", () => new RouteView(session, this));
             Add("tab-here.png", "On this map", () => new HereView(session, this));
             Add("tab-crafted.png", "Crafted weapons", () => new CraftedView(session));
-            Add("tab-vision.png", "Vision", () => new VisionView(session));
+            foreach (var accessory in session.Route.Accessories) Add($"tab-{accessory.Name.ToLowerInvariant()}.png", accessory.Name, () => new AccessoryView(session, accessory));
             Add("tab-about.png", "About", () => new AboutView(session));
 
             Plan shown = null;

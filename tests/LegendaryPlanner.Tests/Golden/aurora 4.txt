@@ -1,0 +1,249 @@
+{"weapons":["Astralaria","Sunrise","The Juggernaut","Aurora"],"progress":[{"id":2447,"done":false,"bits":[1,5,7,11,13],"unlocked":true},{"id":2268,"done":false,"bits":[1,5,6,7,11,12,16,20,21,22,25,28,30,34,41,42,44,47,52,53],"unlocked":true},{"id":2253,"done":false,"unlocked":true},{"id":2278,"done":false,"bits":[0,1,2,4,5,7,8,9,10],"unlocked":true},{"id":2438,"done":true},{"id":2241,"done":false,"bits":[2,3,4,7],"unlocked":true},{"id":2468,"done":false,"bits":[7,12,18,20,21,22,23,25,31],"unlocked":true},{"id":3060,"done":true},{"id":3522,"done":true},{"id":3529,"done":false,"bits":[1,2,4,5,8,9,10,11,13],"unlocked":false,"current":0},{"id":3178,"done":false,"bits":[1,3,6],"unlocked":false,"current":1},{"id":3491,"done":true},{"id":3547,"done":true},{"id":3402,"done":false,"bits":[3,6],"unlocked":false,"current":1},{"id":3447,"done":false,"bits":[2,4,5,6,8,10,13,14,15,16,17,18,20],"unlocked":false,"current":2},{"id":3436,"done":false,"bits":[3,4,5,6,7,8,10,11,13,14,15,16,17,19,20,21,27,28,29,30],"unlocked":true,"current":2},{"id":3489,"done":false,"bits":[1,3,5,6,7,9,10,15,17,18,19],"unlocked":false,"current":0},{"id":-8,"done":false,"bits":[0]},{"id":3123,"done":true},{"id":3171,"done":true},{"id":3348,"done":true}],"ticks":["2571:5","2571:7","2571:18","2447:11","2447:12","2433:5","2433:11","2433:13","2433:17","2268:0","2268:9","2268:31","2268:33","2268:42","2268:43","2268:46","2253:2","2253:4","2253:10","2278:9","2630:11","2630:18","2438:6","2438:24","2438:27","2241:15","2468:20","2468:27","2468:28","3071:7","3071:9","3071:10","3071:14","3060:12","3129:12","3129:16","3129:27","3383:6","3383:10","3383:11","3429:7","3522:gifts","3500:4","3500:6","3529:0","3529:3","3499:6","3499:12","3499:13","3178:5","3491:0","3491:9","3547:0","3547:5","3547:10","3495:5","3495:6","3495:7","3495:10","3402:2","3445:1","3445:3","3445:7","3445:11","3447:5","3447:17","3436:14","3436:15","3436:25","3436:30","3436:31","3436:crystal","3489:16","3489:18","3489:19"],"off":["journals","zinn","magics"],"runs":40}
+summary weapons=4 stops=145/153 minimum=141 trips=83/94
+trip Wayfarer Foothills
+  stop Albin Chronicler | Twinspur Haven Waypoint [&BH0BAAA=] | Astralaria/1 | 2571:14 | 
+trip Snowden Drifts
+  stop King Jalis's Refuge | Highpass Haven Waypoint [&BLUAAAA=] | Astralaria/1 | 2571:17 | 
+trip Bloodstone Fen
+  stop Legendary Unbound Guardian | Ground Zero Waypoint [&BEEJAAA=] | Aurora/1 | 3500:11 | 
+  stop Natto | Soulkeeper's Airship Waypoint [&BEsJAAA=] | Aurora/1 | 3500:7 | 50 Blood Rubies, 5,000 Unbound Magic
+  stop Around Bloodstone Fen | Zealot's Overlook Waypoint [&BE4JAAA=] | Aurora/1 | 3500:1 3500:3 3500:8 3500:9 3500:10 | 
+  stop Ghostly Justiciar Hablion | Zealot's Overlook Waypoint [&BE4JAAA=] | Aurora/1 | 3500:2 | 
+  stop Ghosts (Colosseum of the Faithful) | Zealot's Overlook Waypoint [&BE4JAAA=] | Aurora/1 | 3500:5 | 
+trip Bitterfrost Frontier
+  stop Winterberry Bush | Sorrow's Eclipse Waypoint [&BH0JAAA=] | Aurora/1 | 3499:1 | 
+  stop Icebound Chest | Sorrow's Eclipse Waypoint [&BH0JAAA=] | Aurora/1 | 3499:2 | 
+  stop Sun Warming | Sorrow's Eclipse Waypoint [&BH0JAAA=] | Aurora/1 | 3499:3 | 
+  stop Woomulla | Sorrow's Eclipse Waypoint [&BH0JAAA=] | Aurora/1 | 3499:4 | 
+  stop Farmer Simooba | Sorrow's Eclipse Waypoint [&BH0JAAA=] | Aurora/1 | 3499:5 | 
+  stop Beacons of Koda | Sorrow's Eclipse Waypoint [&BH0JAAA=] | Aurora/1 | 3499:8 3499:9 3499:10 3499:11 | 
+  stop Slooshoo | Sorrow's Eclipse Waypoint [&BH0JAAA=] | Aurora/1 | 3178:recipes | 5,000 Unbound Magic, 25 gold
+trip Ember Bay
+  stop Scientist Vratt | Crumbling Trail Waypoint [&BGAJAAA=] | Aurora/1 | 3529:7 | 
+  stop Molten Dominator | Promontory Waypoint [&BF8JAAA=] | Aurora/1 | 3529:14 | 
+  stop Second-to-Last-Or-So Mate Bowz | Scratch Gate Waypoint [&BFUJAAA=] | Aurora/1 | 3529:6 | 
+  stop Pirate Captain Huuhes | Scratch Gate Waypoint [&BFUJAAA=] | Aurora/1 | 3529:12 | 
+trip Siren's Landing
+  stop Queen Yasamin | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:1 3495:3 | 200 Orrian Pearls, 315,000 Karma
+  stop King Zoran | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:2 | 
+  stop Queen Mahtab | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:4 | 
+  stop Unchained Wyvern | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:8 | 
+  stop Champion Horrid Illusion | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:9 | 
+  stop Orrian Oyster | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:11 | 
+  stop Rotted Silverback | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:12 | 
+  stop Spider Queen | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:13 | 
+  stop Spectre of Wrath | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:14 | 
+  stop Putrid Broodmother | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:15 | 
+trip Dredgehaunt Cliffs
+  stop Tomb of Blackpowder | Steelbrachen Waypoint [&BFsCAAA=] | Astralaria/1 | 2571:8 | 
+  stop Heimdahl's Last Stand | Steelbrachen Waypoint [&BFsCAAA=] | Astralaria/1 | 2571:12 | 
+  stop Leaning Grade | Toran Hollow Waypoint [&BFwCAAA=] | Astralaria/1 | 2571:10 | 
+  stop Ghost Stones | Wyrmblood Waypoint [&BGUCAAA=] | Astralaria/1 | 2571:11 | 
+trip Fields of Ruin
+  stop Halkor Meadows | Rosko's Campsite Waypoint [&BNgAAAA=] | Sunrise/1 | 2253:8 | 
+trip Cursed Shore
+  finish The Juggernaut/2 | 2241:0 2241:1 2241:5 2241:6 2241:8 2241:9 2241:10 2241:11 2241:12 2241:13 2241:14 | Craft: Basic Mithril Hammer Requisition, The Art of Forging: Hammer Head Edition, Elder Hammer Haft Requisition, Balanced Hammer Haft · Get: Desert Magics: Hammer Edition, Jungle Magics: Hammer Edition, Old World Magics: Hammer Edition, Ancient Water Magics: Hammer Edition, Herbal Magics: Hammer Edition, Stabilizing Magics: Hammer Edition · Buy: The Juggernaut Vol. 2
+  make The Juggernaut/3 | 2468:0 | Craft: Ooze Terrarium
+  stop Blue Ooze | - - | The Juggernaut/3 | 2468:2 | Ooze Terrarium, Tiny Blue Ooze
+  stop Yellow Ooze | - - | The Juggernaut/3 | 2468:6 | Ooze Terrarium, Tiny Yellow Ooze
+  stop Reliquary Vault | Jofast's Waypoint [&BB0DAAA=] | Astralaria/1 | 2571:13 | 
+  stop Buried Archives | Shipwreck Rock Waypoint [&BOQGAAA=] | Astralaria/1 | 2571:0 | 
+trip Dry Top
+  stop Primeval Runescroll | - - | Astralaria/1 | 2571:15 | 
+  stop Rescue the captive Zephyrites | Dry Top Entry Waypoint [&BIAHAAA=] | Sunrise/1 | 2253:7 | 
+  stop Omadd's Machine | Repair Station Waypoint [&BJcHAAA=] | Astralaria/1 | 2571:9 | 
+trip Queensdale
+  stop Translucent Ooze | - - | The Juggernaut/3 | 2468:5 | Ooze Terrarium, Tiny Translucent Ooze
+  stop Shadow Behemoth | Swamplost Haven Waypoint [&BPcAAAA=] | Sunrise/1 | 2253:12 | 
+trip Kessex Hills
+  stop Viathan Lake | Ireko Tradecamp Waypoint [&BAoAAAA=] | Sunrise/1 | 2253:5 | 
+trip Brisban Wildlands
+  stop Zinder Slope | Watchful Source Waypoint [&BFwAAAA=] | Sunrise/1 | 2253:6 | 
+trip Bloodtide Coast
+  stop Blood Ooze | Firthside Vigil Waypoint [&BKoBAAA=] | The Juggernaut/3 | 2468:1 | Ooze Terrarium, Tiny Blood Ooze
+trip Instances and other places
+  stop Toxic Ooze | - - | The Juggernaut/3 | 2468:4 | Ooze Terrarium, Tiny Toxic Ooze
+trip Divinity's Reach
+  stop Chamber of Ministers | Ministers Waypoint [&BP4EAAA=] | Astralaria/1 | 2571:2 | 
+trip Lornar's Pass
+  stop Lornar's Defender | - - | Sunrise/1 | 2253:11 | 
+  stop The Durmand Priory | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/1 | 2571:1 | 
+trip Sparkfly Fen
+  stop Zintl Holy Grounds | Zintl Holy Grounds Waypoint [&BMgBAAA=] | Sunrise/1 | 2253:9 | 
+trip Tangled Depths
+  stop Zinn's Print-o-Matic | Rata Novus Waypoint [&BAMIAAA=] | Astralaria/1 | 2571:3 | 
+trip Harathi Hinterlands
+  stop Hinterlands Liberator | - - | Sunrise/1 | 2253:3 | 
+trip Metrica Province
+  stop Old Oola Lab | Akk Wilds Waypoint [&BEIAAAA=] | Astralaria/1 | 2571:4 | 
+trip Fireheart Rise
+  stop Red Ooze | - - | The Juggernaut/3 | 2468:3 | Ooze Terrarium, Tiny Red Ooze
+trip Dredgehaunt Cliffs
+  make The Juggernaut/3 | 2468:8 | Craft: Tiny Chromatic Ooze
+  stop Murellow | Sorrow's Embrace Waypoint [&BD8FAAA=] | The Juggernaut/3 | 2468:13 | Murrellow Stimulant Snack (buy), Tiny Chromatic Ooze
+trip Cursed Shore
+  stop Destroy the Risen broodmother to free Rakkan | R&D Waypoint [&BBgDAAA=] | The Juggernaut/3 | 2468:14 | Experimental Remnant (buy), Tiny Chromatic Ooze
+trip Blazeridge Steppes
+  stop Chieftain Seegor | Expanse Waypoint [&BP4BAAA=] | The Juggernaut/3 | 2468:10 | Growth Tonic (buy), Tiny Chromatic Ooze
+trip Metrica Province
+  stop Doctor Bleent | Desider Atum Waypoint [&BEgAAAA=] | The Juggernaut/3 | 2468:9 | Bottle of Experimental Ooze Booze (buy), Tiny Chromatic Ooze
+trip Fractals of the Mists
+  stop Cliffside Fractal | - - | Astralaria/1 | 2571:16 | 
+trip Frostgorge Sound
+  stop Savior of the Moletariate | - - | Sunrise/1 | 2253:13 | 
+trip Auric Basin
+  make Aurora/1 | 3178:0 | Finish: Token of Affection (the story step Precocious Aurene)
+  stop Tarir, the Forgotten City | Forgotten City Waypoint [&BMYHAAA=] | Astralaria/1 | 2571:6 | 
+  stop Aurene (Tarir) | Forgotten City Waypoint [&BMYHAAA=] | Aurora/1 | 3178:7 | Dragon Hatchling Doll
+trip Tangled Depths
+  finish Aurora/1 | 3500:0 3178:2 3178:4 3499:7 3495:0 -8:4 | Get: Bloodstone Crown (the "Out of the Shadows" Mastery achievement, or the Bloodstone Fen or Living World Season 3 Reward Track in PvP or WvW), Mini Aurene, Heavy Mursaat Brogans (the "One Path Ends" Mastery achievement, or the Siren's Landing or Living World Season 3 Reward Track in PvP or WvW) · Craft or buy: Gossamer Stuffing (Tailor 450), Dragon Hatchling Doll Eye (Artificer 450) · Train: Advanced Gliding (Gliding mastery, level 5)
+  finish Astralaria/2 | 2447:0 2447:2 2447:3 2447:4 2447:6 2447:8 2447:9 2447:10 | Craft: The Art of Forging: Axe Blade Edition Vol. 2, The Art of Woodworking: Axe Haft Edition Vol. 2, Weighted Axe Haft (Craft the recipe unlocked by completing The Art of Woodworking: Axe Haft Edition Vol. 2), Precise Axe Forging Tools · Get: Desert Magics: Axe Edition Vol. 2 (Requires 1000 Bandit Crests), Old World Magics: Axe Edition Vol. 2 (Requires 100 Obsidian Shards), Ancient Water Magics: Axe Edition Vol. 2 (Requires 100 Karka Shells), Herbal Magics: Axe Edition Vol. 2 (Requires 25 Passion Flowers)
+  make Aurora/2 | 3489:ingots | Craft or buy: Xunlai Electrum Ingots (Jeweler 400, one for each insight left)
+  stop Tangled Depths Insight: Nuhoch Lane | Ley-Line Confluence Waypoint [&BPUHAAA=] | Aurora/2 | 3489:13 | Xunlai Electrum Ingot
+  stop Legendary Chak Gerent | Ogre Camp Waypoint [&BMwHAAA=] | Astralaria/3 | 2433:27 | 
+  stop Tangled Depths Insight: Order of Whispers Outpost | Order of Whispers Camp Waypoint [&BA4IAAA=] | Aurora/2 | 3489:14 | Xunlai Electrum Ingot
+  stop SCAR Bivouac | SCAR Camp Waypoint [&BAAIAAA=] | Astralaria/3 | 2433:16 | 
+trip The Silverwastes
+  stop Retrospective Runaround | - - | Astralaria/3 | 2433:21 | 
+trip Bloodtide Coast
+  stop Admiral Taidha Covington | Laughing Gull Waypoint [&BKgBAAA=] | Astralaria/3 | 2433:29 | 
+trip Fireheart Rise
+  make Astralaria/3 | 2433:8 | Craft: Obsidian Magma Container
+  stop Fireheart Rise Insight: Cozen Desolation | Pig Iron Waypoint [&BBcCAAA=] | Aurora/2 | 3489:4 | Xunlai Electrum Ingot
+  stop Champion Flame Legion Effigy | Simurgh Waypoint [&BCUCAAA=] | Astralaria/3 | 2433:9 | Obsidian Magma Container
+  stop Vexa's Lab | Vidius Castrum Waypoint [&BBwCAAA=] | Astralaria/3 | 2433:18 | 
+trip Divinity's Reach
+  stop Central Plaza | Palace Waypoint [&BCkDAAA=] | Astralaria/3 | 2433:25 | 
+trip Siren's Landing
+  stop Siren's Landing Insight: Lava Leap | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/2 | 3489:20 | Xunlai Electrum Ingot
+trip Timberline Falls
+  stop Timberline Falls Insight: Copperhammer Mines | White Paper Waypoint [&BE8CAAA=] | Aurora/2 | 3489:2 | Xunlai Electrum Ingot
+trip Auric Basin
+  stop Mossheart Walk | Chak Hollow Waypoint [&BEkIAAA=] | Astralaria/3 | 2433:20 | 
+  stop Exalted Mastery Vendor | Forgotten City Waypoint [&BMYHAAA=] | Astralaria/3 | 2433:sheet-of-aurillium | 
+  stop Auric Basin Insight: Burnisher Quarry | Northwatch Waypoint [&BN0HAAA=] | Aurora/2 | 3489:12 | Xunlai Electrum Ingot
+  stop Auric Basin Insight: Luminate's Throne | Westwatch Waypoint [&BAYIAAA=] | Aurora/2 | 3489:11 | Xunlai Electrum Ingot
+trip Verdant Brink
+  make Astralaria/3 | 2433:2 | Craft: Aurillium Capsule
+  stop Pact Airship Strut | - - | Astralaria/3 | 2433:24 | Flying Circus: Silver
+  stop Night and the Enemy | Pact Encampment Waypoint [&BAgIAAA=] | Astralaria/3 | 2433:3 | Aurillium Capsule
+trip Malchor's Leap
+  stop Malchor's Leap Insight: Scavenger's Chasm | Pagga's Waypoint [&BKYCAAA=] | Aurora/2 | 3489:8 | Xunlai Electrum Ingot
+trip Blazeridge Steppes
+  stop Tail of the Star God | Gastor Gullet Waypoint [&BE8DAAA=] | Astralaria/3 | 2433:26 | 
+trip Gendarran Fields
+  stop Not So Secret | Broadhollow Waypoint [&BOEAAAA=] | Astralaria/3 | 2433:14 | 
+trip Harathi Hinterlands
+  stop Harathi Hinterlands Insight: Hidden Ourobon | Barricade Camp Waypoint [&BK0AAAA=] | Aurora/2 | 3489:0 | Xunlai Electrum Ingot
+trip Straits of Devastation
+  stop Champion Risen Captain | Sentry Waypoint [&BPsCAAA=] | Astralaria/3 | 2433:19 | 
+trip Dry Top
+  stop Scarlet Briar | Prosperity Waypoint [&BHoHAAA=] | Astralaria/3 | 2433:22 | Salvaged Compass, Damaged Airship Compass, Ancient Orrian Compass, Elder Dragons and Star Navigation Theories Vol. III
+trip Metrica Province
+  stop C.L.E.A.N. Researcher Borpp | Survivor's Encampment Waypoint [&BEYAAAA=] | Astralaria/3 | 2433:4 | 
+trip Mount Maelstrom
+  make Astralaria/3 | 2433:6 | Craft: Quartz Vial
+  stop Megadestroyer | Maelstrom's Waypoint [&BM0CAAA=] | Astralaria/3 | 2433:7 | Quartz Vial
+trip Iron Marches
+  stop Ironhead Lake | Dewclaw Waypoint [&BOIBAAA=] | Astralaria/3 | 2433:1 | Wyvern's Liquid Fire, Elemental Flames (buy), Destroyer's Heat, Flame Effigy Embers, Fire Imbued Heart (buy)
+trip Lornar's Pass
+  make Astralaria/3 | 2433:15 2433:0 | Get: Steam Cogs · Buy the recipe and craft: Meteorite Ingot
+  stop The Durmand Priory | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/3 | 2433:12 2433:30 | Stabilizing Gyroscope (buy), Aetherblade Gearbox Mechanism, Steam Cogs, Charr Helicopter Gearbox, Mists Enchanted Mechanism (buy), Ancient Runed Tablet, Meteorite Ingot
+trip Auric Basin
+  finish Astralaria/3 | 2433:10 2433:23 2433:28 2433:31 2433:32 | Craft: Mists Imbued Jar · Buy the recipe and craft: Rune Enchanted Rings, Runed Sphere Casing · Buy: Astralaria Vol. 3 · Craft, then salvage: The Apparatus
+  stop Exalted Energy | - - | Astralaria/4 | 2268:45 | 
+  stop Sage Salim | Forgotten City Waypoint [&BMYHAAA=] | Astralaria/4 | 2268:51 | 
+  stop Balthazar's Rest | Southwatch Waypoint [&BAIIAAA=] | Astralaria/4 | 2268:24 | Celestial Cartographer's Gear
+trip Blazeridge Steppes
+  stop The Shatterer | Lowland Burns Waypoint [&BE4DAAA=] | Astralaria/4, The Juggernaut/3 | 2268:40 2468:15 | Grumble Cake, Tiny Chromatic Ooze
+  stop Steeleye Span | Steeleye Waypoint [&BPoBAAA=] | Astralaria/4 | 2268:29 | Celestial Cartographer's Gear
+trip Caledon Forest
+  make The Juggernaut/3 | 2468:11 2468:16 | Get: Inscrutable Ooze · Craft: Mystic Chromatic Ooze
+  stop Spekks's Laboratory | Gleaner's Cove Waypoint [&BDcBAAA=] | The Juggernaut/3 | 2468:29 | Mystic Chromatic Ooze
+trip Instances and other places
+  stop Deranged Spirit | - - | Astralaria/4 | 2268:50 | 
+  stop Chronicle Mistwalker | - - | The Juggernaut/3 | 2468:24 | Mystic Chromatic Ooze
+trip Frostgorge Sound
+  stop Shattered Ice Ruins | Ice Floe Waypoint [&BH4CAAA=] | Astralaria/4 | 2268:35 | Celestial Cartographer's Gear
+  stop Shifting Waves | Path of Starry Skies Waypoint [&BHsCAAA=] | Astralaria/4 | 2268:32 | Celestial Cartographer's Gear
+  stop Claw of Jormag | Watchful Waypoint [&BH0CAAA=] | Astralaria/4 | 2268:39 | 
+trip Malchor's Leap
+  stop Cathedral of Zephyrs | Tempest Waypoint [&BLACAAA=] | Astralaria/4 | 2268:10 | 
+trip Southsun Cove
+  stop Legendary Karka Queen | Camp Karka Waypoint [&BNcGAAA=] | Astralaria/4, Sunrise/1 | 2268:13 2253:14 | 
+trip Lornar's Pass
+  stop Ogden Stonehealer | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/4 | 2268:17 | 
+  stop The Durmand Priory | Durmand Priory Waypoint [&BOkAAAA=] | Astralaria/4 | 2268:2 | Ancient Charting Device, Ancient Planetarium Slide, Finely Tuned Watchwork Mechanism (craft), Flawless Ancient Karka Husk
+trip Straits of Devastation
+  stop Scholar Fryxx | Thunderhead Waypoint [&BPACAAA=] | Astralaria/4 | 2268:18 | 
+trip Mount Maelstrom
+  stop Singed Ooze | Maelstrom's Waypoint [&BM0CAAA=] | The Juggernaut/3 | 2468:17 | Mystic Chromatic Ooze
+  stop Inquest Golem Mark II | Old Sledge Site Waypoint [&BNQCAAA=] | The Juggernaut/3 | 2468:19 | Mystic Chromatic Ooze
+trip Cursed Shore
+  stop Ensure that the Pact holds the Gates of Arah | Arah Waypoint [&BCADAAA=] | Astralaria/4 | 2268:8 | 
+trip Queensdale
+  stop Temple of the Ages | Godslost Waypoint [&BPwAAAA=] | Astralaria/4 | 2268:49 | Quartz Crystal
+trip Fractals of the Mists
+  stop Swampland Fractal | - - | Astralaria/4 | 2268:15 | 
+  stop Urban Battleground Fractal | - - | Astralaria/4, Sunrise/1 | 2268:27 2253:0 | Celestial Cartographer's Gear
+  stop Solid Ocean Fractal | - - | Astralaria/4 | 2268:48 | 
+trip Sparkfly Fen
+  stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | Astralaria/4, Sunrise/1, The Juggernaut/3 | 2268:38 2253:1 2468:26 | Mystic Chromatic Ooze
+trip Sparkfly Fen
+  finish Sunrise/2 | 2278:3 2278:6 2278:11 2278:12 2278:13 2278:14 2278:15 | Craft: Weighted Daysword Blade, Balanced Daysword Hilt · Get: Ancient Water Magics: Daysword Edition (Requires 100 Karka Shells), Herbal Magics: Daysword Edition (Requires 25 Passion Flowers), Stabilizing Magics: Daysword Edition (Requires 25 Stabilizing Matrices) · Buy: Sunrise Vol. 2 · Craft, then salvage: Dawn Experiment
+  stop Cuadinti | Zintl Holy Grounds Waypoint [&BMgBAAA=] | Sunrise/3 | 2630:sun-bead | 
+trip Metrica Province
+  make Sunrise/3 | 2630:0 | Craft: Illuminator
+  stop Luminates Plant | Hexane Regrade Waypoint [&BEUAAAA=] | Sunrise/3 | 2630:28 | Illuminator
+  stop Veteran Crazy Inquest Researcher | Jeztar Falls Waypoint [&BEEAAAA=] | Sunrise/3 | 2630:27 | Illuminator
+  stop Fire Elemental | Muridian Waypoint [&BEcAAAA=] | Sunrise/3 | 2630:30 | Illuminator, Matrix Cube Key
+trip The Grove
+  stop The House of Aife | Ronan's Waypoint [&BLwEAAA=] | Sunrise/3 | 2630:19 | Illuminator
+trip Frostgorge Sound
+  stop Krok's Ruin | Groznev Waypoint [&BHkCAAA=] | Sunrise/3 | 2630:22 | Illuminator
+trip Dry Top
+  stop Cavern of the Shining Lights | Repair Station Waypoint [&BJcHAAA=] | Sunrise/3 | 2630:16 | Illuminator
+trip Lornar's Pass
+  stop Griffonrook Run | False Lake Waypoint [&BOgAAAA=] | Sunrise/3 | 2630:17 | Illuminator
+trip Sparkfly Fen
+  stop Veteran Captain Ferrine | Fort Cadence Waypoint [&BMUBAAA=] | Sunrise/3 | 2630:24 | Illuminator
+trip Harathi Hinterlands
+  stop Ruins of Holy Demetra | Demetra Waypoint [&BKsAAAA=] | Sunrise/3 | 2630:21 | Illuminator
+  stop Fawcett's Bounty | Seraph's Landing Waypoint [&BKcAAAA=] | Sunrise/3 | 2630:14 | Illuminator
+trip Cursed Shore
+  stop The Wreck of the Golden Vanity | Meddler's Waypoint [&BB4DAAA=] | Sunrise/3 | 2630:5 | Illuminator
+trip Brisban Wildlands
+  stop Aurora's Remains | Triforge Point Waypoint [&BGQAAAA=] | Sunrise/3 | 2630:29 | Illuminator
+trip Kessex Hills
+  stop The Collapsed Observatory | Cereboth Waypoint [&BBIAAAA=] | Astralaria/4, Sunrise/3 | 2268:3 2630:13 | Illuminator
+trip Lion's Arch
+  stop Phoenix Roost | Claw Island Portage Waypoint [&BA8EAAA=] | Sunrise/3 | 2630:3 | Illuminator
+trip Plains of Ashford
+  stop Loreclaw Expanse | Loreclaw Waypoint [&BMcDAAA=] | Sunrise/3 | 2630:23 | Illuminator
+trip Fractals of the Mists
+  stop Aetherblade Fractal | - - | Astralaria/4, Sunrise/3 | 2268:19 2630:32 | Illuminator
+  stop Cliffside Fractal | - - | Sunrise/3 | 2630:2 | Illuminator
+  stop Aquatic Ruins Fractal | - - | Sunrise/3 | 2630:6 | Illuminator
+  stop Thaumanova Reactor Fractal | - - | Sunrise/3 | 2630:7 | Illuminator
+  stop Underground Facility Fractal | - - | Sunrise/3 | 2630:8 | Illuminator
+  stop Captain Mai Trin Boss Fractal | - - | Sunrise/3 | 2630:9 | Illuminator
+trip Mount Maelstrom
+  stop Hidden Garden | Crucible of Eternity Waypoint [&BEIFAAA=] | Astralaria/4, Sunrise/3 | 2268:23 2630:1 | Celestial Cartographer's Gear, Illuminator
+  stop Unguent Den | Gauntlet Waypoint [&BNMCAAA=] | Sunrise/3 | 2630:26 | Illuminator
+trip Straits of Devastation
+  stop Lightfoot Passage | Fort Trinity Waypoint [&BO4CAAA=] | Sunrise/3 | 2630:25 | Illuminator
+trip Fields of Ruin
+  stop Branded Mine | Tenaebron Waypoint [&BNcAAAA=] | Sunrise/3 | 2630:10 | Illuminator
+trip Malchor's Leap
+  stop Pyrite Peninsula | Waste Hollows Waypoint [&BKgCAAA=] | Sunrise/3 | 2630:4 | Illuminator
+trip Southsun Cove
+  stop Skipping Stones | Lion Point Waypoint [&BNAGAAA=] | Sunrise/3 | 2630:20 | Illuminator
+trip Gendarran Fields
+  stop Not So Secret | Broadhollow Waypoint [&BOEAAAA=] | Sunrise/3 | 2630:15 | Illuminator
+  stop Janusian Caves | Junction Haven Waypoint [&BO0AAAA=] | Sunrise/3 | 2630:31 | Illuminator
+trip Queensdale
+  stop Demongrub Pits | Godslost Waypoint [&BPwAAAA=] | Sunrise/3 | 2630:12 | Illuminator
+end Astralaria/4 | 2268:14 2268:4 2268:26 2268:37 2268:36 | Get: Krait Oil, Charr Constellation Chapter, Magic of the Elder Dragons · Buy the recipe and craft: Star Charter's Bag · Craft: Cosmic Power
+end Sunrise/3 | 2630:33 2630:34 | Buy: Sunrise Vol. 3 · Craft, then salvage: Perfected Daysword
+end The Juggernaut/3 | 2468:30 | Buy: The Juggernaut Vol. 3
+end Aurora/2 | 9863:forge | Mystic Forge: Aurora (Spark of Sentience, Mystic Tribute, Gift of Sentience and Gift of Draconic Mastery)

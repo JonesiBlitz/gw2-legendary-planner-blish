@@ -21,7 +21,7 @@ namespace LegendaryPlanner.UI {
             if (after.Count > 0) Ui.Write(row.Body, row.BodyWidth, Ui.Strong("Only after: "), Text.Some(after));
             var ticksOff = session.TicksOff(stop);
             if (ticksOff.Count > 0) Ui.Write(row.Body, row.BodyWidth, Ui.Fine($"Ticks off {string.Join(", ", ticksOff)}"));
-            foreach (var fetch in stop.Fetches) Ui.Write(row.Body, row.BodyWidth, Ui.Fine($"Get {fetch.Step.Name}, needed for {Text.Some(fetch.UsedFor)} ({(fetch.Weapon == VisionData.Name ? fetch.Collection : fetch.Stage.ToString())}). It isn't on the game's own list."));
+            foreach (var fetch in stop.Fetches) Ui.Write(row.Body, row.BodyWidth, Ui.Fine($"Get {fetch.Step.Name}, needed for {Text.Some(fetch.UsedFor)} ({(session.Route.IsAccessory(fetch.Weapon) ? fetch.Collection : fetch.Stage.ToString())}). It isn't on the game's own list."));
             Ui.Notes(row.Body, row.BodyWidth, session, stop.Steps.Select(s => s.Step));
             return row;
         }

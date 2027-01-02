@@ -137,4 +137,4 @@ trip Jahai Bluffs
   stop Jahai Insight: Fang of the Dragon | Soul's Vendetta Waypoint [&BIMLAAA=] | Vision/2 | 4771:k8 | 
   stop Jahai Insight: Scar Overlook | Venta Pass Waypoint [&BJMLAAA=] | Vision/2 | 4771:k9 | 
   stop Jahai Insight: Talon of the Dragon | Yatendi Village Waypoint [&BH4LAAA=] | Vision/2 | 4771:k10 | 
-end Vision/2 | 0:forge | Mystic Forge: Vision (Glimpse, Mystic Tribute, Gift of Prescience and Gift of Arid Mastery)
+end Vision/2 | 9935:forge | Mystic Forge: Vision (Glimpse, Mystic Tribute, Gift of Prescience and Gift of Arid Mastery)

@@ -195,11 +195,13 @@ namespace LegendaryPlanner.Tests {
 
         private static readonly AchievementProgress[] NoAchievements = new AchievementProgress[0];
 
-        private GroupState State(string group) => _session.Vision.Groups.Single(g => g.Group.Id == group).State;
+        private static readonly Accessory Vision = TestData.Accessory("Vision");
+
+        private GroupState State(string group) => _session.StatusOf(Vision).Groups.Single(g => g.Group.Id == group).State;
 
         [Fact]
         public void SwitchingAPrerequisiteOffAndOnKeepsTheRoute() {
-            _session.Choose(VisionData.Name, true);
+            _session.Choose(Vision.Name, true);
             WaitForPlan();
             var before = Order(_session);
             _session.Include("skyscale", false);
@@ -215,18 +217,18 @@ namespace LegendaryPlanner.Tests {
 
         [Fact]
         public void MasteriesAreAskedForOnlyWhenNothingIsKnown() {
-            var rift = TestData.Route.Vision.Groups.Single(g => g.Id == "rift");
-            Assert.False(_session.IsVisionChecked);
+            var rift = Vision.Groups.Single(g => g.Id == "rift");
+            Assert.False(_session.IsChecked);
             Assert.False(_session.IsUnknown(rift));
             _session.SetProgress(NoAchievements, true);
-            Assert.True(_session.IsVisionChecked);
+            Assert.True(_session.IsChecked);
             Assert.True(_session.IsUnknown(rift));
-            Assert.False(_session.IsUnknown(TestData.Route.Vision.Groups.Single(g => g.Id == "skyscale")));
+            Assert.False(_session.IsUnknown(Vision.Groups.Single(g => g.Id == "skyscale")));
             _session.SetProgress(NoAchievements, true, NoAchievements); // none trained is an answer too
             Assert.False(_session.IsUnknown(rift));
             Assert.Equal(GroupState.InRoute, State("rift"));
 
-            _session.SetProgress(NoAchievements, true, new[] { AchievementProgress.OfMastery(VisionData.SkyscaleMastery, 1), AchievementProgress.OfMastery(1, 5) });
+            _session.SetProgress(NoAchievements, true, new[] { AchievementProgress.OfMastery(21, 1), AchievementProgress.OfMastery(1, 5) });
             Assert.Equal(GroupState.Done, State("rift"));
             Assert.Single(_state.Progress); // other masteries aren't kept
             _session.SetProgress(NoAchievements, true); // no answer this time
@@ -234,17 +236,34 @@ namespace LegendaryPlanner.Tests {
             Assert.False(_session.IsUnknown(rift));
             _session.SetProgress(null, true);
             Assert.Empty(_state.Progress);
-            Assert.False(_session.IsVisionChecked);
+            Assert.False(_session.IsChecked);
         }
 
         [Fact]
-        public void ProgressFromBeforeVisionIsNotCalledChecked() {
+        public void ProgressFromAnOlderVersionIsNotCalledChecked() {
+            var gliding = TestData.Accessory("Aurora").Groups.Single(g => g.Id == "gliding");
             _state.ProgressAt = DateTime.UtcNow;
-            Assert.False(_session.IsVisionChecked);
+            _state.ProgressVersion = 2; // had Rift Repair's track, but not Aurora's
+            _state.Progress = new List<AchievementProgress> { AchievementProgress.OfMastery(21, 1) };
+            Assert.False(_session.IsChecked);
+            _session.SetProgress(NoAchievements, true); // now the masteries can't be read
+            Assert.True(_session.IsChecked);
+            Assert.True(_session.IsUnknown(gliding));
+            _session.SetProgress(NoAchievements, true); // nor the next time
+            Assert.True(_session.IsUnknown(gliding));
+            Assert.Equal(GroupState.Done, State("rift"));
+            _session.SetProgress(NoAchievements, true, NoAchievements);
+            Assert.False(_session.IsUnknown(gliding));
         }
 
         [Fact]
-        public void AllWeaponsLeavesVisionAlone() => Assert.DoesNotContain(VisionData.Name, _session.AllWeapons);
+        public void WhatSaysAnAccessoryIsMadeIsKept() {
+            _session.SetProgress(TestData.Route.Accessories.Select(a => new AchievementProgress { Id = a.Made, Done = true }), true);
+            Assert.All(TestData.Route.Accessories, a => Assert.True(_session.StatusOf(a).IsDone));
+        }
+
+        [Fact]
+        public void AllWeaponsLeavesTheAccessoriesAlone() => Assert.DoesNotContain(_session.AllWeapons, TestData.Route.IsAccessory);
 
         [Fact]
         public void NothingArrivesAfterDispose() {

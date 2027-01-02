@@ -6,10 +6,10 @@
 // Run tools/make-golden.mjs afterwards, so the tests compare against the same data.
 import { writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { addAccessories, readAccessories } from "./accessories.mjs";
 import { addNeeds, nameCrafts } from "./more-needs.mjs";
 import { movePlaces } from "./more-places.mjs";
 import { addStops } from "./more-stops.mjs";
-import { addVision, readVision } from "./vision.mjs";
 import { REPO, readData, websiteFolder } from "./website.mjs";
 
 const folder = websiteFolder();
@@ -20,7 +20,7 @@ console.log(`Added ${addNeeds(legendary.weapons)} things steps need first (more-
 console.log(`Corrected ${movePlaces(legendary)} places (more-places.mjs).`);
 const crafted = readData(folder, "crafted-data.js");
 console.log(`Said "craft" instead of "buy" for: ${nameCrafts(legendary.weapons, notes).join(", ") || "nothing"}.`);
-addVision(legendary, notes, readVision(folder));
+addAccessories(legendary, notes, readAccessories(folder));
 
 // ── Waypoint order ──────────────────────────────────────────────────────────
 // The JavaScript planner sorts stops with localeCompare. .NET Framework collates
@@ -116,10 +116,10 @@ if (lost.length) throw new Error(`No place for: ${lost.map((s) => s.target).join
 const silent = steps.filter((s) => !notes[s.key]);
 if (silent.length) console.warn(`${silent.length} steps have no note, e.g. ${silent[0].name}. Did the website's build:notes run after build:legendary?`);
 
-const route = { generatedAt: legendary.generatedAt, weapons: legendary.weapons, vision: legendary.vision, places: legendary.places, waypointOrder, mapIds, targetMapIds };
+const route = { generatedAt: legendary.generatedAt, weapons: legendary.weapons, accessories: legendary.accessories, places: legendary.places, waypointOrder, mapIds, targetMapIds };
 for (const [file, content] of [["route.json", route], ["notes.json", notes], ["crafted.json", slimCrafted]]) {
   const text = JSON.stringify(content);
   writeFileSync(join(REPO, "src", "LegendaryPlanner", "ref", file), text + "\n");
   console.log(`${file}: ${(text.length / 1024).toFixed(0)} KB`);
 }
-console.log(`${legendary.weapons.length - 1} weapons with collections and Vision (${steps.length} steps), ${crafted.weapons.length} crafted, ${areas.length} maps. Website data from ${legendary.generatedAt}.`);
+console.log(`${legendary.weapons.length - legendary.accessories.length} weapons with collections and ${legendary.accessories.map((a) => a.name).join(" and ")} (${steps.length} steps), ${crafted.weapons.length} crafted, ${areas.length} maps. Website data from ${legendary.generatedAt}.`);

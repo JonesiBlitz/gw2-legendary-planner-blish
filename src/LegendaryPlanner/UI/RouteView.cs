@@ -129,7 +129,7 @@ namespace LegendaryPlanner.UI {
         private IEnumerable<Span> Summary(int room) {
             var s = Plan.Summary;
             yield return Ui.Strong($"{Text.Count(s.Trips, "map trip")}, {Text.Count(s.Stops, "stop")}");
-            if (room > 580 && s.Weapons > 1 && !Session.HasVision && s.TripsSeparately > s.Trips) yield return Ui.Fine($"   One weapon at a time: {Text.Count(s.TripsSeparately, "trip")}, {Text.Count(s.StopsSeparately, "stop")}.");
+            if (room > 580 && s.Weapons > 1 && Session.ChosenAccessories.Count == 0 && s.TripsSeparately > s.Trips) yield return Ui.Fine($"   One weapon at a time: {Text.Count(s.TripsSeparately, "trip")}, {Text.Count(s.StopsSeparately, "stop")}.");
         }
 
         // ── One trip ─────────────────────────────────────────────────────────
@@ -157,7 +157,7 @@ namespace LegendaryPlanner.UI {
                 Ui.Write(_trip, width, Ui.Strong("Before you go", Ui.Heading));
                 foreach (var p in trip.Finish) Prepare(width, "Finish", p);
                 foreach (var stage in trip.Unlock) Unlock(width, stage);
-                foreach (var p in trip.Make) Prepare(width, p.Stage.Weapon == VisionData.Name ? "First, for" : "Make for", p); // also things to buy or wait for
+                foreach (var p in trip.Make) Prepare(width, Session.Route.IsAccessory(p.Stage.Weapon) ? "First, for" : "Make for", p); // also things to buy or wait for
                 Ui.Write(_trip, width, Ui.Strong("Then, on the map", Ui.Heading));
             }
             foreach (var stop in trip.Stops) _rows.Add(StopRow.Add(_trip, width, Session, stop));

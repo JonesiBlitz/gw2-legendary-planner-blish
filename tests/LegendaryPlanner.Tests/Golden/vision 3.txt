@@ -406,4 +406,4 @@ trip Dragonfall
   stop Dragonfall Insight: Skyscale Eyrie | The Underworld Waypoint [&BNELAAA=] | Vision/2 | 4771:k17 | 
 end HOPE/4 | 2250:35 2250:42 2250:58 | Craft: Arachnid Venom Decanter, Concentrated Maguuma Bacteria, Prototype
 end The Moot/3 | 2374:5 2374:10 2374:11 2374:13 2374:33 | Get: Crunchy Grasshopper, Bottle of Ancient Orrian Wine · Buy the recipe and craft: Piece of Orrian Sea Urchin Roe Sushi, Piece of Undersea Wurm Sushi · Buy: The Moot Vol. 3
-end Vision/2 | 0:forge | Mystic Forge: Vision (Glimpse, Mystic Tribute, Gift of Prescience and Gift of Arid Mastery)
+end Vision/2 | 9935:forge | Mystic Forge: Vision (Glimpse, Mystic Tribute, Gift of Prescience and Gift of Arid Mastery)

@@ -190,12 +190,12 @@ trip Dragonfall
   stop Skyscale Egg 1 | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4666:0 | 
   stop Gorrik (Dragonfall) (return) | The Underworld Waypoint [&BNELAAA=] | Vision/1 | 4714:7 | 
 trip Jahai Bluffs
-  stop Gorrik (Sun's Refuge) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4712:13 | 
+  stop Gorrik (Sun's Refuge) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4712:13 4745:0 | 
 trip Jahai Bluffs
   make Vision/1 | 4693:wait | Wait for: Gorrik's letter (2 hours after finishing Saving Skyscales)
   stop Gorrik (Sun's Refuge) (return) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4693:0 4693:1 | 
   stop Feed your hatchling, 12 times (Sun's Refuge) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4671:0 4671:4 4671:9 | 12 Pieces of Skyscale Food (buy, or make in the Mystic Forge)
-  stop Gorrik (Sun's Refuge) (return) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4693:5 4675:2 4675:5 4745:0 | 
+  stop Gorrik (Sun's Refuge) (return) | Venta Pass Waypoint [&BJMLAAA=] | Vision/1 | 4693:5 4675:2 4675:5 | 
   stop Gorrik (Fortress of Jahai) | Yatendi Village Waypoint [&BH4LAAA=] | Vision/1 | 4745:2 | 
 trip Domain of Kourna
   stop Flying Lesson—Domain of Kourna | Allied Encampment Waypoint [&BFcLAAA=] | Vision/1 | 4668:3 | 
@@ -235,4 +235,4 @@ end Incinerator/1 | 2564:1 2564:2 2564:3 2564:4 2564:5 2564:7 2564:9 | Get: Baux
 end Incinerator/2 | 2458:0 2458:1 2458:2 2458:3 2458:4 2458:7 2458:8 2458:11 2458:13 | Craft: Basic Mithril Dagger Requisition, The Art of Forging: Dagger Blade Edition, Mithril Dagger Blade Requisition, Weighted Dagger Blade, The Art of Forging: Dagger Hilt Edition, Superior Dagger Forging Tools · Get: Desert Magics: Dagger Edition (Requires 1000 Bandit Crests), Ancient Water Magics: Dagger Edition (Requires 100 Karka Shells) · Buy: Incinerator Vol. 2
 end The Bifrost/3 | 2187:14 2187:30 2187:31 | Get: Wind Rider's Light · Buy: The Bifrost Vol. 3 · Craft, then salvage: Perfected Staff
 end The Juggernaut/3 | 2468:28 2468:31 | Get: Aerated Ooze · Craft, then salvage: Perfected Hammer
-end Vision/2 | 0:forge | Mystic Forge: Vision (Glimpse, Mystic Tribute, Gift of Prescience and Gift of Arid Mastery)
+end Vision/2 | 9935:forge | Mystic Forge: Vision (Glimpse, Mystic Tribute, Gift of Prescience and Gift of Arid Mastery)

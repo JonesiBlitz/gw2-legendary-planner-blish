@@ -1,6 +1,6 @@
 {
   "name": "Legendary Precursor Planner",
-  "version": "0.1.11",
+  "version": "0.1.12",
   "namespace": "jonesiblitz.legendaryplanner",
   "package": "LegendaryPlanner.dll",
   "manifest_version": 1,

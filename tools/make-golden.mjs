@@ -9,15 +9,15 @@ import { availableParallelism } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { Worker, isMainThread, parentPort, workerData } from "node:worker_threads";
+import { addAccessories, readAccessories } from "./accessories.mjs";
 import { addNeeds, nameCrafts } from "./more-needs.mjs";
 import { movePlaces } from "./more-places.mjs";
 import { addStops } from "./more-stops.mjs";
-import { addVision, readVision } from "./vision.mjs";
 import { REPO, importCore, importWeb, readData, websiteFolder } from "./website.mjs";
 
 const folder = isMainThread ? websiteFolder() : workerData.folder;
 const { plan, byAction } = await importCore(folder);
-const { visionLeft, visionMaterials } = await importWeb(folder, "legendary-vision.js");
+const { accessoryGates, accessoryLeft, accessoryMaterials } = await importWeb(folder, "legendary-accessories.js");
 const data = readData(folder, "legendary-data.js");
 // The same corrections as the module's data, so both planners get the same.
 const notes = readData(folder, "notes-data.js");
@@ -25,8 +25,8 @@ addStops(data, notes);
 addNeeds(data.weapons);
 movePlaces(data);
 nameCrafts(data.weapons, notes);
-const vision = readVision(folder);
-addVision(data, notes, vision);
+const accessories = readAccessories(folder);
+addAccessories(data, notes, accessories);
 
 // What web/legendary.js does before it calls the planner (stepsLeft and remaining).
 function input({ weapons: names, progress, ticks, off = [] }) {
@@ -41,7 +41,7 @@ function input({ weapons: names, progress, ticks, off = [] }) {
   };
   const started = [];
   const weapons = [];
-  for (const w of data.weapons.filter((w) => w.weapon !== vision.weapon)) {
+  for (const w of data.weapons.filter((w) => w.gen)) {
     if (!names.includes(w.weapon)) continue;
     const collections = w.collections.map((c) => {
       const steps = stepsLeft(c);
@@ -50,19 +50,25 @@ function input({ weapons: names, progress, ticks, off = [] }) {
     });
     if (collections.some((c) => c.steps.length)) weapons.push({ weapon: w.weapon, collections });
   }
-  if (names.includes(vision.weapon)) {
-    const { collections } = visionLeft(vision, byId, ticked, new Set(off));
+  for (const accessory of accessories.filter((a) => names.includes(a.weapon))) {
+    const { collections } = accessoryLeft(accessory, byId, ticked, new Set(off));
     started.push(...collections.map((c) => c.achievementId)); // nothing of it is unlocked at Hobbs
-    if (collections.some((c) => c.steps.length)) weapons.push({ weapon: vision.weapon, collections });
+    if (collections.some((c) => c.steps.length)) weapons.push({ weapon: accessory.weapon, collections });
   }
   return { weapons, started };
 }
 
-/** What the website's card for Vision says. */
-function card({ progress, ticks, off }) {
+/** What the website's card for an accessory says. */
+function card(accessory, { progress, ticks, off }) {
   const byId = new Map(progress.map((a) => [a.id, a]));
-  const { left, groups, kneels } = visionLeft(vision, byId, new Set(ticks), new Set(off));
-  return { left, kneels: kneels.done, groups: groups.map((g) => `${g.id} ${g.state} ${g.left}/${g.total}`), materials: visionMaterials(vision, groups).map(([name, count]) => `${count} ${name}`) };
+  const now = accessoryLeft(accessory, byId, new Set(ticks), new Set(off));
+  return {
+    left: now.left,
+    kneels: now.kneels?.done ?? null,
+    groups: now.groups.map((g) => `${g.id} ${g.state} ${g.left}/${g.total}`),
+    gates: accessoryGates(accessory, now),
+    materials: accessoryMaterials(accessory, now.groups).map(([name, count]) => `${count} ${name}`),
+  };
 }
 
 const serves = (list) => list.map((s) => `${s.weapon}/${s.part}`).join(", ");
@@ -108,22 +114,28 @@ function someProgress(names) {
   return { progress, ticks };
 }
 
-/** The same for Vision, with what only it looks at: counts, masteries and the switches. */
-function someVisionProgress(much) {
+/** The same for an accessory, with what only those look at: counts, masteries and the switches. */
+function someAccessoryProgress(accessory, much) {
   const progress = [];
   const ticks = [];
-  for (const c of vision.collections.filter((c) => c.achievementId > 0)) {
+  for (const c of accessory.collections.filter((c) => c.achievementId > 0 && c.achievementId !== accessory.made)) {
     const roll = random();
     const bits = c.steps.filter((s) => typeof s.bit === "number" && random() < much).map((s) => s.bit);
     if (roll < much / 2) progress.push({ id: c.achievementId, done: true });
     else if (roll < 0.5) progress.push({ id: c.achievementId, done: false, bits, unlocked: random() < 0.5, current: Math.floor(random() * 3) });
     for (const s of c.steps) if (random() < much / 4) ticks.push(`${c.achievementId}:${s.bit}`);
   }
-  if (random() < much) progress.push({ id: -21, done: false, bits: random() < 0.5 ? [0] : [0, 1, 2] });
-  return { progress, ticks, off: vision.groups.filter((g) => g.name && random() < 0.25).map((g) => g.id) };
+  const entry = (key) => Number(key.split(":")[0]);
+  for (const id of new Set(accessory.groups.map((g) => g.done).filter((done) => done?.startsWith("-")).map(entry)))
+    if (random() < much) progress.push({ id, done: false, bits: random() < 0.5 ? [0] : [0, 1, 2, 3, 4] });
+  // What can say a step is done while its own collection isn't open yet.
+  for (const key of accessory.collections.flatMap((c) => c.steps.map((s) => s.doneBy)).filter(Boolean))
+    if (entry(key) !== accessory.made && !progress.some((p) => p.id === entry(key)) && random() < much / 2) progress.push({ id: entry(key), done: true });
+  return { progress, ticks, off: accessory.groups.filter((g) => g.name && random() < 0.25).map((g) => g.id) };
 }
 
-const all = data.weapons.map((w) => w.weapon).filter((w) => w !== vision.weapon);
+const all = data.weapons.filter((w) => w.gen).map((w) => w.weapon);
+const [vision, aurora] = accessories;
 const fresh = { progress: [], ticks: [] };
 const cases = all.map((w) => ({ name: `one ${w}`, weapons: [w], ...fresh, runs: 60 }));
 for (let i = 1; i <= 12; i++) {
@@ -138,9 +150,21 @@ cases.push({ name: "vision with a skyscale", weapons: [vision.weapon], progress:
 for (let i = 1; i <= 6; i++) {
   const weapons = all.filter(() => random() < 0.15);
   const mine = someProgress(weapons);
-  const its = someVisionProgress(i * 0.12);
+  const its = someAccessoryProgress(vision, i * 0.12);
   cases.push({ name: `vision ${i}`, weapons: [...weapons, vision.weapon], progress: [...mine.progress, ...its.progress], ticks: [...mine.ticks, ...its.ticks], off: its.off, runs: 40 });
 }
+cases.push({ name: "aurora", weapons: [aurora.weapon], ...fresh, off: [], runs: 60 });
+cases.push({ name: "aurora with the seed", weapons: [aurora.weapon], progress: [{ id: 3522, done: false, bits: [0], unlocked: true }, { id: 3123, done: true }, { id: -13, done: false, bits: [0, 1, 2, 3, 4] }], ticks: [], off: [], runs: 60 });
+for (let i = 1; i <= 4; i++) {
+  const weapons = all.filter(() => random() < 0.15);
+  const mine = someProgress(weapons);
+  const its = someAccessoryProgress(aurora, i * 0.15);
+  cases.push({ name: `aurora ${i}`, weapons: [...weapons, aurora.weapon], progress: [...mine.progress, ...its.progress], ticks: [...mine.ticks, ...its.ticks], off: its.off, runs: 40 });
+}
+// Both, for somebody who has Vision, and for somebody half way.
+cases.push({ name: "both, vision made", weapons: [vision.weapon, aurora.weapon], progress: [{ id: vision.made, done: true }], ticks: [], off: [], runs: 40 });
+const half = accessories.map((a) => someAccessoryProgress(a, 0.5));
+cases.push({ name: "both", weapons: [vision.weapon, aurora.weapon], progress: half.flatMap((h) => h.progress), ticks: half.flatMap((h) => h.ticks), off: half.flatMap((h) => h.off), runs: 30 });
 // The one the module really runs for "Select all": same number of tries as the website.
 cases.push({ name: "everything", weapons: all, ...fresh, runs: 600 });
 
@@ -156,8 +180,12 @@ if (isMainThread) {
   }
   rmSync(out, { recursive: true, force: true });
   mkdirSync(out, { recursive: true });
-  const cards = Array.from({ length: 60 }, (_, i) => ({ ...someVisionProgress(i / 60) })).map((c) => ({ ...c, card: card(c) }));
-  writeFileSync(join(out, "vision-cards.json"), `[\n${cards.map((c) => JSON.stringify(c)).join(",\n")}\n]\n`);
+  const cards = accessories.flatMap((a) =>
+    Array.from({ length: 60 }, (_, i) => someAccessoryProgress(a, i / 60))
+      .concat({ progress: [{ id: a.made, done: true }], ticks: [], off: [] })
+      .map((c) => ({ accessory: a.weapon, ...c, card: card(a, c) })),
+  );
+  writeFileSync(join(out, "accessory-cards.json"), `[\n${cards.map((c) => JSON.stringify(c)).join(",\n")}\n]\n`);
   // Taken from the end, so the longest case starts first.
   const queue = cases.map((_, i) => i);
   const next = () =>

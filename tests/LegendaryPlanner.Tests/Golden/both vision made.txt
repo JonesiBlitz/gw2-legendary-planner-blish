@@ -1,0 +1,213 @@
+{"weapons":["Vision","Aurora"],"progress":[{"id":9935,"done":true}],"ticks":[],"off":[],"runs":40}
+summary weapons=1 stops=159/141 minimum=159 trips=41/31
+trip Lake Doric
+  stop Quaggan Food | Doric's Landing Waypoint [&BK0JAAA=] | Aurora/1 | 3383:5 | 
+  stop Fancy Greatsword | Doric's Landing Waypoint [&BK0JAAA=] | Aurora/1 | 3383:6 | 
+  stop Pearl Shell | Doric's Landing Waypoint [&BK0JAAA=] | Aurora/1 | 3383:10 | 
+  stop Pinkeen's Forgotten Chest | Doric's Landing Waypoint [&BK0JAAA=] | Aurora/1 | 3383:12 | 
+  stop Justiciar Agatha | Doric's Landing Waypoint [&BK0JAAA=] | Aurora/1 | 3383:13 | 
+  stop Doric Dam Splinter | Doric's Landing Waypoint [&BK0JAAA=] | Aurora/1 | 3383:17 | 
+  stop Shipping Orders | Lakeside Bazaar Waypoint [&BLQJAAA=] | Aurora/1 | 3383:0 | 
+  stop Destroy the Jade Cannon | Lakeside Bazaar Waypoint [&BLQJAAA=] | Aurora/1 | 3383:1 | 
+  stop Fishing Supplies | Lakeside Bazaar Waypoint [&BLQJAAA=] | Aurora/1 | 3383:7 | 
+  stop Bloodstone-Infused Toadstool | Lakeside Bazaar Waypoint [&BLQJAAA=] | Aurora/1 | 3383:11 | 
+  stop Legendary Cairn the Queenslayer | Lakeside Bazaar Waypoint [&BLQJAAA=] | Aurora/1 | 3383:14 | 
+  stop Exemplar Ylan | Lakeside Bazaar Waypoint [&BLQJAAA=] | Aurora/1 | 3383:16 | 
+  stop Noran | Red Leaf Retreat Waypoint [&BK8JAAA=] | Aurora/1 | 3383:2 | 
+  stop Tower Stone | Red Leaf Retreat Waypoint [&BK8JAAA=] | Aurora/1 | 3383:3 | 
+  stop Bandit Spirit | Red Leaf Retreat Waypoint [&BK8JAAA=] | Aurora/1 | 3383:4 | 
+  stop Peach Tree | Red Leaf Retreat Waypoint [&BK8JAAA=] | Aurora/1 | 3383:8 3383:9 | 
+  stop Siegemaster Immelhoof | Red Leaf Retreat Waypoint [&BK8JAAA=] | Aurora/1 | 3383:15 | 
+trip Ember Bay
+  make Aurora/1 | -8:4 | Train: Advanced Gliding (Gliding mastery, level 5)
+  stop Mursaat Tokens (Caliph's Steps) | Castaway Circus Waypoint [&BHgJAAA=] | Aurora/1 | 3129:8 3129:19 3129:31 3129:32 3129:33 3129:37 | 
+  stop Mursaat Tokens (Osprey Pillars) | Castaway Circus Waypoint [&BHgJAAA=] | Aurora/1 | 3129:11 | 
+  stop Sloth Queen | Castaway Circus Waypoint [&BHgJAAA=] | Aurora/1 | 3129:12 | 
+  stop Skip up the Volcano | Castaway Circus Waypoint [&BHgJAAA=] | Aurora/1 | 3129:22 3129:23 3129:24 3129:28 3129:30 | 
+  stop Mursaat Tokens (Shipwreck Beach) | Castaway Circus Waypoint [&BHgJAAA=] | Aurora/1 | 3129:25 3129:27 | 
+  stop Mursaat Tokens (Fractured Caldera) | Crumbling Trail Waypoint [&BGAJAAA=] | Aurora/1 | 3129:6 3129:14 3129:21 | 
+  stop Mursaat Tokens (Infernal Cape) | Promontory Waypoint [&BF8JAAA=] | Aurora/1 | 3129:0 3129:13 3129:15 3129:26 | 
+  stop Mursaat Tokens (Burning Grotto) | Promontory Waypoint [&BF8JAAA=] | Aurora/1 | 3129:1 3129:2 3129:3 3129:9 3129:17 3129:18 3129:34 3129:35 3129:36 | 
+  stop Mursaat Tokens (Smoldering Inlet) | Promontory Waypoint [&BF8JAAA=] | Aurora/1 | 3129:4 3129:7 3129:10 | 
+  stop Mursaat Tokens (Bleeding Pulpit) | Promontory Waypoint [&BF8JAAA=] | Aurora/1 | 3129:20 3129:38 | 
+  stop Mursaat Tokens (Lava Flats) | Scratch Gate Waypoint [&BFUJAAA=] | Aurora/1 | 3129:5 | 
+  stop Mursaat Tokens (Skritt Anchorage) | Scratch Gate Waypoint [&BFUJAAA=] | Aurora/1 | 3129:16 3129:29 | 
+  stop Mursaat Tokens (Ashen Skerries) | Scratch Gate Waypoint [&BFUJAAA=] | Aurora/1 | 3129:39 | 
+trip Bloodstone Fen
+  stop Scraps of Paper (Depths of the Maw) | Depths of the Maw Waypoint [&BD8JAAA=] | Aurora/1 | 3075:1 | 
+  stop Scraps of Paper (Ground Zero) | Ground Zero Waypoint [&BEEJAAA=] | Aurora/1 | 3071:3 3071:11 3075:2 3075:6 3075:10 3075:14 3060:3 3060:5 3060:6 3060:7 | 
+  stop Scraps of Paper (Soulkeeper's Airship) | Soulkeeper's Airship Waypoint [&BEsJAAA=] | Aurora/1 | 3071:5 3071:7 3071:8 3071:12 3071:13 3075:11 3075:12 3075:13 3060:13 3060:14 | 
+  stop Scraps of Paper (Zealot's Overlook) | Zealot's Overlook Waypoint [&BE4JAAA=] | Aurora/1 | 3071:1 3071:2 3071:4 3071:6 3071:9 3071:10 3071:14 3075:3 3075:4 3075:5 3075:7 3075:8 3075:9 3060:1 3060:2 3060:4 3060:8 3060:9 3060:10 3060:11 3060:12 | 
+trip Draconis Mons
+  make Aurora/1 | -13:4 | Train: Oakheart's Reach (Ancient Magics mastery, level 5)
+  stop Zinn's Recorders (Ancient Hollow) | Ancient Hollow Waypoint [&BNUJAAA=] | Aurora/1 | 3429:6 3429:9 3429:13 | 
+  stop Rosewood | Ancient Hollow Waypoint [&BNUJAAA=] | Aurora/1 | 3402:6 | Fire Orchid Blossom
+  stop Zinn's Recorders (Heathen's Hold) | Heathen's Hold Waypoint [&BM0JAAA=] | Aurora/1 | 3429:0 3429:1 3429:2 3429:3 3429:4 3429:5 3429:7 3429:8 3429:10 3429:11 3429:12 | 
+  stop Liriodendron | Heathen's Hold Waypoint [&BM0JAAA=] | Aurora/1 | 3402:4 | Fire Orchid Blossom
+  stop Broadleaf | Mariner Landing Waypoint [&BL0JAAA=] | Aurora/1 | 3402:5 | Fire Orchid Blossom
+trip Lake Doric
+  make Aurora/1 | 3522:gleam 3522:0 | Mystic Forge: Gleam of Sentience · Buy: Sentient Seed (1,000 Unbound Magic, from the Gleam of Sentience in your bags)
+  stop Lieutenant Bran | Doric's Landing Waypoint [&BK0JAAA=] | Aurora/1 | 3491:2 3491:13 | 50 Jade Shards, 210,000 Karma
+  stop Baron Jon Xander | Doric's Landing Waypoint [&BK0JAAA=] | Aurora/1 | 3491:7 | 
+  stop Jade Fragments | Lakeside Bazaar Waypoint [&BLQJAAA=] | Aurora/1 | 3491:1 | 
+  stop Exemplar Ylan (return) | Lakeside Bazaar Waypoint [&BLQJAAA=] | Aurora/1 | 3491:3 3491:14 | 50 Jade Shards, 210,000 Karma
+  stop Cin Fursarai | Lakeside Bazaar Waypoint [&BLQJAAA=] | Aurora/1 | 3491:5 | 
+  stop Elder Vern | Lakeside Bazaar Waypoint [&BLQJAAA=] | Aurora/1 | 3491:6 | 
+  stop Destroy the Jade Cannon (return) | Lakeside Bazaar Waypoint [&BLQJAAA=] | Aurora/1 | 3491:11 3491:12 | 
+  stop Not All Who Wander Are Lost | Lakeside Bazaar Waypoint [&BLQJAAA=] | Aurora/1 | 3491:15 | 
+  stop Noran (return) | Red Leaf Retreat Waypoint [&BK8JAAA=] | Aurora/1 | 3491:4 | 
+  stop Bloodstone-crazed centaurs | Red Leaf Retreat Waypoint [&BK8JAAA=] | Aurora/1 | 3491:8 | 
+  stop Siegemaster Immelhoof (return) | Red Leaf Retreat Waypoint [&BK8JAAA=] | Aurora/1 | 3491:9 | 
+  stop Noran's Safe Room | Red Leaf Retreat Waypoint [&BK8JAAA=] | Aurora/1 | 3491:10 | Key to Noran's Secret Chest
+trip Siren's Landing
+  stop Queen Yasamin | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:1 3495:3 | 200 Orrian Pearls, 315,000 Karma
+  stop King Zoran | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:2 | 
+  stop Queen Mahtab | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:4 | 
+  stop King Reza | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:5 | 
+  stop Queen Bahar | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:6 | 
+  stop Unchained Wyvern | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:8 | 
+  stop Champion Horrid Illusion | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:9 | 
+  stop Abaddon's Ascent | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:10 | 
+  stop Orrian Oyster | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:11 | 
+  stop Rotted Silverback | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:12 | 
+  stop Spider Queen | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:13 | 
+  stop Spectre of Wrath | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:14 | 
+  stop Putrid Broodmother | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:15 | 
+  stop Hidden Reliquary Chest | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:7 | 
+trip Ember Bay
+  stop Champion Pyroclastic Jade Construct | Castaway Circus Waypoint [&BHgJAAA=] | Aurora/1 | 3529:2 | 
+  stop Skip up the Volcano (return) | Castaway Circus Waypoint [&BHgJAAA=] | Aurora/1 | 3529:3 | 
+  stop Vice Chief Hernandez | Castaway Circus Waypoint [&BHgJAAA=] | Aurora/1 | 3529:4 | 
+  stop Explorer Rakk | Castaway Circus Waypoint [&BHgJAAA=] | Aurora/1 | 3529:8 | 
+  stop Sloth Queen (return) | Castaway Circus Waypoint [&BHgJAAA=] | Aurora/1 | 3529:13 | 
+  stop Petrified Stump | Crumbling Trail Waypoint [&BGAJAAA=] | Aurora/1 | 3529:1 | 
+  stop Scientist Vratt | Crumbling Trail Waypoint [&BGAJAAA=] | Aurora/1 | 3529:7 | 
+  stop Vermignus | Crumbling Trail Waypoint [&BGAJAAA=] | Aurora/1 | 3529:11 | 
+  stop Research Assistant Ulaa | Promontory Waypoint [&BF8JAAA=] | Aurora/1 | 3529:5 | 
+  stop Molten Dominator | Promontory Waypoint [&BF8JAAA=] | Aurora/1 | 3529:14 | 
+  stop Second-to-Last-Or-So Mate Bowz | Scratch Gate Waypoint [&BFUJAAA=] | Aurora/1 | 3529:6 | 
+  stop Skrilla | Scratch Gate Waypoint [&BFUJAAA=] | Aurora/1 | 3529:10 | 
+  stop Pirate Captain Huuhes | Scratch Gate Waypoint [&BFUJAAA=] | Aurora/1 | 3529:12 | 
+  stop Skritt Stash | Scratch Gate Waypoint [&BFUJAAA=] | Aurora/1 | 3529:9 | 
+trip Bloodstone Fen
+  stop Champion Jade Armor | Ground Zero Waypoint [&BEEJAAA=] | Aurora/1 | 3500:4 | 
+  stop Legendary Unbound Guardian | Ground Zero Waypoint [&BEEJAAA=] | Aurora/1 | 3500:11 | 
+  stop Natto | Soulkeeper's Airship Waypoint [&BEsJAAA=] | Aurora/1 | 3500:7 | 50 Blood Rubies, 5,000 Unbound Magic
+  stop Around Bloodstone Fen | Zealot's Overlook Waypoint [&BE4JAAA=] | Aurora/1 | 3500:1 3500:3 3500:6 3500:8 3500:9 3500:10 | 
+  stop Ghostly Justiciar Hablion | Zealot's Overlook Waypoint [&BE4JAAA=] | Aurora/1 | 3500:2 | 
+  stop Ghosts (Colosseum of the Faithful) | Zealot's Overlook Waypoint [&BE4JAAA=] | Aurora/1 | 3500:5 | 
+trip Bitterfrost Frontier
+  stop Svanir Seer | Koda's Welcome Waypoint [&BIEJAAA=] | Aurora/1 | 3499:6 | 
+  stop Slooshoo | Sorrow's Eclipse Waypoint [&BH0JAAA=] | Aurora/1 | 3178:recipes | 5,000 Unbound Magic, 25 gold
+  stop Winterberry Bush | Sorrow's Eclipse Waypoint [&BH0JAAA=] | Aurora/1 | 3499:1 | 
+  stop Icebound Chest | Sorrow's Eclipse Waypoint [&BH0JAAA=] | Aurora/1 | 3499:2 | 
+  stop Sun Warming | Sorrow's Eclipse Waypoint [&BH0JAAA=] | Aurora/1 | 3499:3 | 
+  stop Woomulla | Sorrow's Eclipse Waypoint [&BH0JAAA=] | Aurora/1 | 3499:4 | 
+  stop Farmer Simooba | Sorrow's Eclipse Waypoint [&BH0JAAA=] | Aurora/1 | 3499:5 | 
+  stop Beacons of Koda | Sorrow's Eclipse Waypoint [&BH0JAAA=] | Aurora/1 | 3499:8 3499:9 3499:10 3499:11 3499:12 | 
+  stop Hot springs (Blister Cauldron) | Sorrow's Eclipse Waypoint [&BH0JAAA=] | Aurora/1 | 3499:elixir | 12 Fresh Winterberries, 8 Clumps of Frostbitten Suet, 3 Cold Resistant Eggshells, Grawl Firestone
+  stop Icebound Chests (The Bitter Cold) | Sorrow's Eclipse Waypoint [&BH0JAAA=] | Aurora/1 | 3499:13 | 
+trip Auric Basin
+  make Aurora/1 | 3178:1 3178:2 3178:3 3178:4 3178:5 3178:6 3178:0 | Craft or buy: Dragon Hatchling Doll Frame (Huntsman 450), Gossamer Stuffing (Tailor 450), Dragon Hatchling Doll Hide (Leatherworker 450), Dragon Hatchling Doll Eye (Artificer 450), Dragon Hatchling Doll Adornments (Jeweler 400) · Combine: Dragon Hatchling Doll · Finish: Token of Affection (the story step Precocious Aurene)
+  stop Aurene (Tarir) | Forgotten City Waypoint [&BMYHAAA=] | Aurora/1 | 3178:7 | Dragon Hatchling Doll
+trip Draconis Mons
+  make Aurora/1 | 3402:1 3402:0 | Buy: Druid Runestone (5 fragments from the vendors in Draconis Mons) · Finish: Volcano's Heart (the story of Flashpoint)
+  stop Z.O.X. | Ancient Hollow Waypoint [&BNUJAAA=] | Aurora/1 | 3547:5 | 
+  stop Escaped Prisoner Arissea | Heathen's Hold Waypoint [&BM0JAAA=] | Aurora/1 | 3547:3 | 
+  stop Mark I Golemite | Heathen's Hold Waypoint [&BM0JAAA=] | Aurora/1 | 3547:4 | 
+  stop Searing Ascent | Heathen's Hold Waypoint [&BM0JAAA=] | Aurora/1 | 3547:6 | 
+  stop Kill the Devourer Champion | Heathen's Hold Waypoint [&BM0JAAA=] | Aurora/1 | 3547:7 | 
+  stop Zinn's Stash | Heathen's Hold Waypoint [&BM0JAAA=] | Aurora/1 | 3547:8 | 
+  stop Primordial Orchid | Heathen's Hold Waypoint [&BM0JAAA=] | Aurora/1 | 3547:13 | 
+  stop Kodama | Heathen's Hold Waypoint [&BM0JAAA=] | Aurora/1 | 3402:2 3402:3 3445:10 | Fire Orchid Blossom, 3 Fire Orchid Blossoms
+  stop Tactician Tunelle | Mariner Landing Waypoint [&BL0JAAA=] | Aurora/1 | 3547:2 | 
+trip Brisban Wildlands
+  stop Restless Arboreal Spirit | Seraph Observers Waypoint [&BGIAAAA=] | Aurora/1 | 3445:4 | 
+trip Queensdale
+  stop Veteran Rotting Ancient Oakheart | Phinney Waypoint [&BPMAAAA=] | Aurora/1 | 3445:7 | 
+trip Draconis Mons
+  stop Rosewood (return) | Ancient Hollow Waypoint [&BNUJAAA=] | Aurora/1 | 3445:13 | 3 Fire Orchid Blossoms
+  stop Liriodendron (return) | Heathen's Hold Waypoint [&BM0JAAA=] | Aurora/1 | 3445:11 | 3 Fire Orchid Blossoms
+  stop Greater Wardbough | Mariner Landing Waypoint [&BL0JAAA=] | Aurora/1 | 3547:12 3445:1 | 
+  stop Broadleaf (return) | Mariner Landing Waypoint [&BL0JAAA=] | Aurora/1 | 3445:12 | 3 Fire Orchid Blossoms
+trip Draconis Mons
+  make Aurora/1 | 3445:runestones | Buy: 3 Druid Runestones (one a day)
+  stop Kodama (return) | Heathen's Hold Waypoint [&BM0JAAA=] | Aurora/1 | 3445:2 3445:3 3445:5 3445:6 3445:8 3445:9 3447:16 3447:20 | 5 Fire Orchid Blossoms, Charged Lodestone, Fire Orchid Seed
+trip Draconis Mons
+  stop Champion Emperor Mattake | Ancient Hollow Waypoint [&BNUJAAA=] | Aurora/1 | 3447:4 | 
+  stop Webby Mother | Ancient Hollow Waypoint [&BNUJAAA=] | Aurora/1 | 3447:7 | 
+  stop Rosewood (return) | Ancient Hollow Waypoint [&BNUJAAA=] | Aurora/1 | 3447:19 | 5 Fire Orchid Blossoms, Molten Lodestone
+  stop Bloodstone-Charged Lava Wurm | Heathen's Hold Waypoint [&BM0JAAA=] | Aurora/1 | 3547:11 3447:10 | 
+  stop Champion Inquest Power Suit Mark III | Heathen's Hold Waypoint [&BM0JAAA=] | Aurora/1 | 3447:13 | 
+  stop Liriodendron (return) | Heathen's Hold Waypoint [&BM0JAAA=] | Aurora/1 | 3447:17 | 5 Fire Orchid Blossoms, Glacial Lodestone
+  stop Stonehead King | Mariner Landing Waypoint [&BL0JAAA=] | Aurora/1 | 3447:1 | 
+  stop Broadleaf (return) | Mariner Landing Waypoint [&BL0JAAA=] | Aurora/1 | 3447:18 | 5 Fire Orchid Blossoms, Onyx Lodestone
+trip Draconis Mons
+  make Aurora/1 | 3447:runestones 3436:crystal | Buy: 5 Druid Runestones (one a day) · Craft: Vision Crystal (any armor or weapon discipline, level 500)
+  stop Kodama (return) | Heathen's Hold Waypoint [&BM0JAAA=] | Aurora/1 | 3447:2 3447:3 3447:5 3447:6 3447:8 3447:9 3447:11 3447:12 3447:14 3447:15 3436:18 3436:19 | Vision Crystal, 10 Fire Orchid Blossoms, 5 Charged Lodestones
+trip Cursed Shore
+  stop Cathedral of Verdance | Verdance Waypoint [&BBsDAAA=] | Aurora/1 | 3436:25 | 3 Fire Orchid Seeds
+trip Dry Top
+  stop Uplands Oasis | Vine Bridge Waypoint [&BIYHAAA=] | Aurora/1 | 3436:24 | 3 Fire Orchid Seeds
+trip Draconis Mons
+  stop Legendary Destroyer Ignis | Ancient Hollow Waypoint [&BNUJAAA=] | Aurora/1 | 3547:9 3436:4 | 
+  stop Rosewood (return) | Ancient Hollow Waypoint [&BNUJAAA=] | Aurora/1 | 3436:22 | 10 Fire Orchid Blossoms, 5 Molten Lodestones
+  stop Fertile Soil (Ancient Hollow) | Ancient Hollow Waypoint [&BNUJAAA=] | Aurora/1 | 3436:31 | Fire Orchid Seed
+  stop Legendary Destroyer Aestus | Heathen's Hold Waypoint [&BM0JAAA=] | Aurora/1 | 3547:10 3436:2 | 
+  stop Champion Molten Desecrator | Heathen's Hold Waypoint [&BM0JAAA=] | Aurora/1 | 3436:6 | 
+  stop Liriodendron (return) | Heathen's Hold Waypoint [&BM0JAAA=] | Aurora/1 | 3436:20 | 10 Fire Orchid Blossoms, 5 Glacial Lodestones
+  stop Fertile Soil (Eastern Boiling Sea) | Heathen's Hold Waypoint [&BM0JAAA=] | Aurora/1 | 3436:26 | Fire Orchid Seed
+  stop Fertile Soil (Rata Arcanum) | Heathen's Hold Waypoint [&BM0JAAA=] | Aurora/1 | 3436:28 | Fire Orchid Seed
+  stop Fertile Soil (Frothing Pedestal) | Heathen's Hold Waypoint [&BM0JAAA=] | Aurora/1 | 3436:29 | Fire Orchid Seed
+  stop Fertile Soil (Nu II Vault) | Heathen's Hold Waypoint [&BM0JAAA=] | Aurora/1 | 3436:30 | Fire Orchid Seed
+  stop Broadleaf (return) | Mariner Landing Waypoint [&BL0JAAA=] | Aurora/1 | 3436:21 | 10 Fire Orchid Blossoms, 5 Onyx Lodestones
+  stop Fertile Soil (Wind Rider Ledge) | Mariner Landing Waypoint [&BL0JAAA=] | Aurora/1 | 3436:27 | Fire Orchid Seed
+trip Malchor's Leap
+  stop Elementals (Cathedral of Eternal Radiance) | Lyssa Waypoint [&BK0CAAA=] | Aurora/1 | 3436:9 3436:11 3436:13 3436:15 | 
+trip Mount Maelstrom
+  stop Hidden Garden | Crucible of Eternity Waypoint [&BEIFAAA=] | Aurora/1 | 3436:23 | 3 Fire Orchid Seeds
+trip Draconis Mons
+  make Aurora/1 | 3436:runestones | Buy: 7 Druid Runestones (one a day)
+  stop Kodama (return) | Heathen's Hold Waypoint [&BM0JAAA=] | Aurora/1 | 3436:3 3436:5 3436:7 3436:8 3436:10 3436:12 3436:14 3436:16 3436:17 | 
+trip Malchor's Leap
+  finish Aurora/1 | 3522:gifts 3500:0 3529:0 3499:0 3499:7 3491:0 3547:0 3547:1 3495:0 | Buy: Gift of Bloodstone Magic and Gift of Dragon Magic (Miyani, at the Mystic Forge in Lion's Arch) · Get: Bloodstone Crown (the "Out of the Shadows" Mastery achievement, or the Bloodstone Fen or Living World Season 3 Reward Track in PvP or WvW), Heavy Dragonscale Epaulets (the "Rising Flames" Mastery achievement, or the Ember Bay or Living World Season 3 Reward Track in PvP or WvW), Heavy Glacial Gauntlets (the "A Crack in the Ice" Mastery achievement, or the Bitterfrost Frontier or Living World Season 3 Reward Track in PvP or WvW), Mini Aurene, White Mantle Elite Guard Mask (the "The Head of the Snake" Mastery achievement, or the Lake Doric or Living World Season 3 Reward Track in PvP or WvW), Heavy Houndskin Mantle (the "Flashpoint" Mastery achievement, or the Draconis Mons or Living World Season 3 Reward Track in PvP or WvW), The Wayfarer's Henge, Heavy Mursaat Brogans (the "One Path Ends" Mastery achievement, or the Siren's Landing or Living World Season 3 Reward Track in PvP or WvW)
+  make Aurora/2 | 3489:ingots | Craft or buy: Xunlai Electrum Ingots (Jeweler 400, one for each insight left)
+  stop Malchor's Leap Insight: Scavenger's Chasm | Pagga's Waypoint [&BKYCAAA=] | Aurora/2 | 3489:8 | Xunlai Electrum Ingot
+trip Auric Basin
+  stop Auric Basin Insight: Burnisher Quarry | Northwatch Waypoint [&BN0HAAA=] | Aurora/2 | 3489:12 | Xunlai Electrum Ingot
+  stop Auric Basin Insight: Luminate's Throne | Westwatch Waypoint [&BAYIAAA=] | Aurora/2 | 3489:11 | Xunlai Electrum Ingot
+trip Mount Maelstrom
+  stop Mount Maelstrom Insight: Volcanic Rim | Magmatic Waypoint [&BNYCAAA=] | Aurora/2 | 3489:6 | Xunlai Electrum Ingot
+trip Siren's Landing
+  stop Siren's Landing Insight: Lava Leap | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/2 | 3489:20 | Xunlai Electrum Ingot
+trip Harathi Hinterlands
+  stop Harathi Hinterlands Insight: Hidden Ourobon | Barricade Camp Waypoint [&BK0AAAA=] | Aurora/2 | 3489:0 | Xunlai Electrum Ingot
+trip Tangled Depths
+  stop Tangled Depths Insight: Nuhoch Lane | Ley-Line Confluence Waypoint [&BPUHAAA=] | Aurora/2 | 3489:13 | Xunlai Electrum Ingot
+  stop Tangled Depths Insight: Order of Whispers Outpost | Order of Whispers Camp Waypoint [&BA4IAAA=] | Aurora/2 | 3489:14 | Xunlai Electrum Ingot
+trip Dredgehaunt Cliffs
+  stop Dredgehaunt Cliffs Insight: Dostoev Sky Peak | Grey Road Waypoint [&BFoCAAA=] | Aurora/2 | 3489:3 | Xunlai Electrum Ingot
+trip Sparkfly Fen
+  stop Sparkfly Fen Insight: Shattercleft Hills | Caer Brier Waypoint [&BLMDAAA=] | Aurora/2 | 3489:7 | Xunlai Electrum Ingot
+trip Bloodtide Coast
+  stop Bloodtide Coast Insight: Bloody Bill's Base | Remanda Waypoint [&BKcBAAA=] | Aurora/2 | 3489:1 | Xunlai Electrum Ingot
+trip Draconis Mons
+  stop Draconis Mons Insight: Western Boiling Sea | Ancient Hollow Waypoint [&BNUJAAA=] | Aurora/2 | 3489:19 | Xunlai Electrum Ingot
+trip Iron Marches
+  stop Iron Marches Insight: Sunken Halls of Clarent | Bloodfin Lake Waypoint [&BOMBAAA=] | Aurora/2 | 3489:5 | Xunlai Electrum Ingot
+trip Bitterfrost Frontier
+  stop Bitterfrost Frontier Insight: The Bitter Cold | Sorrow's Eclipse Waypoint [&BH0JAAA=] | Aurora/2 | 3489:17 | Xunlai Electrum Ingot
+trip Timberline Falls
+  stop Timberline Falls Insight: Copperhammer Mines | White Paper Waypoint [&BE8CAAA=] | Aurora/2 | 3489:2 | Xunlai Electrum Ingot
+trip Ember Bay
+  stop Ember Bay Insight: Caliph's Steps | Castaway Circus Waypoint [&BHgJAAA=] | Aurora/2 | 3489:16 | Xunlai Electrum Ingot
+trip Fireheart Rise
+  stop Fireheart Rise Insight: Cozen Desolation | Pig Iron Waypoint [&BBcCAAA=] | Aurora/2 | 3489:4 | Xunlai Electrum Ingot
+trip Lake Doric
+  stop Lake Doric Insight: Melandru's Flourish | Lakeside Bazaar Waypoint [&BLQJAAA=] | Aurora/2 | 3489:18 | Xunlai Electrum Ingot
+trip Bloodstone Fen
+  stop Bloodstone Fen Insight: Temple of Renewal | Depths of the Maw Waypoint [&BD8JAAA=] | Aurora/2 | 3489:15 | Xunlai Electrum Ingot
+trip Verdant Brink
+  stop Verdant Brink Insight: The Corpse Grove | Mellaggan's Valor Waypoint [&BNUHAAA=] | Aurora/2 | 3489:9 | Xunlai Electrum Ingot
+  stop Verdant Brink Insight: Holdfast Hollow | Shrouded Ruins Waypoint [&BAEIAAA=] | Aurora/2 | 3489:10 | Xunlai Electrum Ingot
+end Aurora/2 | 9863:forge | Mystic Forge: Aurora (Spark of Sentience, Mystic Tribute, Gift of Sentience and Gift of Draconic Mastery)

@@ -154,4 +154,4 @@ trip Domain of Istan
   stop Istan Insight: Colossus of Palawadan | Champion's Dawn Waypoint [&BBoLAAA=] | Vision/2 | 4771:k1 | 
 end The Flameseeker Prophecies/2 | 2390:0 2390:1 2390:3 2390:4 2390:6 2390:8 2390:9 2390:12 | Craft: The Art of Forging: Shield Boss Edition, Weighted Shield Boss, Balanced Shield Backing, Superior Shield Forging Tools · Get: Jungle Magics: Shield Edition (Requires 400 Geodes), Ancient Water Magics: Shield Edition (Requires 100 Karka Shells), Herbal Magics: Shield Edition (Requires 25 Passion Flowers) · Craft, then salvage: The Chosen Experiment
 end The Moot/3 | 2374:6 2374:7 2374:8 2374:9 2374:11 2374:33 | Get: Honeypot Ant · Buy the recipe and craft: Indigo Mushroom Milkshake, Mashed Purple Potatoes, Plate of Mushrooms Yakkington, Piece of Undersea Wurm Sushi · Buy: The Moot Vol. 3
-end Vision/2 | 0:forge | Mystic Forge: Vision (Glimpse, Mystic Tribute, Gift of Prescience and Gift of Arid Mastery)
+end Vision/2 | 9935:forge | Mystic Forge: Vision (Glimpse, Mystic Tribute, Gift of Prescience and Gift of Arid Mastery)

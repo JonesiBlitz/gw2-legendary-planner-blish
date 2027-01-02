@@ -1,0 +1,155 @@
+{"weapons":["Frostfang","Meteorlogicus","Quip","Aurora"],"progress":[{"id":2478,"done":false,"bits":[2,3,4,5,6,8,10,11,12,14]},{"id":2606,"done":false,"bits":[3,9,10],"unlocked":true},{"id":2393,"done":false,"bits":[0,3,7,8,9,10,11,13,14,16,20,22,25],"unlocked":true},{"id":2441,"done":false,"bits":[0,3,4,8,11,12,13]},{"id":2391,"done":true},{"id":2389,"done":true},{"id":2498,"done":false,"bits":[1,3,4,11,12],"unlocked":true},{"id":2524,"done":false,"bits":[0,1,2,3,4,5,6,8,10,11,12,13,16,18,19,20,24,26,28,33],"unlocked":true},{"id":3071,"done":false,"bits":[1,2,4,7,10],"unlocked":true,"current":2},{"id":3075,"done":false,"bits":[3,4,6,10,13],"unlocked":true,"current":0},{"id":3383,"done":false,"bits":[1,2,5,7,9,13,16],"unlocked":true,"current":2},{"id":3429,"done":true},{"id":3522,"done":false,"bits":[],"unlocked":false,"current":1},{"id":3529,"done":false,"bits":[0,3,8,13,14],"unlocked":true,"current":2},{"id":3547,"done":true},{"id":3402,"done":false,"bits":[0,4,5,6],"unlocked":false,"current":1},{"id":3445,"done":false,"bits":[1,3,9,10,11,12],"unlocked":false,"current":0},{"id":3436,"done":false,"bits":[2,9,10,11,12,13,15,17,19,20,21,23,25,28,29,31],"unlocked":false,"current":2},{"id":3489,"done":true},{"id":-13,"done":false,"bits":[0,1,2,3,4]},{"id":3050,"done":true},{"id":3348,"done":true}],"ticks":["2393:6","2393:8","2393:12","2393:18","2393:19","2393:26","2393:30","2441:10","2441:13","2391:0","2449:0","2449:3","2449:26","2389:0","2498:2","2498:3","2524:10","2524:11","2524:20","2524:22","2524:24","2524:26","2524:33","3075:3","3075:13","3060:7","3060:14","3129:11","3129:16","3129:30","3129:34","3129:36","3383:16","3500:5","3500:6","3500:11","3529:5","3529:10","3529:12","3499:0","3499:3","3499:4","3499:5","3499:9","3491:9","3491:14","3547:7","3547:12","3547:13","3495:4","3495:14","3402:5","3447:5","3436:6","3436:14","3436:16","3436:18","3436:29","3489:11","3489:12","3489:16"],"off":["tokens","cin","magics"],"runs":40}
+summary weapons=4 stops=102/106 minimum=101 trips=39/52
+trip Bloodstone Fen
+  make Aurora/1 | 3522:0 | Buy: Sentient Seed (1,000 Unbound Magic, from the Gleam of Sentience in your bags)
+  stop Scraps of Paper (Depths of the Maw) | Depths of the Maw Waypoint [&BD8JAAA=] | Aurora/1 | 3075:1 | 
+  stop Scraps of Paper (Ground Zero) | Ground Zero Waypoint [&BEEJAAA=] | Aurora/1 | 3071:3 3071:11 3075:2 3075:14 3060:3 3060:5 3060:6 | 
+  stop Champion Jade Armor | Ground Zero Waypoint [&BEEJAAA=] | Aurora/1 | 3500:4 | 
+  stop Scraps of Paper (Soulkeeper's Airship) | Soulkeeper's Airship Waypoint [&BEsJAAA=] | Aurora/1 | 3071:5 3071:8 3071:12 3071:13 3075:11 3075:12 3060:13 | 
+  stop Natto | Soulkeeper's Airship Waypoint [&BEsJAAA=] | Aurora/1 | 3500:7 | 50 Blood Rubies, 5,000 Unbound Magic
+  stop Scraps of Paper (Zealot's Overlook) | Zealot's Overlook Waypoint [&BE4JAAA=] | Aurora/1 | 3071:6 3071:9 3071:14 3075:5 3075:7 3075:8 3075:9 3060:1 3060:2 3060:4 3060:8 3060:9 3060:10 3060:11 3060:12 | 
+  stop Around Bloodstone Fen | Zealot's Overlook Waypoint [&BE4JAAA=] | Aurora/1 | 3500:1 3500:3 3500:8 3500:9 3500:10 | 
+  stop Ghostly Justiciar Hablion | Zealot's Overlook Waypoint [&BE4JAAA=] | Aurora/1 | 3500:2 | 
+trip Fields of Ruin
+  finish Quip/2 | 2498:0 2498:5 2498:6 2498:7 2498:8 2498:9 2498:10 | Craft: Basic Mithril Pistol Requisition · Get: Desert Magics: Pistol Edition (Requires 1000 Bandit Crests), Jungle Magics: Pistol Edition (Requires 400 Geodes), Old World Magics: Pistol Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Pistol Edition (Requires 100 Karka Shells), Herbal Magics: Pistol Edition (Requires 25 Passion Flowers), Stabilizing Magics: Pistol Edition (Requires 25 Stabilizing Matrices)
+  stop Chief Otyugh | Ogre Road Waypoint [&BE8BAAA=] | Quip/3 | 2524:7 | Trickster's Cream Pie
+trip Lion's Arch
+  stop Commodore Lawson Marriner | Sanctum Harbor Waypoint [&BC8EAAA=] | Quip/3 | 2524:23 | Confetti Pouch
+  stop Evon Gnashblade | Trader's Forum Waypoint [&BBAEAAA=] | Quip/3 | 2524:21 | Confetti Pouch
+trip The Silverwastes
+  stop Skritt Burglar | - - | Quip/3 | 2524:31 | 
+  stop Mordrem Vinewrath | Drydock Grotto Waypoint [&BLoHAAA=] | Frostfang/1 | 2478:7 | Evergreen Jar (craft)
+trip Black Citadel
+  stop Smodur the Unflinching | Imperator's Waypoint [&BK0DAAA=] | Quip/3 | 2524:15 | Confetti Pouch
+trip Divinity's Reach
+  stop Queen Jennah | Palace Waypoint [&BCkDAAA=] | Quip/3 | 2524:14 | Confetti Pouch
+trip Southsun Cove
+  stop Pearl Islet | Pearl Islet Waypoint [&BNUGAAA=] | Meteorlogicus/1 | 2441:7 | 
+trip The Grove
+  stop Avatar of the Tree | Upper Commons Waypoint [&BLoEAAA=] | Quip/3 | 2524:17 | Confetti Pouch
+trip Lake Doric
+  stop Lieutenant Bran | Doric's Landing Waypoint [&BK0JAAA=] | Aurora/1 | 3491:2 3491:13 | 50 Jade Shards, 210,000 Karma
+  stop Baron Jon Xander | Doric's Landing Waypoint [&BK0JAAA=] | Aurora/1 | 3491:7 | 
+  stop Jade Fragments | Lakeside Bazaar Waypoint [&BLQJAAA=] | Aurora/1 | 3491:1 | 
+  stop Exemplar Ylan | Lakeside Bazaar Waypoint [&BLQJAAA=] | Aurora/1 | 3491:3 | 
+  stop Cin Fursarai | Lakeside Bazaar Waypoint [&BLQJAAA=] | Aurora/1 | 3491:5 | 
+  stop Elder Vern | Lakeside Bazaar Waypoint [&BLQJAAA=] | Aurora/1 | 3491:6 | 
+  stop Destroy the Jade Cannon | Lakeside Bazaar Waypoint [&BLQJAAA=] | Aurora/1 | 3491:11 3491:12 | 
+  stop Not All Who Wander Are Lost | Lakeside Bazaar Waypoint [&BLQJAAA=] | Aurora/1 | 3491:15 | 
+  stop Noran | Red Leaf Retreat Waypoint [&BK8JAAA=] | Aurora/1 | 3491:4 | 
+  stop Bloodstone-crazed centaurs | Red Leaf Retreat Waypoint [&BK8JAAA=] | Aurora/1 | 3491:8 | 
+  stop Noran's Safe Room | Red Leaf Retreat Waypoint [&BK8JAAA=] | Aurora/1 | 3491:10 | Key to Noran's Secret Chest
+trip Siren's Landing
+  make Aurora/1 | -8:4 | Train: Advanced Gliding (Gliding mastery, level 5)
+  stop Queen Yasamin | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:1 3495:3 | 200 Orrian Pearls, 315,000 Karma
+  stop King Zoran | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:2 | 
+  stop King Reza | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:5 | 
+  stop Queen Bahar | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:6 | 
+  stop Unchained Wyvern | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:8 | 
+  stop Champion Horrid Illusion | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:9 | 
+  stop Abaddon's Ascent | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:10 | 
+  stop Orrian Oyster | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:11 | 
+  stop Rotted Silverback | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:12 | 
+  stop Spider Queen | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:13 | 
+  stop Putrid Broodmother | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:15 | 
+  stop Hidden Reliquary Chest | Camp Reclamation Waypoint [&BO8JAAA=] | Aurora/1 | 3495:7 | 
+trip Bitterfrost Frontier
+  stop Svanir Seer | Koda's Welcome Waypoint [&BIEJAAA=] | Aurora/1 | 3499:6 | 
+  stop Winterberry Bush | Sorrow's Eclipse Waypoint [&BH0JAAA=] | Aurora/1 | 3499:1 | 
+  stop Icebound Chest | Sorrow's Eclipse Waypoint [&BH0JAAA=] | Aurora/1 | 3499:2 | 
+  stop Beacons of Koda | Sorrow's Eclipse Waypoint [&BH0JAAA=] | Aurora/1 | 3499:8 3499:10 3499:11 3499:12 | 
+  stop Hot springs (Blister Cauldron) | Sorrow's Eclipse Waypoint [&BH0JAAA=] | Aurora/1 | 3499:elixir | 12 Fresh Winterberries, 8 Clumps of Frostbitten Suet, 3 Cold Resistant Eggshells, Grawl Firestone
+  stop Slooshoo | Sorrow's Eclipse Waypoint [&BH0JAAA=] | Aurora/1 | 3178:recipes | 5,000 Unbound Magic, 25 gold
+  stop Icebound Chests (The Bitter Cold) | Sorrow's Eclipse Waypoint [&BH0JAAA=] | Aurora/1 | 3499:13 | 
+trip Auric Basin
+  make Aurora/1 | 3178:1 3178:2 3178:3 3178:4 3178:5 3178:6 3178:0 | Craft or buy: Dragon Hatchling Doll Frame (Huntsman 450), Gossamer Stuffing (Tailor 450), Dragon Hatchling Doll Hide (Leatherworker 450), Dragon Hatchling Doll Eye (Artificer 450), Dragon Hatchling Doll Adornments (Jeweler 400) · Combine: Dragon Hatchling Doll · Finish: Token of Affection (the story step Precocious Aurene)
+  stop Aurene (Tarir) | Forgotten City Waypoint [&BMYHAAA=] | Aurora/1 | 3178:7 | Dragon Hatchling Doll
+trip Ember Bay
+  stop Champion Pyroclastic Jade Construct | Castaway Circus Waypoint [&BHgJAAA=] | Aurora/1 | 3529:2 | 
+  stop Vice Chief Hernandez | Castaway Circus Waypoint [&BHgJAAA=] | Aurora/1 | 3529:4 | 
+  stop Petrified Stump | Crumbling Trail Waypoint [&BGAJAAA=] | Aurora/1 | 3529:1 | 
+  stop Scientist Vratt | Crumbling Trail Waypoint [&BGAJAAA=] | Aurora/1 | 3529:7 | 
+  stop Vermignus | Crumbling Trail Waypoint [&BGAJAAA=] | Aurora/1 | 3529:11 | 
+  stop Second-to-Last-Or-So Mate Bowz | Scratch Gate Waypoint [&BFUJAAA=] | Aurora/1 | 3529:6 | 
+  stop Skritt Stash | Scratch Gate Waypoint [&BFUJAAA=] | Aurora/1 | 3529:9 | 
+trip Dry Top
+  stop Sandstorm! | - - | Meteorlogicus/1 | 2441:1 | 
+  stop Dust Mite Twister | Restoration Refuge Waypoint [&BIgHAAA=] | Meteorlogicus/1 | 2441:2 | 
+  stop Legendary Sand Giant | Vine Bridge Waypoint [&BIYHAAA=] | Quip/3 | 2524:9 | Trickster's Cream Pie
+trip Sparkfly Fen
+  stop Tequatl the Sunless | Splintered Coast Waypoint [&BNABAAA=] | Frostfang/1 | 2478:13 | Vile Jar (craft)
+trip Iron Marches
+  stop Chaos Crystal Cavern | Old Piken Ruins Waypoint [&BOQBAAA=] | Meteorlogicus/1 | 2441:6 | 
+trip Cursed Shore
+  stop Cathedral of Verdance | Verdance Waypoint [&BBsDAAA=] | Meteorlogicus/1 | 2441:14 | 
+trip Mount Maelstrom
+  make Frostfang/1 | 2478:0 | Buy the recipe and craft: Destroyer Jar
+  stop Megadestroyer | Maelstrom's Waypoint [&BM0CAAA=] | Frostfang/1 | 2478:1 | Destroyer Jar
+trip Gendarran Fields
+  finish Frostfang/1 | 2478:9 | Buy the recipe and craft: Crystal Jar
+  finish Frostfang/2 | 2606:0 2606:1 2606:2 2606:4 2606:5 2606:6 2606:7 2606:8 2606:11 | Craft: Basic Mithril Axe Requisition, The Art of Forging: Axe Blade Edition, Weighted Axe Blade, Balanced Axe Haft · Get: Desert Magics: Axe Edition (Requires 1000 Bandit Crests), Jungle Magics: Axe Edition (Requires 400 Geodes), Old World Magics: Axe Edition (Requires 100 Obsidian Shards), Ancient Water Magics: Axe Edition (Requires 100 Karka Shells) · Craft, then salvage: Tooth of Frostfang Experiment
+  stop Ice Elemental (Gendarran Fields) | Icegate Waypoint [&BJMBAAA=] | Frostfang/3 | 2393:31 | 
+  stop Stonebore Vaults | Traveler's Dale Waypoint [&BN8AAAA=] | Frostfang/3 | 2393:5 | Glacial Imbued Jar (craft)
+trip Frostgorge Sound
+  stop Ice Elemental (Frostgorge Sound) | Earthshake Waypoint [&BHoCAAA=] | Frostfang/3 | 2393:29 | 
+trip Mount Maelstrom
+  stop Hidden Garden | Crucible of Eternity Waypoint [&BEIFAAA=] | Frostfang/3, Meteorlogicus/1 | 2393:2 2441:5 | Glacial Imbued Jar (craft)
+trip Lornar's Pass
+  stop Frostgate Falls | Pinnacle Enclave Waypoint [&BJgBAAA=] | Frostfang/3 | 2393:15 | Glacial Imbued Jar (craft)
+  stop Ice Elemental (Lornar's Pass) | Thunderhorns Waypoint [&BOsAAAA=] | Frostfang/3 | 2393:27 | 
+trip Wayfarer Foothills
+  stop Champion Svanir Shaman Chief | Vendrake's Homestead Waypoint [&BH4BAAA=] | Frostfang/3, Meteorlogicus/1 | 2393:17 2441:9 | Glacial Imbued Jar (craft)
+trip Kessex Hills
+  stop Tillee | Darkwound Waypoint [&BBEAAAA=] | Meteorlogicus/3 | 2449:4 | 
+  stop Slay Gravekeeper Hammon and the fleshreavers | Delanian Waypoint [&BAgAAAA=] | Quip/3 | 2524:32 | 
+  stop Moogooloo | Viathan Waypoint [&BBAAAAA=] | Meteorlogicus/3 | 2449:16 | 
+trip Dredgehaunt Cliffs
+  stop Forsaken Halls | Nottowr Fault Waypoint [&BGACAAA=] | Meteorlogicus/3 | 2449:10 | 
+  stop Tribulation Caverns | Sorrow's Embrace Waypoint [&BD8FAAA=] | Frostfang/3 | 2393:21 | Glacial Imbued Jar (craft)
+trip Fireheart Rise
+  stop Atrox Castrum | Apostate Waypoint [&BB0CAAA=] | Meteorlogicus/3 | 2449:21 | 
+  stop Orma | Havoc Waypoint [&BBsCAAA=] | Meteorlogicus/3 | 2449:13 | 
+trip Fractals of the Mists
+  stop Underground Facility Fractal | - - | Frostfang/3 | 2393:23 | Glacial Imbued Jar (craft)
+  stop Snowblind Fractal | - - | Frostfang/3 | 2393:24 | Glacial Imbued Jar (craft)
+  stop Volcanic Fractal | - - | Meteorlogicus/3 | 2449:8 | 
+  stop Cliffside Fractal | - - | Meteorlogicus/3 | 2449:9 | 
+  stop Molten Furnace Fractal | - - | Meteorlogicus/3 | 2449:15 | 
+trip Wayfarer Foothills
+  stop Defend Ulfred while he creates the ice sculpture | Grawlenfjord Waypoint [&BMMDAAA=] | Meteorlogicus/3, Quip/3 | 2449:12 2524:29 | 
+trip Malchor's Leap
+  stop Cathedral of Eternal Radiance | Lyssa Waypoint [&BK0CAAA=] | Meteorlogicus/3, Quip/3 | 2449:17 2524:25 | Superior Sigil of Mischief
+  stop Cathedral of Zephyrs | Tempest Waypoint [&BLACAAA=] | Meteorlogicus/3 | 2449:23 | 
+  stop Blighted Arch | Union Waypoint [&BKsCAAA=] | Quip/3 | 2524:27 | Superior Sigil of Mischief
+  stop Bashing Bauxite Alchemicals | Versoconjouring Waypoint [&BLECAAA=] | Meteorlogicus/3 | 2449:6 | 
+trip Iron Marches
+  stop Defeat Bria to rescue the captured cubs | Hellion Waypoint [&BOYBAAA=] | Meteorlogicus/3 | 2449:18 | 
+trip Bloodtide Coast
+  stop Professor Portmatt's Lab | Sorrowful Waypoint [&BKQBAAA=] | Meteorlogicus/3 | 2449:5 | 
+trip Caledon Forest
+  stop Ogham Wilds | Caer Astorea Waypoint [&BDYBAAA=] | Frostfang/3 | 2393:4 | Glacial Imbued Jar (craft)
+  stop Locate and kill the transformed krait witch | Sperrins Waypoint [&BDkBAAA=] | Meteorlogicus/3 | 2449:22 | 
+trip Dry Top
+  stop Rescue the captive Zephyrites | Dry Top Entry Waypoint [&BIAHAAA=] | Meteorlogicus/3 | 2449:2 | 
+  stop Uplands Oasis | Vine Bridge Waypoint [&BIYHAAA=] | Frostfang/3 | 2393:1 | Glacial Imbued Jar (craft)
+trip Rata Sum
+  stop Intrusion Incarceration | - - | Meteorlogicus/3 | 2449:1 | 
+trip Diessa Plateau
+  stop Put on a cow disguise and demonstrate techniques to the cows | Charradis Estate Waypoint [&BGABAAA=] | Meteorlogicus/3 | 2449:14 | 
+  stop Disguise yourself as a Flame Legion soldier and attack the Separatist camp | Nageling Waypoint [&BN0AAAA=] | Meteorlogicus/3 | 2449:20 | 
+trip Timberline Falls
+  stop Champion Fleshreaver | Concordia Waypoint [&BFUCAAA=] | Quip/3 | 2524:30 | 
+  stop Ice Elemental (Timberline Falls) | Iron Veil Waypoint [&BFMCAAA=] | Frostfang/3 | 2393:28 | 
+  stop Champion Frainn | Ogduk Waypoint [&BE0CAAA=] | Meteorlogicus/3 | 2449:11 | 
+trip Straits of Devastation
+  stop Cathedral of Glorious Victory | Glorious Victory Waypoint [&BPoCAAA=] | Meteorlogicus/3 | 2449:25 | 
+trip Cursed Shore
+  stop Temple of Grenth | Murdered Dreams Waypoint [&BCIDAAA=] | Meteorlogicus/3 | 2449:24 | 
+  stop Cathedral of Verdance | Verdance Waypoint [&BBsDAAA=] | Meteorlogicus/3 | 2449:7 | 
+trip Sparkfly Fen
+  stop Hexfoundry Unhinged | Darkweather Waypoint [&BM0BAAA=] | Meteorlogicus/3 | 2449:19 | 
+end Frostfang/3 | 2393:32 2393:33 | Craft: Frostfang Vol. 3 · Craft, then salvage: Perfected Axe
+end Meteorlogicus/3 | 2449:27 2449:28 | Buy: Meteorlogicus Vol. 3 · Craft, then salvage: Perfected Scepter
+end Quip/3 | 2524:34 | Craft, then salvage: Perfected Pistol
+end Aurora/1 | 3522:gifts 3499:7 3495:0 | Buy: Gift of Bloodstone Magic and Gift of Dragon Magic (Miyani, at the Mystic Forge in Lion's Arch) · Get: Mini Aurene, Heavy Mursaat Brogans (the "One Path Ends" Mastery achievement, or the Siren's Landing or Living World Season 3 Reward Track in PvP or WvW)
+end Aurora/2 | 9863:forge | Mystic Forge: Aurora (Spark of Sentience, Mystic Tribute, Gift of Sentience and Gift of Draconic Mastery)

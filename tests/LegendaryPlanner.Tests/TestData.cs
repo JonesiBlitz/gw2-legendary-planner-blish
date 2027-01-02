@@ -17,6 +17,7 @@ namespace LegendaryPlanner.Tests {
             return load(stream);
         }
 
+        public static Accessory Accessory(string name) => Route.Accessories.Single(a => a.Name == name);
         public static Weapon Weapon(string name) => Route.Weapons.Single(w => w.Name == name);
     }
 }

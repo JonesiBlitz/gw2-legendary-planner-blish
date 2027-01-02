@@ -14,10 +14,10 @@ namespace LegendaryPlanner.Core {
         public List<AchievementProgress> Progress { get; set; } = new();
         /// <summary>Goes up when more of the account's progress is kept than before.</summary>
         public int ProgressVersion { get; set; }
-        /// <summary>The game gave no answer about the masteries, so Rift Repair couldn't be checked.</summary>
+        /// <summary>The game gave no answer about the masteries, so some switches couldn't be checked.</summary>
         public bool MasteriesUnknown { get; set; }
-        /// <summary>The prerequisites of Vision the player left out.</summary>
-        public HashSet<string> VisionOff { get; set; } = new();
+        /// <summary>The prerequisites of the accessories the player left out. Saved under the name it had when there was only Vision.</summary>
+        [JsonProperty("VisionOff")] public HashSet<string> LeftOut { get; set; } = new();
         /// <summary>The route being followed; null until one is planned.</summary>
         public KeptRoute Route { get; set; }
 
@@ -32,7 +32,7 @@ namespace LegendaryPlanner.Core {
                 state.Weapons ??= new HashSet<string>();
                 state.Ticks ??= new HashSet<string>();
                 state.Progress ??= new List<AchievementProgress>();
-                state.VisionOff ??= new HashSet<string>();
+                state.LeftOut ??= new HashSet<string>();
                 if (state.Route?.IsWhole == false) state.Route = null;
                 return state;
             } catch (JsonException) {

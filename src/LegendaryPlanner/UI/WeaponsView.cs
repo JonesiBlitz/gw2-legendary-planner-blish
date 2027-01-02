@@ -32,9 +32,9 @@ namespace LegendaryPlanner.UI {
             Group(page, width, "Generation 1", Session.Route.Weapons.Where(w => w.Gen == 1).Select(w => (w.Name, Left(w))));
             Group(page, width, "Generation 2", Session.Route.Weapons.Where(w => w.Gen == 2).Select(w => (w.Name, Left(w))));
             Group(page, width, "Generation 2, crafted: a checklist instead of a route", Session.Crafted.Weapons.Select(w => (w.Name, LeftToCraft(w))));
-            Group(page, width, "Accessory: with everything it needs first, see the Vision tab", Session.Route.Weapons.Where(w => w.Name == VisionData.Name).Select(w => (w.Name, Left(w))));
+            Group(page, width, "Accessories: with everything they need first, see their own tabs", Session.Route.Weapons.Where(w => w.IsAccessory).Select(w => (w.Name, Left(w))));
             var all = Ui.Row(page, width);
-            Ui.Button(all, "Select all weapons", () => Session.Choose(Session.AllWeapons.Concat(Session.State.Weapons.Where(w => w == VisionData.Name)).ToList()), 170);
+            Ui.Button(all, "Select all weapons", () => Session.Choose(Session.AllWeapons.Concat(Session.ChosenAccessories.Select(a => a.Name)).ToList()), 170);
             Ui.Button(all, "Clear", () => Session.Choose(Enumerable.Empty<string>()));
 
             Ui.Title(page, width, "2. Your progress (optional)");
@@ -85,7 +85,7 @@ namespace LegendaryPlanner.UI {
             string loaded = at == null
                 ? "No progress loaded: every step counts as still to do, unless you tick it."
                 : $"Progress read {at.Value.ToLocalTime():g}. The API can lag a few minutes behind the game.";
-            if (at != null && Session.HasVision && !Session.IsVisionChecked) loaded += " That was before Vision was added here, so refresh it to check what Vision needs.";
+            if (at != null && Session.ChosenAccessories.Count > 0 && !Session.IsChecked) loaded += $" That was before {Session.ChosenAccessories.Last().Name} could be checked here, so refresh it to see what you already have.";
             _status.Text = Session.ProgressMessage == null ? loaded : $"{Session.ProgressMessage}\n{loaded}";
             int ticks = Session.State.Ticks.Count;
             _clear.Text = _sure ? "Really? They can't be got back" : $"Clear my ticks ({ticks})";

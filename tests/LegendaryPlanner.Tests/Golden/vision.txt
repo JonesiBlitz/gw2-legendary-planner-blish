@@ -428,4 +428,4 @@ trip Dragonfall
   stop Dragonfall Insight: Dragon's Snare | Pact Command Waypoint [&BN4LAAA=] | Vision/2 | 4771:k19 | 
   stop Dragonfall Insight: Grenth's Teeth Coastline | The Underworld Waypoint [&BNELAAA=] | Vision/2 | 4771:k16 | 
   stop Dragonfall Insight: Skyscale Eyrie | The Underworld Waypoint [&BNELAAA=] | Vision/2 | 4771:k17 | 
-end Vision/2 | 0:forge | Mystic Forge: Vision (Glimpse, Mystic Tribute, Gift of Prescience and Gift of Arid Mastery)
+end Vision/2 | 9935:forge | Mystic Forge: Vision (Glimpse, Mystic Tribute, Gift of Prescience and Gift of Arid Mastery)

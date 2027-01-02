@@ -32,10 +32,12 @@ namespace LegendaryPlanner.Core {
         /// "achievementId:bit" for one. Null where the order comes from <see cref="Needs"/> alone.
         /// </summary>
         public List<string> Waits { get; set; }
-        /// <summary>The prerequisites of Vision it is part of; it is only to do while one of them is.</summary>
+        /// <summary>The prerequisites of an accessory it is part of; it is only to do while one of them is.</summary>
         public List<string> Groups { get; set; }
         /// <summary>Achievements that show it has been done, once one of them is open.</summary>
         public List<int> Gone { get; set; }
+        /// <summary>An achievement or step that shows it is done while its own collection isn't open yet.</summary>
+        public string DoneBy { get; set; }
 
         /// <summary>"achievementId:bit", the name progress, ticks and notes use.</summary>
         [JsonIgnore] public string Key { get; set; }
@@ -52,8 +54,9 @@ namespace LegendaryPlanner.Core {
 
     public sealed class Weapon {
         [JsonProperty("weapon")] public string Name { get; set; }
-        /// <summary>The generation; 0 for <see cref="VisionData.Name"/>.</summary>
+        /// <summary>The generation; 0 for an accessory.</summary>
         public int Gen { get; set; }
+        [JsonIgnore] public bool IsAccessory => Gen == 0;
         public List<Collection> Collections { get; set; } = new();
     }
 
@@ -68,9 +71,9 @@ namespace LegendaryPlanner.Core {
 
     public sealed class RouteData {
         public DateTime GeneratedAt { get; set; }
-        /// <summary>The weapons with collections and, as if it were one, the accessory Vision.</summary>
+        /// <summary>The weapons with collections and, as if they were some too, the accessories.</summary>
         public List<Weapon> Weapons { get; set; } = new();
-        public VisionData Vision { get; set; } = new();
+        public List<Accessory> Accessories { get; set; } = new();
         public Dictionary<string, Place> Places { get; set; } = new();
         /// <summary>Waypoint names in the order the JavaScript planner sorts them; "~" stands for none.</summary>
         public List<string> WaypointOrder { get; set; } = new();
@@ -82,8 +85,11 @@ namespace LegendaryPlanner.Core {
             var data = Json.Read<RouteData>(json);
             foreach (var c in data.Weapons.SelectMany(w => w.Collections))
                 foreach (var s in c.Steps) s.Key = $"{c.AchievementId}:{s.Bit}";
+            foreach (var a in data.Accessories) a.Route = data.Weapons.Single(w => w.Name == a.Name);
             return data;
         }
+
+        public bool IsAccessory(string name) => Accessories.Any(a => a.Name == name);
 
         /// <summary>The wiki page of a stop: "Ice Elemental (Snowden Drifts)" is ours, for one name in several places.</summary>
         public string PageOf(string target) => Places[target].Page ?? Text.WithoutPlace(target);

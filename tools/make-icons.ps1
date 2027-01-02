@@ -54,6 +54,14 @@ New-Icon 'tab-vision.png' { param($g)
     $g.DrawBezier((Pen $pale 2.5), 3, 16, 10, 27, 22, 27, 29, 16)
     $g.FillEllipse($goldBrush, 11, 11, 10, 10)
 }
+# The sun coming up.
+New-Icon 'tab-aurora.png' { param($g)
+    $g.FillPie($goldBrush, 8, 13, 16, 16, 180, 180)
+    $g.DrawLine((Pen $pale 2.5), 3, 25, 29, 25)
+    $g.DrawLine((Pen $gold 2.5), 16, 4, 16, 8)
+    $g.DrawLine((Pen $gold 2.5), 5, 10, 8, 13)
+    $g.DrawLine((Pen $gold 2.5), 27, 10, 24, 13)
+}
 New-Icon 'tab-about.png' { param($g)
     $g.DrawEllipse((Pen $pale 2.5), 5, 5, 22, 22)
     $g.DrawLine((Pen $gold 3), 16, 15, 16, 22)

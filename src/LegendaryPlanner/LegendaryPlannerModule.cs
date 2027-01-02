@@ -131,7 +131,7 @@ namespace LegendaryPlanner {
             }
         }
 
-        /// <summary>Only Vision needs them, so without an answer the rest is still worth having.</summary>
+        /// <summary>Only the accessories need them, so without an answer the rest is still worth having.</summary>
         private async Task<List<AchievementProgress>> ReadMasteries() {
             try {
                 var masteries = await ModuleParameters.Gw2ApiManager.Gw2ApiClient.V2.Account.Masteries.GetAsync();

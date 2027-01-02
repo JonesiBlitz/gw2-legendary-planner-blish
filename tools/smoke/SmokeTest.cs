@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Reflection;
@@ -106,6 +107,7 @@ namespace LegendaryPlanner {
                 await Picture("9c-new-version-about");
 
                 await Vision();
+                await Aurora();
                 await Open("Weapons");
                 await OnMain(() => Click(Find<StandardButton>(b => b.Text == "Select all weapons")));
                 var watch = System.Diagnostics.Stopwatch.StartNew();
@@ -162,7 +164,7 @@ namespace LegendaryPlanner {
             await Planned();
             await Picture("9g2-vision-checked");
             await OnMain(() => _session.SetProgress(null, true));
-            await OnMain(() => _session.Choose(new[] { Core.VisionData.Name }));
+            await OnMain(() => _session.Choose(new[] { "Vision" }));
             await Planned();
             await Open("Route");
             await Picture("9h-vision-route");
@@ -173,6 +175,32 @@ namespace LegendaryPlanner {
             await Picture("9j-vision-finish");
             await Open("Weapons");
             await Picture("9k-vision-picked");
+            await OnMain(() => _session.Choose(picked));
+            await Planned();
+        }
+
+        /// <summary>The same for Aurora, with an account that is part of the way and one that has it. Leaves only the weapons picked.</summary>
+        private async Task Aurora() {
+            var picked = _session.State.Weapons.ToList();
+            await Open("Aurora");
+            await Picture("9l-aurora-not-picked");
+            await OnMain(() => _session.Choose(new[] { "Aurora" }));
+            await Planned();
+            Say($"Aurora: {_session.Plan.Summary.Trips} trips, {_session.Plan.Summary.Stops} stops, {Order().Count} steps");
+            await OnMain(() => ScrollTo(Find<FormattedLabel>(l => l.Parent is FlowPanel p && p.Parent is UI.ScrollColumn && p.Top > 300)));
+            await Picture("9m-aurora-scrolled");
+            await Open("Route");
+            int seed = _session.Plan.Trips.FindIndex(t => t.Make.Any(m => m.Steps.Any(s => s.Name == "Sentient Seed")));
+            await OnMain(() => Click(Find<MenuItem>(m => m.Text.StartsWith($"{seed + 1}. "))));
+            await Picture("9n-aurora-seed");
+            await Open("Aurora");
+            await OnMain(() => _session.SetProgress(new[] { new Core.AchievementProgress { Id = 3522, Current = 1, Bits = new List<int> { 0 } }, new Core.AchievementProgress { Id = 3436, Done = true }, new Core.AchievementProgress { Id = 3050, Current = 7 } }, true));
+            await Planned();
+            await Picture("9o-aurora-checked");
+            await OnMain(() => _session.SetProgress(new[] { new Core.AchievementProgress { Id = 9863, Done = true } }, true));
+            if (_session.Plan != null || _session.IsPlanning || _session.PlanError != null) throw new InvalidOperationException("There is a route for an accessory the account has");
+            await Picture("9p-aurora-made");
+            await OnMain(() => _session.SetProgress(null, true));
             await OnMain(() => _session.Choose(picked));
             await Planned();
         }
@@ -209,9 +237,9 @@ namespace LegendaryPlanner {
                     if (bar.Height != bar.AssociatedContainer.ContentRegion.Height - 20) throw new InvalidOperationException("A scroll bar has the wrong height");
                 await Picture(name);
             }
-            if (_window.Size != full || _window.Tabs.Count != 6 || _window.SelectedTab.Name != "Route") throw new InvalidOperationException("The window didn't come back as it was");
+            if (_window.Size != full || _window.Tabs.Count != 7 || _window.SelectedTab.Name != "Route") throw new InvalidOperationException("The window didn't come back as it was");
 
-            foreach (string tab in new[] { "Weapons", "On this map", "Crafted weapons", "Vision", "About" }) {
+            foreach (string tab in new[] { "Weapons", "On this map", "Crafted weapons", "Vision", "Aurora", "About" }) {
                 await Open(tab);
                 await OnMain(() => Drag(new Point(420, 420)));
                 await Picture("17-small-" + tab.ToLowerInvariant().Replace(' ', '-'));

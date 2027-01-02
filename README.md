@@ -2,15 +2,17 @@
 
 An unofficial [Blish HUD](https://blishhud.com/) module for Guild Wars 2. Pick the legendary
 weapons you want and it plans one route through their precursor collections, so one boss, event
-or map trip counts for as many weapons as possible. It also routes the legendary accessory Vision,
-from nothing: the Season 4 skyscale, all its collections and everything they need.
+or map trip counts for as many weapons as possible. It also routes the legendary accessories Vision
+and Aurora from nothing, with all their collections and everything those need, such as the Season 4
+skyscale or the Wayfarer's Henge.
 
 - **Weapons**: the 24 weapons with collections, and the 12 crafted Generation 2 ones.
 - **Route**: every trip and stop in order, with the wiki's notes and tips, what to craft, buy or
   unlock before you go, and what to bring. Click a waypoint code to copy it for chat.
 - **On this map**: what you can do on the map you are on now, and what comes later and why.
 - **Crafted weapons**: a checklist with Tribute totals and who sells them.
-- **Vision**: what the accessory needs, what you have of it, and what to leave out of the route.
+- **Vision** and **Aurora**: what the accessory needs, what you have of it, and what to leave out of
+  the route.
 - "Unlock" lines have a box to tick for a collection book you have already used: the API doesn't
   always say so.
 - Finished steps drop out through your account progress (optional) and the boxes you tick.
@@ -100,8 +102,8 @@ one task is left. The **<** and **>** buttons go to another trip. Make it bigger
 
    <img src="docs/images/crafted-weapons.jpg" width="720" alt="Crafted weapons tab: Tribute and recipe totals, and the crafts for each weapon">
 
-5. **Vision**: each big thing it needs first, such as the Season 4 skyscale, Rift Repair or the Astral
-   weapons. What you have already is marked done once your progress is read. Untick anything else you
+5. **Vision** and **Aurora**: each big thing they need first, such as the Season 4 skyscale and Rift
+   Repair, or the Wayfarer's Henge and the scavenger hunts for the Sentient Seed. What you have already is marked done once your progress is read. Untick anything else you
    want to leave out of the route, or have and can't be checked. The tab also shows how far you are
    with the episode achievements, what takes days, and the main materials.
 
@@ -128,7 +130,7 @@ left. Your weapons and ticks are kept.
 | The module isn't in the list | Check that the file ends in `.bhm` and is in the `modules` folder above, then restart Blish HUD. |
 | Blish HUD doesn't show over the game | Set the game to Windowed Fullscreen. If the game runs as administrator, Blish HUD has to as well. |
 | Your progress doesn't load | Check the key's permissions, and both boxes under **API Permissions**. Then click **Refresh my progress**. |
-| Vision lists something you already have | Refresh your progress. If it is still there, untick it in the **Vision** tab. |
+| Vision or Aurora lists something you already have | Refresh your progress. If it is still there, untick it in the accessory's own tab. |
 | A collection you unlocked still says "Unlock" | Tick its box. The game's API leaves some collections out. |
 | Anything else with Blish HUD | See its [troubleshooting guide](https://blishhud.com/docs/user/troubleshooting/). |
 
@@ -168,7 +170,7 @@ loaded modules locked. Picked weapons and ticks are kept in
    with its own version to tell players about it.
 
    ```powershell
-   gh release create v0.1.11 "src\LegendaryPlanner\bin\Release\net472\LegendaryPlanner.bhm" --title "0.1.11" --notes "What changed"
+   gh release create v0.1.12 "src\LegendaryPlanner\bin\Release\net472\LegendaryPlanner.bhm" --title "0.1.12" --notes "What changed"
    ```
 
 ## Tests
@@ -179,8 +181,8 @@ dotnet test tests/LegendaryPlanner.Tests -c Release
 
 They run without the game, on the module's own `.dll`:
 
-- **Golden**: 47 cases where the C# planner has to match the website's JavaScript planner line for
-  line: trips, stops, order, preparations and totals. Another 60 compare what the Vision tab says.
+- **Golden**: 55 cases where the C# planner has to match the website's JavaScript planner line for
+  line: trips, stops, order, preparations and totals. Another 122 compare what the accessory tabs say.
 - **Rules**: routes for other made-up progress, checked against the collection data. No step
   comes before what it needs, stages open in order, nothing is missing or listed twice.
 - **Kept route**: finishing steps in any order leaves the rest of the route as it was, and a shorter
@@ -219,8 +221,9 @@ lists something from another map, correct it there. It also joins places the web
 `tools/more-stops.mjs` adds the stops to fetch something that is handed in on another map, like the
 Black Pearl for Peneloopee.
 
-`tools/vision.mjs` adds Vision from the website's `vision-data.js`, as if it were one more weapon. Its
-steps, their order and its prerequisites are kept in the website repo (`src/visionRoute.mjs`).
+`tools/accessories.mjs` adds Vision and Aurora from the website's `vision-data.js` and `aurora-data.js`,
+as if they were two more weapons. Their steps, order and prerequisites are kept in the website repo
+(`src/visionRoute.mjs` and `src/auroraRoute.mjs`).
 
 ## Layout
 
